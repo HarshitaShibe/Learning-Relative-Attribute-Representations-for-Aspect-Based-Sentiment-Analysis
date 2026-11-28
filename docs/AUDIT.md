@@ -23,7 +23,7 @@ Every file in the project folder was inspected before any change: 230 files, abo
 | File | Why |
 | --- | --- |
 | *(none deleted)* | No genuinely unnecessary research file was found. |
-| `Claude outputs/` (report .docx/.pdf) | Not deleted. The folder is **excluded from Git via `.gitignore`**: these are the written reports, which are submitted separately, not repository content. |
+| local working copies of the report (.docx/.pdf) | Kept out of Git (`local_reports/` in `.gitignore`); the final report is in `report/`. |
 
 ## 3. Files moved or renamed
 
@@ -85,3 +85,16 @@ The smoke runs used tiny randomly initialised models and wrote to temporary fold
 - **Git.** The repository was pushed to GitHub. The pushed tree was checked: it contains no caches, reports folder or datasets.
 - **Demo video.** None exists. `demo/README.md` explains how to add one.
 - **Human evaluation.** Responses were never collected; this is stated as a limitation everywhere.
+
+## 8. Follow-up improvements (after the first push)
+
+| Issue found in review | Fix |
+| --- | --- |
+| Author list in the README differed from the report | README now lists the report's authors and affiliations |
+| "tests passing" badge was static | `.github/workflows/ci.yml` runs the tests, `verify_results.py`, a compile check and the demo on every push; the badge shows the real CI status |
+| No trained model could be used on new text | `scripts/train_final.py` trains and saves the final model; `scripts/predict.py` scores any sentence; `notebooks/06_Train_and_Predict_Colab.ipynb` does both on Colab. All three were smoke-tested end to end with a tiny model. Weights are not committed (too large), see README §4.4 |
+| Library code duplicated in the Colab notebooks could drift | `tests/test_notebook_sync.py` compares every function and class in notebooks 02–04 and the preliminary notebook with `src/` (docstrings ignored), and fails on any difference. A deliberate one-character change to `src/ra_eval.py` was used to confirm that it fails |
+| `requirements.txt` used only minimum versions | exact pins (the versions used for the final checks); CI installs the same ones |
+| README too long | details (tree, full commands, metric definitions, secondary tables, configuration, references, two diagrams) moved into collapsible sections |
+| Line endings could break the checksums on Windows | `.gitattributes` turns off end-of-line conversion for `results/` and marks `figures/` as binary |
+| Local report folder name in `.gitignore` | the old local report folder is no longer in the project; `.gitignore` and `scripts/verify_results.py` now refer to a neutral `local_reports/` folder for any local copies |

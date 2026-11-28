@@ -27,6 +27,10 @@ python demo/compare_aspects.py --brands                       # laptop brands ra
 2. **Across reviews.** Run `--brands`. Each brand is scored by the mean positivity over all its test mentions. The model order matches the human order except for one adjacent pair, *hp* and *lenovo*.
 3. **Limits.** Run `--sid lap26_aspect_va_test_383` (*"The system boots up fast, the screen looks great, battery life is great"*). Here the model swaps *battery life* and *screen*, two aspects whose human ratings are close; close pairs are the hardest case. The README's error analysis lists the typical failures: sarcasm, comparison and negation.
 
+## Scoring new sentences
+
+This demo uses saved test-set scores. To score sentences of your own, train a checkpoint with `scripts/train_final.py` (or `notebooks/06_Train_and_Predict_Colab.ipynb`) and run `scripts/predict.py`; see the main README, §4.4.
+
 ## Video
 
 No demonstration video was recorded for this submission. To add one, place the file (or a link to it) in this folder, for example `demo/walkthrough.mp4` or a YouTube/Drive link, and reference it here. Large video files are better linked than committed.

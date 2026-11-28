@@ -1,0 +1,7 @@
+# Frozen results and figures are checked byte-for-byte against results/MANIFEST.sha256,
+# so Git must never convert their line endings (e.g. CRLF on Windows checkouts).
+results/** -text
+figures/** binary
+*.png binary
+*.pdf binary
+*.ipynb text eol=lf

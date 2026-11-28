@@ -2,8 +2,8 @@
 data/*.xml
 external/
 
-# written reports are submitted separately, not part of the code repository
-Claude outputs/
+# local working copies of the written reports (the final report is in report/)
+local_reports/
 *.docx
 
 # Python / notebooks
@@ -20,6 +20,7 @@ env/
 *.bin
 *.safetensors
 *.ckpt
+checkpoints/
 *.zip
 *.tgz
 results_*/

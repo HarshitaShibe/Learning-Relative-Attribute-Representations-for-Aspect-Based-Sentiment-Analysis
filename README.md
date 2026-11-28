@@ -10,11 +10,13 @@
 ![Seeds](https://img.shields.io/badge/runs-3%20seeds%20%2B%20paired%20bootstrap-2a78d6)
 ![GPU](https://img.shields.io/badge/trained%20on-Colab%20T4-F9AB00?logo=googlecolab&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-green)
-![Tests](https://img.shields.io/badge/tests-8%20passing-brightgreen)
+[![CI](https://github.com/HarshitaShibe/Learning-Relative-Attribute-Representations-for-Aspect-Based-Sentiment-Analysis/actions/workflows/ci.yml/badge.svg)](https://github.com/HarshitaShibe/Learning-Relative-Attribute-Representations-for-Aspect-Based-Sentiment-Analysis/actions/workflows/ci.yml)
 
 Course project · Data Science Fundamentals (UNC 514) · Thapar Institute of Engineering and Technology · Group G8
 
-**Harshita Shibe** · Mentor: **Saurabh Sharma**
+**Harshita Shibe**<sup>1</sup> · **Saurabh Sharma**<sup>1</sup> · **Manav Malhotra**<sup>2</sup>
+
+<sub><sup>1</sup> Department of Electronics and Communication Engineering · <sup>2</sup> Department of Computer Science and Engineering<br/>Thapar Institute of Engineering and Technology, Patiala, India</sub>
 
 📄 **[Final evaluation report (PDF)](report/G8_Final_Report.pdf)** · 💻 **[GitHub repository](https://github.com/HarshitaShibe/Learning-Relative-Attribute-Representations-for-Aspect-Based-Sentiment-Analysis)**
 
@@ -145,6 +147,9 @@ Every step draws two batches:
 
 Both batches pass through the shared model, and the parameters are updated with the sum of their losses. The epoch with the best **validation Macro-F1** is kept (a 15% stratified split of SemEval restaurants).
 
+<details>
+<summary><b>One training step, as a sequence diagram</b></summary>
+
 ```mermaid
 sequenceDiagram
     autonumber
@@ -165,6 +170,8 @@ sequenceDiagram
     Note over M,O: after each epoch: validation Macro-F1,<br/>keep the best epoch (3 epochs in total)
 ```
 
+</details>
+
 ### 2.5 Using the scores (`src/ra_eval.py`)
 
 | Task | How |
@@ -174,7 +181,8 @@ sequenceDiagram
 | Comparative sentences (zero-shot) | each object is scored as an aspect, and the sentence prefers the object with the higher `r_P` |
 | Unseen *conflict* class (zero-shot) | Gaussian per class in `(r_P, r_S)` space; conflict is modelled as lying between the negative and positive classes |
 
-How every test set feeds the evaluation:
+<details>
+<summary><b>How every test set feeds the evaluation (diagram)</b></summary>
 
 ```mermaid
 flowchart LR
@@ -200,6 +208,8 @@ flowchart LR
     T4 --> M6
     M1 & M2 & M3 & M4 & M5 & M6 --> B[(3 seeds +<br/>paired bootstrap)]
 ```
+
+</details>
 
 ### 2.6 Baselines
 
@@ -229,8 +239,12 @@ A longer write-up with every equation is in [`docs/METHODOLOGY.md`](docs/METHODO
 
 <p align="center"><img src="figures/diagrams/pipeline.png" width="100%" alt="Pipeline from data to verification"></p>
 
+<details>
+<summary><b>Full directory tree</b></summary>
+
 ```
 ABSA/
+├── .github/workflows/ci.yml      tests + result verification on every push
 ├── README.md
 ├── LICENSE                       MIT
 ├── requirements.txt
@@ -247,6 +261,8 @@ ABSA/
 ├── scripts/                      runnable entry points
 │   ├── run_ra.py                 main experiments and component ablations
 │   ├── run_robust.py             dev-set tuning, final comparison, RoBERTa, pair memory bank
+│   ├── train_final.py            train the final model once and save a checkpoint
+│   ├── predict.py                score new sentences with a saved checkpoint
 │   ├── plot_ra.py                figures for one experiment folder
 │   ├── human_eval.py             builds / scores the pairwise human-evaluation form
 │   ├── verify_results.py         integrity checks (checksums, README numbers, links, commands)
@@ -258,6 +274,7 @@ ABSA/
 │   ├── 03_Component_Ablations_Colab.ipynb  self-contained Colab version of run_ra.py --suite extra
 │   ├── 04_Robustness_Colab.ipynb           self-contained Colab version of run_robust.py
 │   ├── 05_Results_Analysis.ipynb           final tables and figures from saved results (executed)
+│   ├── 06_Train_and_Predict_Colab.ipynb    train + save the final model, score your own sentences
 │   └── preliminary/Label_Ranking_Baseline_Colab.ipynb
 ├── results/                      frozen experimental outputs (see docs/RESULTS_FILES.md)
 │   ├── MANIFEST.sha256           checksums of every frozen result and figure
@@ -273,11 +290,13 @@ ABSA/
 │   ├── readme/                   overview charts drawn from the saved tables
 │   ├── eda/  analysis/  robustness/  main_experiments/  component_ablations/
 ├── demo/                         compare_aspects.py: explore the saved model scores (no GPU)
-├── tests/                        unit tests for the losses and metrics (CPU, seconds)
+├── tests/                        unit tests (losses, metrics) + notebook/src consistency test
 ├── human_eval/                   prepared pairwise human-evaluation form (not collected)
 ├── docs/                         methodology, result-file reference, audit log
 └── data/                         put the SemEval-2014 XML files here (not redistributed)
 ```
+
+</details>
 
 | Kind | Files |
 | --- | --- |
@@ -290,7 +309,7 @@ ABSA/
 | **Generated outputs** | `results/`, `figures/` (frozen; checked against `results/MANIFEST.sha256`) |
 | **Historical / preliminary** | `scripts/preliminary/`, `notebooks/preliminary/`, `results/preliminary_label_ranking/`, `results/bottleneck_attempt/` |
 
-> **Note on the Colab notebooks.** Notebooks `02`–`04` contain inline copies of the `src/` modules, so that each one runs on Colab without uploading the repository. We checked that these copies match `src/` line for line, apart from docstrings. The experiment drivers inside the notebooks correspond to `scripts/run_ra.py` and `scripts/run_robust.py`.
+> **Note on the Colab notebooks.** Notebooks `02`–`04` contain inline copies of the `src/` modules, so that each one runs on Colab without uploading the repository. [`tests/test_notebook_sync.py`](tests/test_notebook_sync.py) compares every function and class in these copies with `src/`, ignoring docstrings, and **fails in CI as soon as one drifts**. The experiment drivers inside the notebooks correspond to `scripts/run_ra.py` and `scripts/run_robust.py`. Notebook `06` contains no copy: it clones the repository and calls the scripts.
 
 ---
 
@@ -300,10 +319,10 @@ ABSA/
 
 | Order | File / script | Purpose | When to run | Dependencies |
 | --- | --- | --- | --- | --- |
-| 0 | `pip install -r requirements.txt` | install packages | once | Python 3.10+ |
+| 0 | `pip install -r requirements.txt` | install the pinned packages | once | Python 3.13 (3.10+ works) |
 | 1 | data setup (see [§8.2](#82-datasets)) | get SemEval XML, clone DimABSA and CompSent-19 | once | internet |
 | 2 | `python scripts/verify_results.py` | check that the frozen results are intact | any time; **validation only** | none (standard library) |
-| 3 | `python -m pytest tests -q` | unit tests of losses and metrics | any time; **validation only** | torch, numpy, pandas, scipy, scikit-learn |
+| 3 | `python -m pytest tests -q` | unit tests of losses and metrics; notebook copies match `src/` | any time; **validation only** (also runs in CI) | torch, numpy, pandas, scipy, scikit-learn |
 | 4 | `notebooks/01_EDA.ipynb` | dataset statistics and EDA figures | optional; **exploration** | step 1 |
 | 5 | `scripts/run_ra.py --suite all` (= notebook 02) | main model, 3 baselines, 4 ablations, cross-domain | **once** (about 3 h on a T4) | step 1, GPU |
 | 6 | `scripts/run_ra.py --suite extra` (= notebook 03) | component ablations (each loss removed) | **once** (about 1 h) | step 1, GPU |
@@ -312,6 +331,8 @@ ABSA/
 | 9 | `scripts/plot_ra.py` | per-experiment figures | optional | results of 5 or 6 |
 | 9b | `python scripts/make_readme_figures.py` | redraw the two overview charts in this README | optional | `results/tables`, `results/eda` |
 | 10 | `python demo/compare_aspects.py` | explore saved model scores | any time | pandas, frozen results |
+| 11 | `scripts/train_final.py` (= notebook 06) | train the final model once and **save a checkpoint** | optional, once (about 15–20 min on a T4) | step 1, GPU |
+| 12 | `scripts/predict.py` | score **new sentences** with the checkpoint | any time after 11 | checkpoint from 11 |
 | — | `scripts/human_eval.py make` | rebuild the human-evaluation form | **do not rerun**; the form is already built | `results/main_experiments` |
 | — | `scripts/preliminary/*` | earlier label-ranking model | optional, historical | step 1, GPU |
 
@@ -324,11 +345,14 @@ git clone https://github.com/HarshitaShibe/Learning-Relative-Attribute-Represent
 cd Learning-Relative-Attribute-Representations-for-Aspect-Based-Sentiment-Analysis
 pip install -r requirements.txt
 python scripts/verify_results.py           # checksums, README numbers, links, commands
-python -m pytest tests -q                  # 8 unit tests
+python -m pytest tests -q                  # 10 tests: losses, metrics, notebook/src sync
 python demo/compare_aspects.py             # real model scores for a test sentence
 ```
 
 ### 4.3 Full reproduction (GPU)
+
+<details>
+<summary><b>Commands for all three experiments</b></summary>
 
 ```bash
 pip install -r requirements.txt
@@ -353,9 +377,24 @@ python scripts/run_robust.py --data data --dim $DIM --comp $COMP --out results/r
 python scripts/plot_ra.py --res results/main_experiments --out figures/main_experiments
 ```
 
+</details>
+
 **On Colab instead:** open notebook 02, 03 or 04, set *Runtime → T4 GPU*, choose *Run all*, and upload the four XML files when asked. The notebooks clone DimABSA and CompSent-19 themselves. Each notebook downloads a results zip at the end; unzip it into the matching `results/` folder, then run notebook 05.
 
 **Smoke test (CPU, minutes):** add `--limit 64 --epochs 1 --seeds 42 --abl_seeds 42 --cross_seeds` to any `run_ra.py` command, and `--limit 64 --epochs 1 --seeds 42 --skip_tune` to `run_robust.py`. Write the output to a scratch folder, not to `results/`.
+
+### 4.4 Use the model on your own sentences
+
+The experiment scripts evaluate and then discard each model, so the repository contains **no trained weights**. [`scripts/train_final.py`](scripts/train_final.py) trains the final model once, with exactly the settings of the robustness experiment (BERT-base, λ_s = 0, margin 1). It saves a checkpoint and prints that checkpoint's test metrics next to the reported 3-seed values. [`scripts/predict.py`](scripts/predict.py) then scores any sentence:
+
+```bash
+python scripts/train_final.py --data data --dim $DIM --out checkpoints/ra_bert_seed42      # GPU, ~15-20 min
+python scripts/predict.py --model checkpoints/ra_bert_seed42 \
+    --sentence "The food was amazing but the service was painfully slow" --aspects food service
+python scripts/predict.py --model checkpoints/ra_bert_seed42 --csv my_aspects.csv --out scored.csv
+```
+
+For every aspect, the output gives the predicted class, the three class probabilities, positivity and opinion strength, and the order of the aspects from most to least positively described. On Colab, [`notebooks/06_Train_and_Predict_Colab.ipynb`](notebooks/06_Train_and_Predict_Colab.ipynb) does all of this and lets you download the checkpoint (about 420 MB). The checkpoint is too large for Git, so `checkpoints/` is ignored; publish it as a GitHub Release asset or on the Hugging Face Hub if you want to share it.
 
 ---
 
@@ -405,6 +444,9 @@ All three experiments use seeds 42, 43 and 44.
 
 ### 5.2 Evaluation metrics
 
+<details>
+<summary><b>Definitions of all metrics</b></summary>
+
 | Metric | Definition | Why |
 | --- | --- | --- |
 | **Macro-F1** | mean F1 over negative / neutral / positive | neutral is a minority class |
@@ -414,6 +456,8 @@ All three experiments use seeds 42, 43 and 44.
 | Entity Kendall τ | model vs. human order of aspect terms / brands (≥ 8 mentions) | ranking across reviews |
 | CompSent-19 Macro-F1, cycle rate | BETTER/WORSE prediction; share of cyclic object triads | zero-shot comparison and transitivity |
 | Calibrated RMSE | RMSE after a linear map to 1–9 fitted on the dev set | absolute accuracy (where pointwise should win) |
+
+</details>
 
 ### 5.3 Main comparison (RQ1, RQ2)
 
@@ -494,6 +538,9 @@ Source: [`results/tables/ablations.csv`](results/tables/ablations.csv). Restaura
 
 ### 5.7 Comparison tasks, absolute error and other observations
 
+<details>
+<summary><b>Table: comparison tasks, entity rankings, CompSent-19 and absolute error</b></summary>
+
 | Measure (mean over 3 seeds) | BERT-CLS | CE only | Pointwise | **Ours** | Ours, RoBERTa |
 | --- | --- | --- | --- | --- | --- |
 | Within-sentence accuracy, rest (%) | 67.7 | 76.1 | 77.9 | **80.3** | 82.0 |
@@ -504,6 +551,8 @@ Source: [`results/tables/ablations.csv`](results/tables/ablations.csv). Restaura
 | Calibrated RMSE, positivity (lower is better) | 1.346 | 1.287 | **1.194** | 1.260 | 1.174 |
 
 Sources: [`main_comparison.csv`](results/tables/main_comparison.csv), [`absolute_error_consistency_entities.csv`](results/tables/absolute_error_consistency_entities.csv).
+
+</details>
 
 - **Entity rankings** rest on small sets (26 aspects, 8 brands); a single swapped pair of brands changes τ by about 0.07. Pointwise regression is as good here.
 - **CompSent-19** is above the majority-class level (about 41% Macro-F1) for every model, but varies strongly between seeds. RoBERTa helps most.
@@ -554,7 +603,7 @@ Sentence (rest26_aspect_va_test_688, dim_rest_test):
   order by model score  : meat sandwiches > meatless menu > peanut butter
 ```
 
-Other options: `--find battery` lists matching test sentences, `--sid <id>` shows one sentence, `--seed 43` uses another seed, and `--brands` ranks laptop brands across reviews. See [`demo/README.md`](demo/README.md) for the walkthrough. No video walkthrough is included.
+Other options: `--find battery` lists matching test sentences, `--sid <id>` shows one sentence, `--seed 43` uses another seed, and `--brands` ranks laptop brands across reviews. See [`demo/README.md`](demo/README.md) for the walkthrough. To score **new** sentences instead of the saved test set, train a checkpoint and use `scripts/predict.py` ([§4.4](#44-use-the-model-on-your-own-sentences)). No video walkthrough is included.
 
 ---
 
@@ -562,7 +611,7 @@ Other options: `--find battery` lists matching test sentences, `--sid <id>` show
 
 ### 8.1 Environment
 
-- Python 3.10 or newer; packages in [`requirements.txt`](requirements.txt).
+- Python 3.13 (3.10+ works). [`requirements.txt`](requirements.txt) **pins the exact versions** with which the code, tests and verification were last checked; CI installs the same versions.
 - The experiments were run on Google Colab (NVIDIA Tesla T4, 16 GB) with fp16.
 - The analysis notebooks, demo, tests and verification run on CPU.
 
@@ -586,6 +635,9 @@ A leakage report is written to [`results/eda/leakage.csv`](results/eda/leakage.c
 
 ### 8.3 Configuration
 
+<details>
+<summary><b>Training configuration</b></summary>
+
 | Setting | Value |
 | --- | --- |
 | Encoder | `bert-base-uncased` (`roberta-base` as second encoder) |
@@ -595,13 +647,15 @@ A leakage report is written to [`results/eda/leakage.csv`](results/eda/leakage.c
 | Pairs | ordered gap δ = 0.5, similar gap 0.25, margin m = 1, λ_o = 1; λ_s = 0.1 in main experiments and ablations, 0 in the final model |
 | Seeds | 42, 43, 44 |
 
+</details>
+
 The exact configuration of every run is saved as `config.json` next to its results.
 
 ### 8.4 Validation and integrity checks
 
 ```bash
 python scripts/verify_results.py   # SHA-256 of all frozen results/figures, README numbers vs. CSVs, links, commands
-python -m pytest tests -q          # losses and metrics on toy inputs
+python -m pytest tests -q          # losses and metrics on toy inputs; notebook copies match src/
 ```
 
 ---
@@ -646,6 +700,9 @@ flowchart LR
 
 The complete write-up is in the **[final evaluation report](report/G8_Final_Report.pdf)**. It covers the literature study, methodology with equations and algorithms, all experiments, the ablation study, the comparison with published models, and limitations.
 
+<details>
+<summary><b>References</b></summary>
+
 1. M. Pontiki *et al.*, "SemEval-2014 Task 4: Aspect based sentiment analysis," *SemEval*, 2014.
 2. L.-H. Lee *et al.*, "DimABSA: Building multilingual and multidomain datasets for dimensional aspect-based sentiment analysis," *ACL*, 2026. Data: <https://github.com/DimABSA/DimABSA2026>
 3. A. Panchenko *et al.*, "Categorizing comparative sentences," *Workshop on Argument Mining*, 2019. Data: <https://github.com/uhh-lt/comparative>
@@ -655,8 +712,10 @@ The complete write-up is in the **[final evaluation report](report/G8_Final_Repo
 7. P. W. Koh *et al.*, "Concept bottleneck models," *ICML*, 2020.
 8. Z. Xiao *et al.*, "BERT4GCN," *EMNLP*, 2021 (published BERT/RoBERTa ABSA baselines used for comparison in the report).
 
+</details>
+
 The datasets are **not redistributed** here; please follow their original licences and cite them when you use them.
 
-**Acknowledgements.** We thank our mentor, Saurabh Sharma, for his guidance. AI assistance was used, with the mentor's permission, for literature search, writing and debugging code, and drafting documentation. All experiments were run on Google Colab, and every reported number was checked against the result files (`scripts/verify_results.py` repeats this check).
+**Acknowledgements.** AI assistance was used, with the permission of the course instructor, for literature search, writing and debugging code, and drafting documentation. All experiments were run on Google Colab, and every reported number was checked against the result files (`scripts/verify_results.py` repeats this check).
 
 **Licence.** The code and documentation are released under the [MIT License](LICENSE). The datasets keep their own licences and are not covered by it.

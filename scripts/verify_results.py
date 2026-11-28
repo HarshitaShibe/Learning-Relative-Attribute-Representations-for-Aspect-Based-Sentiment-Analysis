@@ -79,7 +79,7 @@ def check_readme_numbers():
 # 3/4 ------------------------------------------------------------ links and commands
 def check_markdown():
     md_files = [p for p in glob.glob(rel("**", "*.md"), recursive=True)
-                if "external" not in p and "Claude outputs" not in p]
+                if "external" not in p and "local_reports" not in p]
     n_links = n_cmds = 0
     for md in md_files:
         text = open(md, encoding="utf8").read()
