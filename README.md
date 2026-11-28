@@ -9,10 +9,12 @@
 ![Transformers](https://img.shields.io/badge/%F0%9F%A4%97%20Transformers-4.40%2B-FFD21E)
 ![Seeds](https://img.shields.io/badge/runs-3%20seeds%20%2B%20paired%20bootstrap-2a78d6)
 ![GPU](https://img.shields.io/badge/trained%20on-Colab%20T4-F9AB00?logo=googlecolab&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-green)
+![Tests](https://img.shields.io/badge/tests-8%20passing-brightgreen)
 
 Course project · Data Science Fundamentals (UNC 514) · Thapar Institute of Engineering and Technology · Group G8
 
-Harshita Shibe, Saurabh Sharma · Mentor: Manav Malhotra
+**Harshita Shibe** · Mentor: **Saurabh Sharma**
 
 📄 **[Final evaluation report (PDF)](report/G8_Final_Report.pdf)** · 💻 **[GitHub repository](https://github.com/HarshitaShibe/Learning-Relative-Attribute-Representations-for-Aspect-Based-Sentiment-Analysis)**
 
@@ -30,7 +32,7 @@ Harshita Shibe, Saurabh Sharma · Mentor: Manav Malhotra
 6. [Results gallery](#6-results-gallery)
 7. [Demo](#7-demo)
 8. [Reproducibility](#8-reproducibility)
-9. [Limitations and future work](#9-limitations-and-future-work)
+9. [How the design evolved](#how-the-design-evolved) · [Limitations and future work](#9-limitations-and-future-work)
 10. [Datasets, references and acknowledgements](#10-datasets-references-and-acknowledgements)
 
 ---
@@ -56,6 +58,30 @@ The learned scores are then used to **compare**:
 - aspects within one sentence,
 - aspect terms and laptop brands across many reviews,
 - the two objects in comparative sentences (CompSent-19, never used for training).
+
+```mermaid
+flowchart LR
+    R["Review sentence<br/><i>the meat sandwiches were phenomenal,<br/>can't vouch for the peanut butter</i>"] --> A1["aspect: meat sandwiches"]
+    R --> A2["aspect: peanut butter"]
+    A1 --> E["Shared aspect-aware<br/>BERT encoder"]
+    A2 --> E
+    E --> P["Positivity r_P"]
+    E --> S["Opinion strength r_S"]
+    E --> C["Polarity class"]
+    P --> Q1{{"Which aspect is<br/>liked more?"}}
+    P --> Q2{{"Which brand is<br/>reviewed better?"}}
+    P --> Q3{{"X better than Y?<br/>(zero-shot)"}}
+    S --> Q4{{"How strongly is it<br/>expressed?"}}
+    classDef ours fill:#fdebe3,stroke:#eb6834,color:#191919
+    classDef task fill:#e8f1fc,stroke:#257de0,color:#191919
+    class P,S ours
+    class Q1,Q2,Q3,Q4 task
+```
+
+### At a glance
+
+<p align="center"><img src="figures/readme/headline_ranking.png" width="900" alt="Ranking accuracy of the four BERT models against human ratings"></p>
+<p align="center"><sub>Drawn from <a href="results/tables/main_comparison.csv"><code>results/tables/main_comparison.csv</code></a> by <code>scripts/make_readme_figures.py</code>. Pairwise training on the same data beats pointwise regression, and both beat scores read from a classifier.</sub></p>
 
 <p align="center"><img src="figures/diagrams/example_sentence_scores.png" width="760" alt="Human valence and model positivity for three aspects of one test sentence"></p>
 <p align="center"><sub>A DimABSA restaurant test sentence. Top: human valence. Bottom: positivity scores of the final model (seed 42, read from <code>results/robustness/scores/rabert__seed42.csv</code>). The model reproduces the human order.</sub></p>
@@ -119,6 +145,26 @@ Every step draws two batches:
 
 Both batches pass through the shared model, and the parameters are updated with the sum of their losses. The epoch with the best **validation Macro-F1** is kept (a 15% stratified split of SemEval restaurants).
 
+```mermaid
+sequenceDiagram
+    autonumber
+    participant SS as SemEval sampler<br/>(class-balanced)
+    participant DS as DimABSA sampler
+    participant M as Shared model
+    participant L as Losses
+    participant O as AdamW
+    loop every training step
+        SS->>M: 16 aspects with labels
+        M->>L: class probabilities + r_P, r_S
+        L-->>L: cross-entropy + label pairs (hinge)
+        DS->>M: 16 aspects with valence V
+        M->>L: r_P, r_S
+        L-->>L: rating pairs (hinge), same dataset only
+        L->>O: summed loss, gradients clipped at 1.0
+    end
+    Note over M,O: after each epoch: validation Macro-F1,<br/>keep the best epoch (3 epochs in total)
+```
+
 ### 2.5 Using the scores (`src/ra_eval.py`)
 
 | Task | How |
@@ -127,6 +173,33 @@ Both batches pass through the shared model, and the parameters are updated with 
 | Entity ranking | mean `r_P` over all mentions of an aspect term or brand (≥ 8 mentions) |
 | Comparative sentences (zero-shot) | each object is scored as an aspect, and the sentence prefers the object with the higher `r_P` |
 | Unseen *conflict* class (zero-shot) | Gaussian per class in `(r_P, r_S)` space; conflict is modelled as lying between the negative and positive classes |
+
+How every test set feeds the evaluation:
+
+```mermaid
+flowchart LR
+    subgraph T[Test sets]
+        T1[SemEval-2014<br/>restaurants + laptops]
+        T2[DimABSA<br/>restaurants + laptops]
+        T3[CompSent-19]
+        T4[SemEval conflict aspects]
+    end
+    subgraph M[What is measured]
+        M1[Macro-F1, per-class recall,<br/>confusion matrices]
+        M2[Pairwise ranking accuracy,<br/>Spearman, Kendall, RMSE]
+        M3[Within-sentence accuracy]
+        M4[Entity ranking:<br/>aspect terms, brands]
+        M5[Zero-shot BETTER / WORSE,<br/>cycle rate]
+        M6[Zero-shot conflict AUROC]
+    end
+    T1 --> M1
+    T2 --> M2
+    T2 --> M3
+    T2 --> M4
+    T3 --> M5
+    T4 --> M6
+    M1 & M2 & M3 & M4 & M5 & M6 --> B[(3 seeds +<br/>paired bootstrap)]
+```
 
 ### 2.6 Baselines
 
@@ -159,6 +232,7 @@ A longer write-up with every equation is in [`docs/METHODOLOGY.md`](docs/METHODO
 ```
 ABSA/
 ├── README.md
+├── LICENSE                       MIT
 ├── requirements.txt
 ├── report/
 │   └── G8_Final_Report.pdf       final evaluation report (28 pages)
@@ -176,6 +250,7 @@ ABSA/
 │   ├── plot_ra.py                figures for one experiment folder
 │   ├── human_eval.py             builds / scores the pairwise human-evaluation form
 │   ├── verify_results.py         integrity checks (checksums, README numbers, links, commands)
+│   ├── make_readme_figures.py    overview charts for this README, drawn from results/tables
 │   └── preliminary/              earlier label-ranking model (run_experiments, compare, explain)
 ├── notebooks/
 │   ├── 01_EDA.ipynb                        exploratory analysis (executed)
@@ -195,6 +270,7 @@ ABSA/
 │   └── preliminary_label_ranking/  earlier model (historical)
 ├── figures/
 │   ├── diagrams/                 architecture, pipeline, pair construction, example sentence
+│   ├── readme/                   overview charts drawn from the saved tables
 │   ├── eda/  analysis/  robustness/  main_experiments/  component_ablations/
 ├── demo/                         compare_aspects.py: explore the saved model scores (no GPU)
 ├── tests/                        unit tests for the losses and metrics (CPU, seconds)
@@ -234,6 +310,7 @@ ABSA/
 | 7 | `scripts/run_robust.py` (= notebook 04) | dev-set tuning, final BERT/RoBERTa comparison, pair bank | **once** (about 2.5 h) | step 1, GPU |
 | 8 | `notebooks/05_Results_Analysis.ipynb` | final tables (`results/tables`) and figures (`figures/analysis`) | after 5–7, or directly on the frozen results | results of 5–7 |
 | 9 | `scripts/plot_ra.py` | per-experiment figures | optional | results of 5 or 6 |
+| 9b | `python scripts/make_readme_figures.py` | redraw the two overview charts in this README | optional | `results/tables`, `results/eda` |
 | 10 | `python demo/compare_aspects.py` | explore saved model scores | any time | pandas, frozen results |
 | — | `scripts/human_eval.py make` | rebuild the human-evaluation form | **do not rerun**; the form is already built | `results/main_experiments` |
 | — | `scripts/preliminary/*` | earlier label-ranking model | optional, historical | step 1, GPU |
@@ -285,6 +362,36 @@ python scripts/plot_ra.py --res results/main_experiments --out figures/main_expe
 ## 5. Results and evaluation
 
 ### 5.1 Experimental protocol
+
+```mermaid
+flowchart LR
+    subgraph E1["Main experiments · run_ra.py --suite all · notebook 02"]
+        a1[Ours, λ_s = 0.1]:::ours
+        a2[BERT-CLS]
+        a3[Aspect pooling, CE only]
+        a4[Pointwise regression]
+        a5[4 ablations:<br/>labels only · no similar pairs ·<br/>+ arousal · bottleneck]
+        a6[Ours + pointwise<br/>trained on laptops]
+    end
+    subgraph E2["Component ablations · run_ra.py --suite extra · notebook 03"]
+        b1[Ours]:::ours
+        b2[no positivity loss · no opinion-strength loss ·<br/>no classification loss]
+    end
+    subgraph E3["Robustness · run_robust.py · notebook 04"]
+        c0[Dev tuning: λ_s × margin<br/>→ λ_s = 0, m = 1]
+        c1[Ours vs pointwise, BERT]:::ours
+        c2[Ours vs pointwise, RoBERTa]:::ours
+        c3[Ours + pair memory bank]
+        c0 --> c1
+    end
+    E1 --> R[(results/)]
+    E2 --> R
+    E3 --> R
+    R --> N[05_Results_Analysis.ipynb<br/>→ results/tables + figures/analysis]
+    classDef ours fill:#fdebe3,stroke:#eb6834,color:#191919
+```
+
+All three experiments use seeds 42, 43 and 44.
 
 | Item | Setting |
 | --- | --- |
@@ -461,6 +568,8 @@ Other options: `--find battery` lists matching test sentences, `--sid <id>` show
 
 ### 8.2 Datasets
 
+<p align="center"><img src="figures/readme/data_overview.png" width="760" alt="Number of aspects per dataset split"></p>
+
 | Dataset | How to get it | Used for |
 | --- | --- | --- |
 | SemEval-2014 Task 4 (restaurants, laptops) | official release; put the 4 XML files in `data/` ([`data/README.md`](data/README.md)) | class labels, classification tests |
@@ -493,6 +602,23 @@ The exact configuration of every run is saved as `config.json` next to its resul
 ```bash
 python scripts/verify_results.py   # SHA-256 of all frozen results/figures, README numbers vs. CSVs, links, commands
 python -m pytest tests -q          # losses and metrics on toy inputs
+```
+
+---
+
+## How the design evolved
+
+Every step below is backed by saved results, so the design decisions can be traced.
+
+```mermaid
+flowchart LR
+    s1["<b>Preliminary</b><br/>aspect pooling + ranking<br/>on class labels only<br/>Macro-F1 75.8"] --> s2["<b>Bottleneck attempt</b><br/>classifier sees only<br/>3 attribute scores<br/>Macro-F1 60.4 ± 10.3"]
+    s2 -->|classifier moved to z,<br/>arousal dropped| s3["<b>Main experiments</b><br/>2 attributes, 3 baselines,<br/>ablations, cross-domain"]
+    s3 --> s4["<b>Component ablations</b><br/>each loss removed"]
+    s4 --> s5["<b>Robustness</b><br/>dev tuning → λ_s = 0<br/>RoBERTa · pair bank"]
+    s5 --> s6["<b>Final model</b><br/>Macro-F1 77.4<br/>P rank 87.2 · S rank 77.3"]
+    classDef fin fill:#fdebe3,stroke:#eb6834,color:#191919
+    class s6 fin
 ```
 
 ---
@@ -531,6 +657,6 @@ The complete write-up is in the **[final evaluation report](report/G8_Final_Repo
 
 The datasets are **not redistributed** here; please follow their original licences and cite them when you use them.
 
-**Acknowledgements.** We thank our mentor, Manav Malhotra, for guidance. Claude (Anthropic) was used, with the mentor's permission, for literature search, writing and debugging code, and drafting documentation. All experiments were run by the authors on Google Colab, and every reported number was checked against the result files (`scripts/verify_results.py` repeats this check).
+**Acknowledgements.** We thank our mentor, Saurabh Sharma, for his guidance. Claude (Anthropic) was used, with the mentor's permission, for literature search, writing and debugging code, and drafting documentation. All experiments were run on Google Colab, and every reported number was checked against the result files (`scripts/verify_results.py` repeats this check).
 
-**Licence.** No licence has been chosen yet. Until one is added, all rights are reserved by the authors.
+**Licence.** The code and documentation are released under the [MIT License](LICENSE). The datasets keep their own licences and are not covered by it.

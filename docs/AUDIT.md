@@ -62,7 +62,9 @@ No model, loss, metric, hyperparameter or random seed was changed. Every saved r
 | `demo/compare_aspects.py`, `demo/sample_output.txt`, `demo/README.md` | demo built on the saved model scores (real outputs, no GPU) |
 | `figures/diagrams/*.png`, `docs/pipeline.dot` | architecture, pipeline, pair-construction diagrams; an example sentence drawn from saved scores |
 | `docs/METHODOLOGY.md`, `docs/RESULTS_FILES.md`, `docs/AUDIT.md` | documentation |
-| `report/G8_Final_Report.pdf` | final evaluation report, added at the authors' request |
+| `report/G8_Final_Report.pdf` | final evaluation report, added at the author's request |
+| `LICENSE` | MIT License for the code and documentation (datasets excluded) |
+| `scripts/make_readme_figures.py`, `figures/readme/*.png` | overview charts for the README, drawn from `results/tables` and `results/eda` |
 
 ## 6. Verification performed
 
@@ -80,7 +82,6 @@ The smoke runs used tiny randomly initialised models and wrote to temporary fold
 
 ## 7. Items that need manual attention
 
-- **Licence.** No licence was added, because the licensing terms are not known. Choose one (for example MIT) before making the repository public, if the course allows it.
-- **Git.** The folder is not yet a Git repository. Run `git init`, then check `git status` to confirm that `Claude outputs/`, `data/*.xml` and `external/` are ignored.
+- **Git.** The repository was pushed to GitHub. The pushed tree was checked: it contains no caches, reports folder or datasets.
 - **Demo video.** None exists. `demo/README.md` explains how to add one.
 - **Human evaluation.** Responses were never collected; this is stated as a limitation everywhere.
