@@ -331,8 +331,8 @@ ABSA/
 | 9 | `scripts/plot_ra.py` | per-experiment figures | optional | results of 5 or 6 |
 | 9b | `python scripts/make_readme_figures.py` | redraw the two overview charts in this README | optional | `results/tables`, `results/eda` |
 | 10 | `python demo/compare_aspects.py` | explore saved model scores | any time | pandas, frozen results |
-| 11 | `scripts/train_final.py` (= notebook 06) | train the final model once and **save a checkpoint** | optional, once (about 15–20 min on a T4) | step 1, GPU |
-| 12 | `scripts/predict.py` | score **new sentences** with the checkpoint | any time after 11 | checkpoint from 11 |
+| 11 | `scripts/train_final.py` (= notebook 06) | train the final model once and **save a checkpoint** | optional: a checkpoint is already published as a Release (§4.4) | step 1, GPU |
+| 12 | `scripts/predict.py` | score **new sentences** with the checkpoint | any time | released checkpoint, or step 11 |
 | — | `scripts/human_eval.py make` | rebuild the human-evaluation form | **do not rerun**; the form is already built | `results/main_experiments` |
 | — | `scripts/preliminary/*` | earlier label-ranking model | optional, historical | step 1, GPU |
 
@@ -383,18 +383,49 @@ python scripts/plot_ra.py --res results/main_experiments --out figures/main_expe
 
 **Smoke test (CPU, minutes):** add `--limit 64 --epochs 1 --seeds 42 --abl_seeds 42 --cross_seeds` to any `run_ra.py` command, and `--limit 64 --epochs 1 --seeds 42 --skip_tune` to `run_robust.py`. Write the output to a scratch folder, not to `results/`.
 
-### 4.4 Use the model on your own sentences
+### 4.4 Use the trained model on your own sentences
 
-The experiment scripts evaluate and then discard each model, so the repository contains **no trained weights**. [`scripts/train_final.py`](scripts/train_final.py) trains the final model once, with exactly the settings of the robustness experiment (BERT-base, λ_s = 0, margin 1). It saves a checkpoint and prints that checkpoint's test metrics next to the reported 3-seed values. [`scripts/predict.py`](scripts/predict.py) then scores any sentence:
+A trained checkpoint of the final model (BERT-base, relative attributes, λ_s = 0, margin 1, seed 42) is published as a **[GitHub Release](https://github.com/HarshitaShibe/Learning-Relative-Attribute-Representations-for-Aspect-Based-Sentiment-Analysis/releases)** asset: `ra_bert_seed42.zip`, about 405 MB. It is not stored in Git because of its size.
 
 ```bash
-python scripts/train_final.py --data data --dim $DIM --out checkpoints/ra_bert_seed42      # GPU, ~15-20 min
+# 1. download and unzip the checkpoint (or download it from the Releases page)
+curl -L -o ra_bert_seed42.zip https://github.com/HarshitaShibe/Learning-Relative-Attribute-Representations-for-Aspect-Based-Sentiment-Analysis/releases/download/v1.0/ra_bert_seed42.zip
+mkdir -p checkpoints && unzip ra_bert_seed42.zip -d checkpoints
+
+# 2. score your own sentences (CPU is enough)
 python scripts/predict.py --model checkpoints/ra_bert_seed42 \
-    --sentence "The food was amazing but the service was painfully slow" --aspects food service
+    --sentence "Battery life is great, the screen is fine and the keyboard is terrible" \
+    --aspects "battery life" screen keyboard
 python scripts/predict.py --model checkpoints/ra_bert_seed42 --csv my_aspects.csv --out scored.csv
 ```
 
-For every aspect, the output gives the predicted class, the three class probabilities, positivity and opinion strength, and the order of the aspects from most to least positively described. On Colab, [`notebooks/06_Train_and_Predict_Colab.ipynb`](notebooks/06_Train_and_Predict_Colab.ipynb) does all of this and lets you download the checkpoint (about 420 MB). The checkpoint is too large for Git, so `checkpoints/` is ignored; publish it as a GitHub Release asset or on the Hugging Face Hub if you want to share it.
+Real output of the published checkpoint (full output in [`demo/predict_sample_output.txt`](demo/predict_sample_output.txt)):
+
+```text
+      aspect predicted  p_negative  p_neutral  p_positive  positivity  opinion_strength
+battery life  positive       0.003      0.005       0.992       2.603             1.144
+      screen  positive       0.028      0.070       0.902       1.330            -0.147
+    keyboard  negative       0.990      0.005       0.005      -3.032             1.328
+
+most to least positively described: battery life > screen > keyboard
+```
+
+*"Fine"* is still classified as positive, but the attributes show more than the label can. The screen is described **less positively** than the battery, and with the **weakest opinion** of the three aspects.
+
+**The checkpoint was verified against the saved results.**
+- Its test metrics equal the seed-42 run of the robustness experiment exactly: rest Macro-F1 77.00, positivity ranking 87.18 (rest) and 85.79 (laptop), opinion-strength ranking 77.77 and 74.97 (see `meta.json`).
+- On the first 300 DimABSA restaurant test aspects, its CPU scores differ from the saved GPU scores in [`results/robustness/scores/rabert__seed42.csv`](results/robustness/scores/rabert__seed42.csv) by at most 0.005, the difference between fp16 and fp32 (Spearman ρ = 0.99999).
+
+<details>
+<summary><b>Train the checkpoint yourself</b></summary>
+
+[`scripts/train_final.py`](scripts/train_final.py) trains the final model with exactly the settings of the robustness experiment, saves the checkpoint, and prints its test metrics next to the reported 3-seed values. On Colab, [`notebooks/06_Train_and_Predict_Colab.ipynb`](notebooks/06_Train_and_Predict_Colab.ipynb) does the same and lets you download the zip.
+
+```bash
+python scripts/train_final.py --data data --dim $DIM --out checkpoints/ra_bert_seed42      # GPU, ~15-20 min
+```
+
+</details>
 
 ---
 
@@ -603,7 +634,7 @@ Sentence (rest26_aspect_va_test_688, dim_rest_test):
   order by model score  : meat sandwiches > meatless menu > peanut butter
 ```
 
-Other options: `--find battery` lists matching test sentences, `--sid <id>` shows one sentence, `--seed 43` uses another seed, and `--brands` ranks laptop brands across reviews. See [`demo/README.md`](demo/README.md) for the walkthrough. To score **new** sentences instead of the saved test set, train a checkpoint and use `scripts/predict.py` ([§4.4](#44-use-the-model-on-your-own-sentences)). No video walkthrough is included.
+Other options: `--find battery` lists matching test sentences, `--sid <id>` shows one sentence, `--seed 43` uses another seed, and `--brands` ranks laptop brands across reviews. See [`demo/README.md`](demo/README.md) for the walkthrough. To score **new** sentences instead of the saved test set, download the released checkpoint and use `scripts/predict.py` ([§4.4](#44-use-the-trained-model-on-your-own-sentences)). No video walkthrough is included.
 
 ---
 

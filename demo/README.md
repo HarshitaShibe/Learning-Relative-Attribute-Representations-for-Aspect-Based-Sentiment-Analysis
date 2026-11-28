@@ -29,7 +29,7 @@ python demo/compare_aspects.py --brands                       # laptop brands ra
 
 ## Scoring new sentences
 
-This demo uses saved test-set scores. To score sentences of your own, train a checkpoint with `scripts/train_final.py` (or `notebooks/06_Train_and_Predict_Colab.ipynb`) and run `scripts/predict.py`; see the main README, §4.4.
+This demo uses saved test-set scores. To score sentences of your own, download the released checkpoint `ra_bert_seed42.zip` from the repository's Releases page and run `scripts/predict.py`; see the main README, §4.4. [`predict_sample_output.txt`](predict_sample_output.txt) shows real output of that checkpoint.
 
 ## Video
 

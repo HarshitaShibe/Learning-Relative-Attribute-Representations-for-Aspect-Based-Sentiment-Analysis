@@ -1,0 +1,14 @@
+$ python scripts/predict.py --model checkpoints/ra_bert_seed42 --sentence "The food was amazing but the service was painfully slow" --aspects food service
+ aspect predicted  p_negative  p_neutral  p_positive  positivity  opinion_strength  aspect_found_in_sentence
+   food  positive       0.006      0.004       0.990       4.220             3.307                      True
+service  negative       0.994      0.003       0.003      -2.766             0.589                      True
+
+most to least positively described: food > service
+
+$ python scripts/predict.py --model checkpoints/ra_bert_seed42 --sentence "Battery life is great, the screen is fine and the keyboard is terrible" --aspects "battery life" screen keyboard
+      aspect predicted  p_negative  p_neutral  p_positive  positivity  opinion_strength  aspect_found_in_sentence
+battery life  positive       0.003      0.005       0.992       2.603             1.144                      True
+      screen  positive       0.028      0.070       0.902       1.330            -0.147                      True
+    keyboard  negative       0.990      0.005       0.005      -3.032             1.328                      True
+
+most to least positively described: battery life > screen > keyboard

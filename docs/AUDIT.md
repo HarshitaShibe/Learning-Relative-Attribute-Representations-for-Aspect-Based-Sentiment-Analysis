@@ -98,3 +98,4 @@ The smoke runs used tiny randomly initialised models and wrote to temporary fold
 | README too long | details (tree, full commands, metric definitions, secondary tables, configuration, references, two diagrams) moved into collapsible sections |
 | Line endings could break the checksums on Windows | `.gitattributes` turns off end-of-line conversion for `results/` and marks `figures/` as binary |
 | Local report folder name in `.gitignore` | the old local report folder is no longer in the project; `.gitignore` and `scripts/verify_results.py` now refer to a neutral `local_reports/` folder for any local copies |
+| No published weights | The checkpoint `ra_bert_seed42.zip`, trained with notebook 06, is published as a GitHub Release asset (v1.0). Its test metrics equal the saved seed-42 robustness run exactly. Its scores on 300 test aspects match `results/robustness/scores/rabert__seed42.csv` within 0.005 (fp16 vs. fp32) |
