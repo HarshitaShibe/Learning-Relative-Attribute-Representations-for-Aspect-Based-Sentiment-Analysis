@@ -657,6 +657,6 @@ The complete write-up is in the **[final evaluation report](report/G8_Final_Repo
 
 The datasets are **not redistributed** here; please follow their original licences and cite them when you use them.
 
-**Acknowledgements.** We thank our mentor, Saurabh Sharma, for his guidance. Claude (Anthropic) was used, with the mentor's permission, for literature search, writing and debugging code, and drafting documentation. All experiments were run on Google Colab, and every reported number was checked against the result files (`scripts/verify_results.py` repeats this check).
+**Acknowledgements.** We thank our mentor, Saurabh Sharma, for his guidance. AI assistance was used, with the mentor's permission, for literature search, writing and debugging code, and drafting documentation. All experiments were run on Google Colab, and every reported number was checked against the result files (`scripts/verify_results.py` repeats this check).
 
 **Licence.** The code and documentation are released under the [MIT License](LICENSE). The datasets keep their own licences and are not covered by it.
