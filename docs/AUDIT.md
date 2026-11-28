@@ -62,7 +62,7 @@ No model, loss, metric, hyperparameter or random seed was changed. Every saved r
 | `demo/compare_aspects.py`, `demo/sample_output.txt`, `demo/README.md` | demo built on the saved model scores (real outputs, no GPU) |
 | `figures/diagrams/*.png`, `docs/pipeline.dot` | architecture, pipeline, pair-construction diagrams; an example sentence drawn from saved scores |
 | `docs/METHODOLOGY.md`, `docs/RESULTS_FILES.md`, `docs/AUDIT.md` | documentation |
-| `report/G8_Final_Report.pdf` | final evaluation report, added at the author's request |
+| `report/G8_Final_Report_Data_Science.pdf`, `.docx` | final evaluation report (PDF and its Word source), added at the author's request; replaces the earlier `G8_Final_Report.pdf` |
 | `LICENSE` | MIT License for the code and documentation (datasets excluded) |
 | `scripts/make_readme_figures.py`, `figures/readme/*.png` | overview charts for the README, drawn from `results/tables` and `results/eda` |
 

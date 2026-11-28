@@ -1,12 +1,17 @@
-"""Overview charts for the README, drawn from the saved tables (no training).
+"""Overview figures for the README, drawn from the saved tables (no training).
 
     python scripts/make_readme_figures.py      # writes figures/readme/*.png
+
+research_summary.png  architecture + key result comparison (the landing-page figure)
+headline_ranking.png  ranking accuracy of the four BERT models (results section)
+data_overview.png     dataset sizes after preprocessing
 """
 import os
 
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt   # noqa: E402
+from matplotlib.patches import FancyBboxPatch   # noqa: E402
 import pandas as pd               # noqa: E402
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
@@ -22,6 +27,71 @@ plt.rcParams.update({"font.size": 10, "axes.edgecolor": BASE, "axes.labelcolor":
 def mean_sd(cell):
     m, s = str(cell).split("±")
     return float(m), float(s)
+
+
+def _box(ax, x, y, w, h, text, fc="#ffffff", ec=BASE, fs=9.5, bold=False, color=INK):
+    ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.008,rounding_size=0.018",
+                                fc=fc, ec=ec, lw=1.3))
+    ax.text(x + w / 2, y + h / 2, text, ha="center", va="center", fontsize=fs, color=color,
+            fontweight="bold" if bold else "normal", linespacing=1.35)
+
+
+def _arrow(ax, x0, y0, x1, y1, color=INK2):
+    ax.annotate("", xy=(x1, y1), xytext=(x0, y0), arrowprops=dict(arrowstyle="-|>", color=color, lw=1.3,
+                                                                    shrinkA=0, shrinkB=0))
+
+
+def research_summary():
+    t = pd.read_csv(os.path.join(TAB, "tables", "main_comparison.csv"), index_col=0)
+    fig = plt.figure(figsize=(13.5, 5.2))
+    # ---- left: architecture -------------------------------------------------------------
+    ax = fig.add_axes([0.0, 0.0, 0.56, 1.0]); ax.set_xlim(0, 1); ax.set_ylim(0, 1); ax.axis("off")
+    ax.text(0.02, 0.95, "Architecture", fontsize=13, fontweight="bold", color=INK)
+    _box(ax, 0.02, 0.70, 0.30, 0.13, "[CLS] sentence [SEP] aspect [SEP]\n\"…the keyboard is terrible\" · keyboard", fs=8.8)
+    _box(ax, 0.02, 0.49, 0.30, 0.12, "BERT-base encoder", fc="#e8f1fc", ec=BLUE, bold=True)
+    _box(ax, 0.02, 0.24, 0.30, 0.16, "Aspect-aware attention pooling\naspect tokens = query · sentence only\n+ distance prior  →  z", fs=8.8)
+    _arrow(ax, 0.17, 0.70, 0.17, 0.61); _arrow(ax, 0.17, 0.49, 0.17, 0.40)
+    heads = [("Positivity  r_P = w_P · z", 0.68, True), ("Opinion strength  r_S = w_S · z", 0.47, True),
+             ("Polarity class  softmax(Wz + b)", 0.26, False)]
+    for txt, y, ours in heads:
+        _box(ax, 0.42, y, 0.26, 0.12, txt, fc="#fdebe3" if ours else "#ffffff", ec=ORANGE if ours else BASE, fs=9.2,
+             bold=ours)
+        _arrow(ax, 0.32, 0.32, 0.42, y + 0.06)
+    _box(ax, 0.75, 0.57, 0.23, 0.23, "Pairwise hinge loss\nordered pairs (gap > 0.5)\nsame dataset only:\nSemEval labels +\nDimABSA valence", fs=8.6)
+    _box(ax, 0.75, 0.26, 0.23, 0.12, "Cross-entropy\n(SemEval labels)", fs=8.6)
+    _arrow(ax, 0.68, 0.74, 0.75, 0.70); _arrow(ax, 0.68, 0.53, 0.75, 0.64); _arrow(ax, 0.68, 0.32, 0.75, 0.32)
+    ax.text(0.02, 0.10, "Scores are relative: they rank aspects within a sentence, across reviews (brands),\n"
+            "and resolve comparative sentences zero-shot.", fontsize=9, color=INK2, va="center")
+    # ---- right: key result ----------------------------------------------------------------
+    models = [("BERT-CLS (classifier scores)", "BERT-CLS (scores from classifier)"),
+              ("Classifier, aspect pooling", "Aspect pooling, classification only"),
+              ("Pointwise regression, same data", "Pointwise regression"),
+              ("Relative attributes (ours)", "RA (final, tuned)")]
+    panels = [("dimRest_positivity_rank_acc", "Positivity", (80, 90)),
+              ("dimRest_opinion_strength_rank_acc", "Opinion strength", (62, 81))]
+    for k, (col, title, xl) in enumerate(panels):
+        ax2 = fig.add_axes([0.715 + k * 0.148, 0.22, 0.125, 0.58])
+        for y, (label, key) in enumerate(models[::-1]):
+            m, sd = mean_sd(t.loc[key, col])
+            ours = "ours" in label
+            c = ORANGE if ours else BLUE
+            ax2.errorbar(m, y, xerr=sd, fmt="o", ms=8 if ours else 6.5, color=c, ecolor=c, elinewidth=2,
+                         markeredgecolor="white", markeredgewidth=1.5, zorder=3)
+            ax2.text(m, y + 0.28, f"{m:.1f}", ha="center", fontsize=8.5, color=INK,
+                     fontweight="bold" if ours else "normal")
+        ax2.set_xlim(*xl); ax2.set_ylim(-0.6, 3.7)
+        ax2.set_yticks(range(4))
+        ax2.set_yticklabels([l for l, _ in models[::-1]] if k == 0 else [], fontsize=9)
+        ax2.tick_params(axis="y", length=0); ax2.tick_params(axis="x", labelsize=8)
+        ax2.grid(axis="x", color=GRID); ax2.set_axisbelow(True)
+        ax2.set_title(title, fontsize=10.5, fontweight="bold", color=INK, loc="left")
+    fig.text(0.57, 0.95, "Key result: closer to human ratings", fontsize=13, fontweight="bold", color=INK)
+    fig.text(0.57, 0.885, "pairwise accuracy vs. DimABSA human valence, restaurants, BERT-base, mean ± sd over 3 seeds (%)",
+             fontsize=8.5, color=INK2)
+    fig.text(0.57, 0.08, "Same data and encoder: pairs beat pointwise regression by +1.1 / +1.8 points (3/3 seeds),\n"
+             "+2.9 on close pairs; restaurant Macro-F1 77.4%, the highest of the four BERT models.", fontsize=9, color=INK)
+    fig.savefig(os.path.join(OUT, "research_summary.png"), facecolor="white")
+    plt.close(fig)
 
 
 def headline():
@@ -82,6 +152,7 @@ def data_overview():
 
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
+    research_summary()
     headline()
     data_overview()
     print("figures in", OUT)

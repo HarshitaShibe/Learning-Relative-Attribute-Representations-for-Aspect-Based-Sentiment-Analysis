@@ -1,0 +1,4 @@
+sentence,aspect,predicted,p_negative,p_neutral,p_positive,positivity,opinion_strength,aspect_found_in_sentence
+"I can't vouch for the peanut butter or meatless menu , but the meat sandwiches that we bought were absolutely phenomenal",peanut butter,negative,0.99,0.006,0.004,-2.504,0.426,True
+"I can't vouch for the peanut butter or meatless menu , but the meat sandwiches that we bought were absolutely phenomenal",meatless menu,negative,0.974,0.018,0.007,-2.009,0.139,True
+"I can't vouch for the peanut butter or meatless menu , but the meat sandwiches that we bought were absolutely phenomenal",meat sandwiches,positive,0.003,0.004,0.992,4.165,2.976,True

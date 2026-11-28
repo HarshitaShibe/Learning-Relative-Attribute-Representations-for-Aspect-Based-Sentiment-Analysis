@@ -33,4 +33,11 @@ This demo uses saved test-set scores. To score sentences of your own, download t
 
 ## Video
 
-No demonstration video was recorded for this submission. To add one, place the file (or a link to it) in this folder, for example `demo/walkthrough.mp4` or a YouTube/Drive link, and reference it here. Large video files are better linked than committed.
+[`demo.mp4`](demo.mp4) is an 84-second silent walkthrough (1280×720). It covers:
+- one sentence and its aspect terms;
+- the command that runs the model, and the predicted sentiment with probabilities;
+- positivity and opinion-strength scores, and the resulting ranking;
+- a DimABSA test sentence compared with human ratings;
+- the laptop-brand ranking, and the key result.
+
+Every number in it is a real output: the sentence scores come from `scripts/predict.py` with the v1.0 checkpoint ([`video_data/`](video_data)), and the human ratings and brand table come from the saved results. [`make_demo_video.py`](make_demo_video.py) re-renders it; this needs ffmpeg and the Inter and DejaVu Sans Mono fonts. Note that the model **scores** aspect terms but does not **extract** them: the aspects are given as input, as in SemEval aspect-term sentiment analysis.

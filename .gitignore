@@ -5,6 +5,7 @@ external/
 # local working copies of the written reports (the final report is in report/)
 local_reports/
 *.docx
+!report/*.docx
 
 # Python / notebooks
 __pycache__/
@@ -33,3 +34,6 @@ smoke*/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# demo video intermediate files
+demo/video_build/

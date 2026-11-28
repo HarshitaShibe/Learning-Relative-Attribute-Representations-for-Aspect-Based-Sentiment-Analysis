@@ -2,30 +2,56 @@
 
 # Learning Relative Attribute Representations for Aspect-Based Sentiment Analysis
 
-**Learning how strongly opinions are expressed, and which aspect is liked more, from ordered pairs of aspects**
+**Not just *is it positive?*, but *how positive, how strong, and better than what?***
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-2.x-EE4C2C?logo=pytorch&logoColor=white)
-![Transformers](https://img.shields.io/badge/%F0%9F%A4%97%20Transformers-4.40%2B-FFD21E)
-![Seeds](https://img.shields.io/badge/runs-3%20seeds%20%2B%20paired%20bootstrap-2a78d6)
-![GPU](https://img.shields.io/badge/trained%20on-Colab%20T4-F9AB00?logo=googlecolab&logoColor=white)
-![License](https://img.shields.io/badge/license-MIT-green)
 [![CI](https://github.com/HarshitaShibe/Learning-Relative-Attribute-Representations-for-Aspect-Based-Sentiment-Analysis/actions/workflows/ci.yml/badge.svg)](https://github.com/HarshitaShibe/Learning-Relative-Attribute-Representations-for-Aspect-Based-Sentiment-Analysis/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-2.15-EE4C2C?logo=pytorch&logoColor=white)
+![Transformers](https://img.shields.io/badge/%F0%9F%A4%97%20Transformers-5.22-FFD21E)
+![License](https://img.shields.io/badge/license-MIT-green)
 
-Course project · Data Science Fundamentals (UNC 514) · Thapar Institute of Engineering and Technology · Group G8
+**Harshita Shibe**<sup>1</sup> · **Saurabh Sharma**<sup>1</sup> · **Manav Malhotra**<sup>2</sup><br/>
+<sub><sup>1</sup> Dept. of Electronics and Communication Engineering · <sup>2</sup> Dept. of Computer Science and Engineering · Thapar Institute of Engineering and Technology, Patiala<br/>Course project, Data Science Fundamentals (UNC 514), Group G8</sub>
 
-**Harshita Shibe**<sup>1</sup> · **Saurabh Sharma**<sup>1</sup> · **Manav Malhotra**<sup>2</sup>
-
-<sub><sup>1</sup> Department of Electronics and Communication Engineering · <sup>2</sup> Department of Computer Science and Engineering<br/>Thapar Institute of Engineering and Technology, Patiala, India</sub>
-
-📄 **[Final evaluation report (PDF)](report/G8_Final_Report.pdf)** · 💻 **[GitHub repository](https://github.com/HarshitaShibe/Learning-Relative-Attribute-Representations-for-Aspect-Based-Sentiment-Analysis)**
+**[📄 Report](report/G8_Final_Report_Data_Science.pdf)** · **[🎬 Demo video (84 s)](demo/demo.mp4)** · **[📦 Trained model](https://github.com/HarshitaShibe/Learning-Relative-Attribute-Representations-for-Aspect-Based-Sentiment-Analysis/releases/tag/v1.0)** · **[📊 Results](#5-results-and-evaluation)** · **[⚡ Quick start](#quick-start)**
 
 </div>
+
+<p align="center"><img src="figures/readme/research_summary.png" width="100%" alt="Architecture and key result"></p>
+
+| | |
+| --- | --- |
+| **Problem** | ABSA labels every aspect *negative / neutral / positive*. A label cannot say how strong an opinion is, or which of two aspects is liked more. Most aspects are positive, so most comparisons tie. |
+| **Contribution** | Two **relative attributes** per aspect, *positivity* and *opinion strength*, learned as ranking functions from **ordered pairs** of aspects (SemEval-2014 labels + DimABSA human ratings) on a shared aspect-aware BERT encoder. The scores rank aspects within a sentence, across reviews, and in comparative sentences (zero-shot). |
+| **Result** | Ranks aspects closer to human ratings than classifier scores (**+3.6 / +7.7 points**) and than pointwise regression on the same data (**+1.1 / +1.8**, significant on 3/3 seeds; **+2.9 on close pairs**), with the best restaurant Macro-F1 of the four BERT models (**77.4%**). |
+| **Rigour** | 3 seeds, paired bootstrap tests, controlled baselines, ablations, a second encoder (RoBERTa), dev-set-only tuning, frozen and checksummed results, CI. |
+| **Built with** | Python · PyTorch · Hugging Face Transformers · scikit-learn · SciPy · pandas · matplotlib · Google Colab (T4) · GitHub Actions |
+
+### Quick start
+
+```bash
+git clone https://github.com/HarshitaShibe/Learning-Relative-Attribute-Representations-for-Aspect-Based-Sentiment-Analysis.git && cd Learning-Relative-Attribute-Representations-for-Aspect-Based-Sentiment-Analysis
+pip install -r requirements.txt
+curl -L -o m.zip https://github.com/HarshitaShibe/Learning-Relative-Attribute-Representations-for-Aspect-Based-Sentiment-Analysis/releases/download/v1.0/ra_bert_seed42.zip && mkdir -p checkpoints && unzip -q m.zip -d checkpoints
+python scripts/predict.py --model checkpoints/ra_bert_seed42 \
+    --sentence "Battery life is great, the screen is fine and the keyboard is terrible" --aspects "battery life" screen keyboard
+```
+
+```text
+      aspect predicted  p_positive  positivity  opinion_strength
+battery life  positive       0.992       2.603             1.144
+      screen  positive       0.902       1.330            -0.147
+    keyboard  negative       0.005      -3.032             1.328
+most to least positively described: battery life > screen > keyboard
+```
+
+<p align="center"><a href="demo/demo.mp4"><img src="demo/demo_poster.png" width="640" alt="Demo video: an actual sentence, its aspects, predicted sentiment, positivity scores and ranking"></a><br/><sub>84-second demo: a real sentence, its aspects, predicted sentiment, positivity and opinion-strength scores, the ranking, a check against human ratings, and brand ranking. Every number is a real model output.</sub></p>
 
 ---
 
 ## Contents
 
+0. [Quick start](#quick-start)
 1. [Overview](#1-overview)
 2. [Method and architecture](#2-method-and-architecture)
 3. [Repository structure](#3-repository-structure)
@@ -79,14 +105,6 @@ flowchart LR
     class P,S ours
     class Q1,Q2,Q3,Q4 task
 ```
-
-### At a glance
-
-<p align="center"><img src="figures/readme/headline_ranking.png" width="900" alt="Ranking accuracy of the four BERT models against human ratings"></p>
-<p align="center"><sub>Drawn from <a href="results/tables/main_comparison.csv"><code>results/tables/main_comparison.csv</code></a> by <code>scripts/make_readme_figures.py</code>. Pairwise training on the same data beats pointwise regression, and both beat scores read from a classifier.</sub></p>
-
-<p align="center"><img src="figures/diagrams/example_sentence_scores.png" width="760" alt="Human valence and model positivity for three aspects of one test sentence"></p>
-<p align="center"><sub>A DimABSA restaurant test sentence. Top: human valence. Bottom: positivity scores of the final model (seed 42, read from <code>results/robustness/scores/rabert__seed42.csv</code>). The model reproduces the human order.</sub></p>
 
 ### Research questions
 
@@ -249,7 +267,8 @@ ABSA/
 ├── LICENSE                       MIT
 ├── requirements.txt
 ├── report/
-│   └── G8_Final_Report.pdf       final evaluation report (28 pages)
+│   ├── G8_Final_Report_Data_Science.pdf    final evaluation report (28 pages)
+│   └── G8_Final_Report_Data_Science.docx   editable Word source of the report
 ├── .gitignore
 ├── src/                          core library (imported by scripts and notebooks)
 │   ├── ra_data.py                datasets, attribute targets, leakage report, batching
@@ -300,7 +319,7 @@ ABSA/
 
 | Kind | Files |
 | --- | --- |
-| **Final evaluation report** | [`report/G8_Final_Report.pdf`](report/G8_Final_Report.pdf) |
+| **Final evaluation report** | [`report/G8_Final_Report_Data_Science.pdf`](report/G8_Final_Report_Data_Science.pdf) (Word source: `.docx` in the same folder) |
 | **Core implementation** | `src/` |
 | **Experiments (training)** | `scripts/run_ra.py`, `scripts/run_robust.py`, notebooks `02`–`04` |
 | **Analysis (no training)** | `notebooks/05_Results_Analysis.ipynb`, `scripts/plot_ra.py` |
@@ -503,6 +522,8 @@ Source: [`results/tables/main_comparison.csv`](results/tables/main_comparison.cs
 | Pointwise regression, RoBERTa | 79.4 ± 1.0 | 76.4 ± 0.5 | 88.1 ± 0.5 | 88.2 ± 1.1 | 77.5 ± 0.6 | 77.0 ± 1.7 |
 | **Relative attributes, RoBERTa** | **80.6 ± 0.4** | **77.1 ± 1.9** | **88.8 ± 0.5** | **88.4 ± 0.5** | **79.2 ± 0.7** | **78.5 ± 1.2** |
 
+<p align="center"><img src="figures/readme/headline_ranking.png" width="820" alt="Ranking accuracy of the four BERT models"></p>
+
 **What the numbers mean.**
 - *RQ1.* Classifier probabilities already contain some order information (83–84% positivity accuracy). They describe **opinion strength** poorly (66–70%), because the confidence that an aspect is not neutral is a different quantity from how strongly an opinion is worded. Learning the attributes from pairs adds 3.6 (P) and 7.7 (S) points on restaurants, and the paired tests against both classifier baselines are significant on every seed. Classification does not suffer, and neutral F1 rises to 61.0% (55.2% for BERT-CLS).
 - *RQ2.* Pointwise regression already gains a lot because it uses the human ratings. Pairwise training on **exactly the same data** is still ahead. Table 5.3b shows the paired tests.
@@ -545,12 +566,12 @@ For our model, moving to the unseen domain costs 1.3–2.2 points of positivity 
 
 ### 5.5 Ablation study
 
-Source: [`results/tables/ablations.csv`](results/tables/ablations.csv). Restaurants, 3 seeds; reference = full model with λ_s = 0.1.
+Source: [`results/tables/ablations.csv`](results/tables/ablations.csv). Restaurants, 3 seeds. The reference is the **similar-pair variant** (λ_s = 0.1), which was the reference configuration when the ablations were run; removing its similar-pair term gives the **final model** used everywhere else.
 
 | Variant | Macro-F1 | P rank | S rank | Within-sentence |
 | --- | --- | --- | --- | --- |
-| Full model (λ_s = 0.1) | 76.6 ± 1.2 | 86.9 ± 0.2 | 76.9 ± 0.5 | 80.8 ± 0.9 |
-| No similar-pair term (= final model) | 77.4 ± 1.7 | 87.2 ± 0.2 | 77.3 ± 0.5 | 80.3 ± 0.4 |
+| Reference: similar-pair variant (λ_s = 0.1) | 76.6 ± 1.2 | 86.9 ± 0.2 | 76.9 ± 0.5 | 80.8 ± 0.9 |
+| **Final model**: no similar-pair term (λ_s = 0) | 77.4 ± 1.7 | 87.2 ± 0.2 | 77.3 ± 0.5 | 80.3 ± 0.4 |
 | Labels only (no DimABSA pairs) | 76.2 ± 0.2 | 82.8 ± 0.5 | 67.5 ± 2.4 | 75.7 ± 1.2 |
 | No positivity ranking loss | 76.6 ± 0.7 | 59.1 ± 16.1 | 75.9 ± 0.6 | 52.8 ± 11.1 |
 | No opinion-strength ranking loss | 75.8 ± 1.2 | 87.1 ± 0.3 | 66.5 ± 6.8 | 79.9 ± 0.8 |
@@ -634,7 +655,7 @@ Sentence (rest26_aspect_va_test_688, dim_rest_test):
   order by model score  : meat sandwiches > meatless menu > peanut butter
 ```
 
-Other options: `--find battery` lists matching test sentences, `--sid <id>` shows one sentence, `--seed 43` uses another seed, and `--brands` ranks laptop brands across reviews. See [`demo/README.md`](demo/README.md) for the walkthrough. To score **new** sentences instead of the saved test set, download the released checkpoint and use `scripts/predict.py` ([§4.4](#44-use-the-trained-model-on-your-own-sentences)). No video walkthrough is included.
+Other options: `--find battery` lists matching test sentences, `--sid <id>` shows one sentence, `--seed 43` uses another seed, and `--brands` ranks laptop brands across reviews. See [`demo/README.md`](demo/README.md) for the walkthrough. To score **new** sentences instead of the saved test set, download the released checkpoint and use `scripts/predict.py` ([§4.4](#44-use-the-trained-model-on-your-own-sentences)). The [84-second demo video](demo/demo.mp4) walks through one sentence end to end; [`demo/make_demo_video.py`](demo/make_demo_video.py) renders it from saved model outputs.
 
 ---
 
@@ -729,7 +750,7 @@ flowchart LR
 
 ## 10. Datasets, references and acknowledgements
 
-The complete write-up is in the **[final evaluation report](report/G8_Final_Report.pdf)**. It covers the literature study, methodology with equations and algorithms, all experiments, the ablation study, the comparison with published models, and limitations.
+The complete write-up is in the **[final evaluation report](report/G8_Final_Report_Data_Science.pdf)**. It covers the literature study, methodology with equations and algorithms, all experiments, the ablation study, the comparison with published models, and limitations.
 
 <details>
 <summary><b>References</b></summary>
