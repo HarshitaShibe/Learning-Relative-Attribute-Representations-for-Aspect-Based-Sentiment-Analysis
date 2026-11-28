@@ -1,0 +1,24 @@
+{
+  "train_domain": "rest",
+  "dim_dropped_for_overlap": {
+    "rest_train": 3,
+    "lap_train": 3
+  },
+  "sentence_overlap": {
+    "train__rest_test": 0,
+    "train__lap_test": 0,
+    "train__dim_rest_test": 0,
+    "train__dim_lap_test": 0,
+    "train__compsent": 0,
+    "val__rest_test": 1,
+    "val__lap_test": 0,
+    "val__dim_rest_test": 0,
+    "val__dim_lap_test": 0,
+    "val__compsent": 0,
+    "dim_train__rest_test": 0,
+    "dim_train__lap_test": 0,
+    "dim_train__dim_rest_test": 0,
+    "dim_train__dim_lap_test": 0,
+    "dim_train__compsent": 0
+  }
+}

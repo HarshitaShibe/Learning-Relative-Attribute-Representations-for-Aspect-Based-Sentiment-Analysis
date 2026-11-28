@@ -1,0 +1,9 @@
+statement,model_gap,gold_agrees
+'size' is reviewed more positively than 'fan',0.41390264,True
+'size' is reviewed more positively than 'acer',0.40168345,True
+'size' is reviewed more positively than 'webcam',0.3651761,True
+'size' is reviewed more positively than 'speakers',0.3524591,True
+'size' is reviewed more positively than 'touch screen',0.3415756,False
+'size' is reviewed more positively than 'screen',0.32965744,True
+'size' is reviewed more positively than 'speed',0.32581735,False
+'size' is reviewed more positively than 'sound',0.320516,False

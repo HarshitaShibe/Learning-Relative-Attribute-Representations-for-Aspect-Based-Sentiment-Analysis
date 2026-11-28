@@ -1,0 +1,5 @@
+,negative,neutral,positive,conflict,negative_pct,neutral_pct,positive_pct,conflict_pct
+rest_train,805,633,2164,91,21.8,17.1,58.6,2.5
+rest_test,196,196,728,14,17.3,17.3,64.2,1.2
+lap_train,866,460,987,45,36.7,19.5,41.9,1.9
+lap_test,128,169,341,16,19.6,25.8,52.1,2.4

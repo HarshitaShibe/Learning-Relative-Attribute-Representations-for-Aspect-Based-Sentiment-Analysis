@@ -1,0 +1,11 @@
+dataset,split,sentences,aspects,conflict_aspects,aspects_per_sentence
+SemEval-2014,rest_train,1976,3602,91.0,1.82
+SemEval-2014,rest_test,600,1120,14.0,1.87
+SemEval-2014,lap_train,1456,2313,45.0,1.59
+SemEval-2014,lap_test,411,638,16.0,1.55
+DimABSA,rest_train,1646,2334,,1.42
+DimABSA,rest_dev,200,340,,1.7
+DimABSA,rest_test,1000,1504,,1.5
+DimABSA,lap_train,3231,3927,,1.22
+DimABSA,lap_test,1000,1421,,1.42
+CompSent-19,BETTER/WORSE kept,1860,3720,,2.0

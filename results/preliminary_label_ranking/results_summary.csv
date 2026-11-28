@@ -1,0 +1,15 @@
+test,model,acc,macro_p,macro_r,macro_f1,spearman_prob,spearman_s,acc_std,macro_f1_std,spearman_s_std
+Restaurants test (in-domain),BERT-CLS (baseline),0.8277,0.7659,0.7223,0.7328,0.7487,0.0704,0.0078,0.0121,0.5623
+Laptops test (cross-domain),BERT-CLS (baseline),0.7205,0.6926,0.6887,0.6453,0.7609,0.0236,0.0048,0.005,0.3482
+Restaurants test (in-domain),"Aspect-pool, CE only",0.8366,0.7815,0.7294,0.7436,0.7602,-0.0275,0.0031,0.0022,0.6604
+Laptops test (cross-domain),"Aspect-pool, CE only",0.7299,0.714,0.6965,0.6534,0.7644,-0.0987,0.0202,0.0386,0.5108
+Restaurants test (in-domain),Aspect-pool + ranking (ours),0.8304,0.7663,0.7179,0.7316,0.7608,0.7588,0.0009,0.0028,0.0029
+Laptops test (cross-domain),Aspect-pool + ranking (ours),0.7414,0.7185,0.7094,0.6742,0.7657,0.7633,0.0031,0.0058,0.0028
+Restaurants test (in-domain),"v2 pool, CE only",0.8339,0.7821,0.7251,0.7423,0.7642,0.0157,0.0024,0.0082,0.6566
+Laptops test (cross-domain),"v2 pool, CE only",0.7346,0.7173,0.7008,0.6586,0.7607,-0.0574,0.0331,0.0515,0.5155
+Restaurants test (in-domain),v2 pool + ranking,0.8393,0.7874,0.7303,0.7475,0.7687,0.7675,0.0018,0.0024,0.005
+Laptops test (cross-domain),v2 pool + ranking,0.7461,0.7272,0.7143,0.678,0.7641,0.7607,0.0206,0.0301,0.0066
+Restaurants test (in-domain),v2 pool + ranking + balanced,0.8354,0.7687,0.7515,0.7583,0.7576,0.7576,0.0041,0.0022,0.0066
+Laptops test (cross-domain),v2 pool + ranking + balanced,0.7544,0.726,0.7352,0.7052,0.7601,0.7559,0.0113,0.0133,0.0064
+Restaurants test (in-domain),v2 pool + ordinal head + ranking,0.7985,0.6887,0.646,0.6337,0.7707,0.7707,0.0019,0.0073,0.0032
+Laptops test (cross-domain),v2 pool + ordinal head + ranking,0.7142,0.6582,0.6752,0.6336,0.7696,0.7696,0.011,0.0281,0.0046

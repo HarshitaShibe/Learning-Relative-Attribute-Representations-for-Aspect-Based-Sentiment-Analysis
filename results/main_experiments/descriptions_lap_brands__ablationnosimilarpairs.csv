@@ -1,0 +1,9 @@
+statement,model_gap,gold_agrees
+'samsung' is reviewed more positively than 'hp',1.9522102,True
+'samsung' is reviewed more positively than 'lenovo',1.6918716,True
+'asus' is reviewed more positively than 'hp',1.5757114,True
+'samsung' is reviewed more positively than 'microsoft',1.490339,True
+'asus' is reviewed more positively than 'lenovo',1.3153728,True
+'samsung' is reviewed more positively than 'dell',1.2405214,True
+'asus' is reviewed more positively than 'microsoft',1.1138403,True
+'macbook' is reviewed more positively than 'hp',1.0721453,True

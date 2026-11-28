@@ -1,0 +1,5 @@
+,sentences,aspect_terms,conflict_removed,pairs_used,negative,neutral,positive
+rest_train,3041,3693,91,3602,805,633,2164
+rest_test,800,1134,14,1120,196,196,728
+lap_train,3045,2358,45,2313,866,460,987
+lap_test,800,654,16,638,128,169,341

@@ -1,0 +1,24 @@
+digraph G {
+  rankdir=LR; nodesep=0.35; ranksep=0.55;
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, color="#555555", penwidth=1.1];
+  edge [color="#666666", arrowsize=0.7];
+  subgraph cluster_data { label="1  Data (not redistributed)"; fontname="Helvetica-Bold"; fontsize=11; style="rounded,filled"; fillcolor="#eef3fb"; color="#c9d6ee";
+    sem [label="SemEval-2014 XML\n(data/)", fillcolor="#ffffff"];
+    dim [label="DimABSA English\n(external/DimABSA2026)", fillcolor="#ffffff"];
+    cmp [label="CompSent-19\n(external/comparative)", fillcolor="#ffffff"]; }
+  subgraph cluster_lib { label="src/  library"; fontname="Helvetica-Bold"; fontsize=11; style="rounded,filled"; fillcolor="#f3f3f3"; color="#d6d6d6";
+    lib [label="ra_data · ra_model\nra_engine · ra_eval", fillcolor="#ffffff"]; }
+  eda [label="2  notebooks/01_EDA.ipynb\n→ results/eda, figures/eda", fillcolor="#fff6e5"];
+  subgraph cluster_train { label="3  Training runs (GPU: Colab T4)"; fontname="Helvetica-Bold"; fontsize=11; style="rounded,filled"; fillcolor="#eaf6ee"; color="#c7e3cf";
+    m [label="02 Main experiments\nscripts/run_ra.py --suite all", fillcolor="#ffffff"];
+    c [label="03 Component ablations\nscripts/run_ra.py --suite extra", fillcolor="#ffffff"];
+    r [label="04 Robustness + tuning\nscripts/run_robust.py", fillcolor="#ffffff"]; }
+  res [label="results/main_experiments\nresults/component_ablations\nresults/robustness (+ scores/)", fillcolor="#ffffff"];
+  ana [label="4  notebooks/05_Results_Analysis.ipynb\n→ results/tables, figures/analysis", fillcolor="#fff6e5"];
+  ver [label="5  scripts/verify_results.py\ntests/ · demo/", fillcolor="#fbeeee"];
+  sem -> eda; dim -> eda; cmp -> eda;
+  sem -> lib; dim -> lib; cmp -> lib;
+  lib -> m; lib -> c; lib -> r;
+  m -> res; c -> res; r -> res;
+  res -> ana -> ver;
+}

@@ -1,0 +1,17 @@
+error,aspect,V,human_pct,model_pct,sentence
+model too negative,duck,8.2,94.5,8.8,"Both of those dishes were great , but the duck stole the show"
+model too negative,No Menu Monday,8.2,94.5,20.8,Home Wine Kitchen's No Menu Monday is a must-try for anyone interested in the St
+model too negative,owner,8.2,93.1,25.3,"Another person who got take-out was missing one of their items ( but the owner realized it and called him and walked the dish to his house , which was very nice )"
+model too negative,line,8.2,94.5,27.1,"After trying twice unsuccessfully to get there early enough to get a meal within 20 minutes , I finally was able to break away from work and was 5th in line"
+model too negative,coffee house,8.9,100.0,33.6,I have tried them all and can say that there isn't another coffee house that even comes close
+model too negative,plastic containers,8.2,92.7,26.3,"I have always enjoyed the way the package their food , in plastic containers that I use over and over again until they look too worn out and I recycle them"
+model too negative,Indian food,8.6,99.2,33.5,"I'm picky about Indian food , and all I can say is WOW it's good"
+model too negative,server,7.9,82.3,19.7,"All that good food , I still have to give props to our server"
+model too positive,shrimp and grits,1.9,2.3,68.4,"Unfortunately , the waiter did sell the shrimp and grits with the additional crab as heaven in his mouth , but that it was not"
+model too positive,Order Up Delivery Svc,6.3,33.3,94.3,I just got C & B's via Order Up Delivery Svc and what a perfect wintry in home dinner
+model too positive,restaurant,2.2,4.0,64.7,I'm being generous by giving this restaurant 2 stars
+model too positive,place,2.9,11.6,72.3,Perfect place to goif you like waiting 20 minutes at the counter and getting dirty looks from the waiters while you're waiting for service
+model too positive,dinner,6.5,35.9,94.7,"All in all , the dinner was terrific and if I am back in this area , I will head to Spiro's again"
+model too positive,hostess,6.8,39.5,91.3,"The food is amazing , great atmosphere and the hostess has such a positive energy"
+model too positive,salsa,5.6,28.9,79.1,"Besides the amazing service from the sweet lady , the salsa was way sweet"
+model too positive,Brussels sprouts,6.7,38.5,88.3,"Followed by the Brussels sprouts , delicious but the crispy chicken skins were a bit of a let down , they needed more flavor"

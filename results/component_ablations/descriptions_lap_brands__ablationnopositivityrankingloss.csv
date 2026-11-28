@@ -1,0 +1,9 @@
+statement,model_gap,gold_agrees
+'microsoft' is reviewed more positively than 'acer',0.18542022,False
+'hp' is reviewed more positively than 'acer',0.17321086,False
+'dell' is reviewed more positively than 'acer',0.14942881,False
+'lenovo' is reviewed more positively than 'acer',0.11868163,False
+'samsung' is reviewed more positively than 'acer',0.1160121,True
+'microsoft' is reviewed more positively than 'macbook',0.09787522,False
+'asus' is reviewed more positively than 'acer',0.09560432,True
+'microsoft' is reviewed more positively than 'asus',0.089815885,False

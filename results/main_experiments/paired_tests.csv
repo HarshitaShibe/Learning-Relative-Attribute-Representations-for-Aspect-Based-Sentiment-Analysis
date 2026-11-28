@@ -1,0 +1,169 @@
+seed,vs,test,metric,attribute,diff,ci_lo,ci_hi,p_one_sided
+42,Baseline: BERT-CLS (classifier scores),rest_test,macro_f1,,0.02643655594984695,-0.0005377616258488537,0.05444642138137599,0.029
+42,Baseline: BERT-CLS (classifier scores),lap_test,macro_f1,,0.008542987243269184,-0.021617750841703996,0.04037766854397144,0.289
+42,Baseline: BERT-CLS (classifier scores),dim_rest_test,rank_acc,positivity,0.02721869945526123,0.017927606403827668,0.0375336155295372,0.0
+42,Baseline: BERT-CLS (classifier scores),dim_lap_test,rank_acc,positivity,0.017812073230743408,0.009205429255962372,0.026446260511875153,0.0
+42,Baseline: BERT-CLS (classifier scores),dim_rest_test,spearman,positivity,0.05136311542879346,0.035392826996505644,0.06998056794543692,0.0
+42,Baseline: BERT-CLS (classifier scores),dim_lap_test,spearman,positivity,0.034796833596890675,0.018560232905856504,0.05209508608486248,0.0
+42,Baseline: BERT-CLS (classifier scores),dim_rest_test,rank_acc,opinion_strength,0.058857619762420654,0.042736108601093295,0.07552163451910018,0.0
+42,Baseline: BERT-CLS (classifier scores),dim_lap_test,rank_acc,opinion_strength,0.04414021968841553,0.024733130633831025,0.06310474574565886,0.0
+42,"Baseline: aspect pooling, CE only (classifier scores)",rest_test,macro_f1,,-0.006610253152406376,-0.025842292539756888,0.01257637070034535,0.726
+42,"Baseline: aspect pooling, CE only (classifier scores)",lap_test,macro_f1,,-0.021605163183690768,-0.04584891756777512,0.0061917574140147895,0.937
+42,"Baseline: aspect pooling, CE only (classifier scores)",dim_rest_test,rank_acc,positivity,0.028816521167755127,0.0213385134935379,0.03628321588039398,0.0
+42,"Baseline: aspect pooling, CE only (classifier scores)",dim_lap_test,rank_acc,positivity,0.012252330780029297,0.006071919202804566,0.01842763274908065,0.0
+42,"Baseline: aspect pooling, CE only (classifier scores)",dim_rest_test,spearman,positivity,0.055786928544514836,0.040413328697659165,0.07092696434925501,0.0
+42,"Baseline: aspect pooling, CE only (classifier scores)",dim_lap_test,spearman,positivity,0.02100269032187052,0.009933265147260003,0.03227300533396792,0.0
+42,"Baseline: aspect pooling, CE only (classifier scores)",dim_rest_test,rank_acc,opinion_strength,0.05807232856750488,0.04506279826164246,0.069947749376297,0.0
+42,"Baseline: aspect pooling, CE only (classifier scores)",dim_lap_test,rank_acc,opinion_strength,0.037245869636535645,0.02236161381006241,0.051842398941516876,0.0
+42,"Baseline: pointwise (P+S, absolute regression, DimABSA)",rest_test,macro_f1,,0.007211759423801367,-0.009883331232618055,0.02391529020196157,0.202
+42,"Baseline: pointwise (P+S, absolute regression, DimABSA)",lap_test,macro_f1,,0.0038514069356681002,-0.012911723553364365,0.021892069240584778,0.303
+42,"Baseline: pointwise (P+S, absolute regression, DimABSA)",dim_rest_test,rank_acc,positivity,0.006884157657623291,0.003395658731460571,0.010540974140167235,0.0
+42,"Baseline: pointwise (P+S, absolute regression, DimABSA)",dim_lap_test,rank_acc,positivity,-0.0031874775886535645,-0.006041146814823151,-0.000539311766624451,0.996
+42,"Baseline: pointwise (P+S, absolute regression, DimABSA)",dim_rest_test,spearman,positivity,0.016051490419825565,0.009146872166755315,0.02331723522004819,0.0
+42,"Baseline: pointwise (P+S, absolute regression, DimABSA)",dim_lap_test,spearman,positivity,-0.004632625856202832,-0.009532312616384542,0.00022742051796150587,0.97
+42,"Baseline: pointwise (P+S, absolute regression, DimABSA)",dim_rest_test,rank_acc,opinion_strength,0.008818626403808594,0.00404428094625473,0.013519521057605741,0.0
+42,"Baseline: pointwise (P+S, absolute regression, DimABSA)",dim_lap_test,rank_acc,opinion_strength,0.0008880496025085449,-0.0049110263586044315,0.006701743602752684,0.407
+43,Baseline: BERT-CLS (classifier scores),rest_test,macro_f1,,0.011624295414112584,-0.01376162252069176,0.03929127378572988,0.173
+43,Baseline: BERT-CLS (classifier scores),lap_test,macro_f1,,0.0404127834617366,0.007821081739650522,0.07501349240120579,0.012
+43,Baseline: BERT-CLS (classifier scores),dim_rest_test,rank_acc,positivity,0.03869473934173584,0.029643414914608,0.04839188456535339,0.0
+43,Baseline: BERT-CLS (classifier scores),dim_lap_test,rank_acc,positivity,0.025294125080108643,0.015783224999904633,0.03468925952911377,0.0
+43,Baseline: BERT-CLS (classifier scores),dim_rest_test,spearman,positivity,0.07358297192179797,0.05693585652360583,0.09170071582677135,0.0
+43,Baseline: BERT-CLS (classifier scores),dim_lap_test,spearman,positivity,0.04336638899204859,0.025107594317729333,0.06163474028622777,0.0
+43,Baseline: BERT-CLS (classifier scores),dim_rest_test,rank_acc,opinion_strength,0.10151880979537964,0.08168306052684784,0.12242040783166885,0.0
+43,Baseline: BERT-CLS (classifier scores),dim_lap_test,rank_acc,opinion_strength,0.11374521255493164,0.09357215613126754,0.13803083449602127,0.0
+43,"Baseline: aspect pooling, CE only (classifier scores)",rest_test,macro_f1,,-0.0008186305679576122,-0.0204544700351959,0.01886677920086833,0.517
+43,"Baseline: aspect pooling, CE only (classifier scores)",lap_test,macro_f1,,0.022280712489385457,0.0004324884771018238,0.0448734937866729,0.025
+43,"Baseline: aspect pooling, CE only (classifier scores)",dim_rest_test,rank_acc,positivity,0.03851836919784546,0.030569268763065337,0.04674581885337829,0.0
+43,"Baseline: aspect pooling, CE only (classifier scores)",dim_lap_test,rank_acc,positivity,0.009882628917694092,0.003159463405609131,0.016719701886177062,0.003
+43,"Baseline: aspect pooling, CE only (classifier scores)",dim_rest_test,spearman,positivity,0.07331218341120282,0.05802925777035177,0.08905973813650647,0.0
+43,"Baseline: aspect pooling, CE only (classifier scores)",dim_lap_test,spearman,positivity,0.014450857977009512,0.0025919232192238876,0.026695301380696538,0.008
+43,"Baseline: aspect pooling, CE only (classifier scores)",dim_rest_test,rank_acc,opinion_strength,0.08232837915420532,0.06636199951171876,0.09738692492246628,0.0
+43,"Baseline: aspect pooling, CE only (classifier scores)",dim_lap_test,rank_acc,opinion_strength,0.07215917110443115,0.056910564005374906,0.08909443318843842,0.0
+43,"Baseline: pointwise (P+S, absolute regression, DimABSA)",rest_test,macro_f1,,-0.012435459024163098,-0.025568724356549076,0.0013305556515183794,0.963
+43,"Baseline: pointwise (P+S, absolute regression, DimABSA)",lap_test,macro_f1,,-0.0022329543950290187,-0.022211689761905806,0.01710637030586482,0.588
+43,"Baseline: pointwise (P+S, absolute regression, DimABSA)",dim_rest_test,rank_acc,positivity,0.008489131927490234,0.004787229001522064,0.012090082466602323,0.0
+43,"Baseline: pointwise (P+S, absolute regression, DimABSA)",dim_lap_test,rank_acc,positivity,-2.8252601623535156e-05,-0.003302063047885895,0.003310593962669372,0.511
+43,"Baseline: pointwise (P+S, absolute regression, DimABSA)",dim_rest_test,spearman,positivity,0.01989468145913753,0.012490811443313215,0.027012485584987193,0.0
+43,"Baseline: pointwise (P+S, absolute regression, DimABSA)",dim_lap_test,spearman,positivity,0.0011999627762749876,-0.004864460467225884,0.007510512733914405,0.349
+43,"Baseline: pointwise (P+S, absolute regression, DimABSA)",dim_rest_test,rank_acc,opinion_strength,0.015103757381439209,0.00975372940301895,0.02041831761598587,0.0
+43,"Baseline: pointwise (P+S, absolute regression, DimABSA)",dim_lap_test,rank_acc,opinion_strength,0.007789015769958496,0.002116578817367554,0.014010892808437347,0.006
+44,Baseline: BERT-CLS (classifier scores),rest_test,macro_f1,,0.028407616918823986,0.004158089678356009,0.05486884803673766,0.009
+44,Baseline: BERT-CLS (classifier scores),lap_test,macro_f1,,0.06170844929812336,0.02483376543928703,0.09884700479512788,0.0
+44,Baseline: BERT-CLS (classifier scores),dim_rest_test,rank_acc,positivity,0.03800857067108154,0.02918853461742401,0.04773889482021332,0.0
+44,Baseline: BERT-CLS (classifier scores),dim_lap_test,rank_acc,positivity,0.0351753830909729,0.024974846839904787,0.045025904476642606,0.0
+44,Baseline: BERT-CLS (classifier scores),dim_rest_test,spearman,positivity,0.07002331304885523,0.05318285251828548,0.08806240637601546,0.0
+44,Baseline: BERT-CLS (classifier scores),dim_lap_test,spearman,positivity,0.05816441299751707,0.03901886253337355,0.07688318028731501,0.0
+44,Baseline: BERT-CLS (classifier scores),dim_rest_test,rank_acc,opinion_strength,0.11114460229873657,0.09256954938173294,0.1301685869693756,0.0
+44,Baseline: BERT-CLS (classifier scores),dim_lap_test,rank_acc,opinion_strength,0.10471522808074951,0.08532496988773346,0.1253598853945732,0.0
+44,"Baseline: aspect pooling, CE only (classifier scores)",rest_test,macro_f1,,0.019820532755171705,0.00020048078822843674,0.03873101976926263,0.025
+44,"Baseline: aspect pooling, CE only (classifier scores)",lap_test,macro_f1,,0.004281218683879651,-0.022417528693037526,0.03273050526078892,0.36
+44,"Baseline: aspect pooling, CE only (classifier scores)",dim_rest_test,rank_acc,positivity,0.03020799160003662,0.023176531493663787,0.03750825375318527,0.0
+44,"Baseline: aspect pooling, CE only (classifier scores)",dim_lap_test,rank_acc,positivity,0.019641757011413574,0.013247956335544587,0.026391686499118803,0.0
+44,"Baseline: aspect pooling, CE only (classifier scores)",dim_rest_test,spearman,positivity,0.05775471298134005,0.04398171940910551,0.07154703603516907,0.0
+44,"Baseline: aspect pooling, CE only (classifier scores)",dim_lap_test,spearman,positivity,0.029289180182333285,0.017864284548074136,0.04097168672919498,0.0
+44,"Baseline: aspect pooling, CE only (classifier scores)",dim_rest_test,rank_acc,opinion_strength,0.07837146520614624,0.0638386368751526,0.09191682785749435,0.0
+44,"Baseline: aspect pooling, CE only (classifier scores)",dim_lap_test,rank_acc,opinion_strength,0.07364636659622192,0.0591133862733841,0.08764708489179611,0.0
+44,"Baseline: pointwise (P+S, absolute regression, DimABSA)",rest_test,macro_f1,,0.014941317882157912,-0.0005038598456234715,0.03089165962397272,0.028
+44,"Baseline: pointwise (P+S, absolute regression, DimABSA)",lap_test,macro_f1,,-0.012940665873687474,-0.026797511653711643,0.0007973266885615876,0.966
+44,"Baseline: pointwise (P+S, absolute regression, DimABSA)",dim_rest_test,rank_acc,positivity,0.008639097213745117,0.005352319777011871,0.012301589548587798,0.0
+44,"Baseline: pointwise (P+S, absolute regression, DimABSA)",dim_lap_test,rank_acc,positivity,0.0010620355606079102,-0.0017328307032585144,0.0037284955382347103,0.221
+44,"Baseline: pointwise (P+S, absolute regression, DimABSA)",dim_rest_test,spearman,positivity,0.018977559984794,0.012511616959455416,0.025720028793896163,0.0
+44,"Baseline: pointwise (P+S, absolute regression, DimABSA)",dim_lap_test,spearman,positivity,0.0017406872718024324,-0.00339992656346961,0.006496140524530061,0.237
+44,"Baseline: pointwise (P+S, absolute regression, DimABSA)",dim_rest_test,rank_acc,opinion_strength,0.01772618293762207,0.011733144521713257,0.0231317400932312,0.0
+44,"Baseline: pointwise (P+S, absolute regression, DimABSA)",dim_lap_test,rank_acc,opinion_strength,0.024680137634277344,0.01812570244073868,0.03158512264490127,0.0
+42,Ablation: no similar pairs,rest_test,macro_f1,,-0.005809598906524549,-0.019189260240599623,0.007231523820345513,0.781
+42,Ablation: no similar pairs,lap_test,macro_f1,,-0.007960408512694195,-0.020396266734223727,0.0032186610259135728,0.904
+42,Ablation: no similar pairs,dim_rest_test,rank_acc,positivity,-0.0035830140113830566,-0.005400145053863525,-0.0018332839012145997,1.0
+42,Ablation: no similar pairs,dim_lap_test,rank_acc,positivity,-0.0024673938751220703,-0.00416615903377533,-0.0006810888648033144,0.998
+42,Ablation: no similar pairs,dim_rest_test,spearman,positivity,-0.006377570457318127,-0.009908820886653385,-0.0030048626061584855,1.0
+42,Ablation: no similar pairs,dim_lap_test,spearman,positivity,-0.0033965456864476495,-0.00660183481122594,-0.00011232699174186816,0.978
+42,Ablation: no similar pairs,dim_rest_test,rank_acc,opinion_strength,-0.004893779754638672,-0.007677531242370606,-0.0022330477833747866,1.0
+42,Ablation: no similar pairs,dim_lap_test,rank_acc,opinion_strength,-0.009860575199127197,-0.013998506963253022,-0.005827605724334717,1.0
+42,Ablation: labels only (no DimABSA pairs),rest_test,macro_f1,,0.00022768936280959107,-0.020775404730447315,0.021244729576450558,0.459
+42,Ablation: labels only (no DimABSA pairs),lap_test,macro_f1,,0.01779566689216794,-0.004249728202034883,0.04198026896149992,0.058
+42,Ablation: labels only (no DimABSA pairs),dim_rest_test,rank_acc,positivity,0.03566586971282959,0.028582118451595306,0.04266214519739151,0.0
+42,Ablation: labels only (no DimABSA pairs),dim_lap_test,rank_acc,positivity,0.01307135820388794,0.007595020532608032,0.018231555819511414,0.0
+42,Ablation: labels only (no DimABSA pairs),dim_rest_test,spearman,positivity,0.06837572572204298,0.054011702050548005,0.08288154059087718,0.0
+42,Ablation: labels only (no DimABSA pairs),dim_lap_test,spearman,positivity,0.020217045606917283,0.010335987950731406,0.029397401649617457,0.0
+42,Ablation: labels only (no DimABSA pairs),dim_rest_test,rank_acc,opinion_strength,0.07189548015594482,0.059373342990875246,0.08402963280677796,0.0
+42,Ablation: labels only (no DimABSA pairs),dim_lap_test,rank_acc,opinion_strength,0.06002676486968994,0.04587698131799698,0.07526633590459823,0.0
+42,Ablation: + arousal (P+S+A),rest_test,macro_f1,,0.0057483106924723915,-0.011134711251790714,0.022591802428614725,0.268
+42,Ablation: + arousal (P+S+A),lap_test,macro_f1,,-0.036025517752898306,-0.062148287906813246,-0.010487480497430302,0.999
+42,Ablation: + arousal (P+S+A),dim_rest_test,rank_acc,positivity,0.0003574490547180176,-0.002440205216407776,0.0033755019307136537,0.415
+42,Ablation: + arousal (P+S+A),dim_lap_test,rank_acc,positivity,0.004607021808624268,0.001954883337020874,0.007615548372268676,0.001
+42,Ablation: + arousal (P+S+A),dim_rest_test,spearman,positivity,0.001078459436625101,-0.003952194151556989,0.006406489984727982,0.329
+42,Ablation: + arousal (P+S+A),dim_lap_test,spearman,positivity,0.008724945859238331,0.003812473896616936,0.013978838999109322,0.001
+42,Ablation: + arousal (P+S+A),dim_rest_test,rank_acc,opinion_strength,0.004759669303894043,7.922947406768806e-05,0.009636995196342469,0.023
+42,Ablation: + arousal (P+S+A),dim_lap_test,rank_acc,opinion_strength,0.0091744065284729,0.0029635563492774967,0.015587635338306425,0.001
+42,Ablation: bottleneck (classifier sees only r),rest_test,macro_f1,,0.21986304119215483,0.18739527736521833,0.2510746865699692,0.0
+42,Ablation: bottleneck (classifier sees only r),lap_test,macro_f1,,0.17917003790292108,0.13898424907121962,0.21682726947433886,0.0
+42,Ablation: bottleneck (classifier sees only r),dim_rest_test,rank_acc,positivity,0.0004642009735107422,-0.0030419662594795226,0.003859424591064452,0.383
+42,Ablation: bottleneck (classifier sees only r),dim_lap_test,rank_acc,positivity,0.001847684383392334,-0.0015971392393112182,0.004959674179553985,0.146
+42,Ablation: bottleneck (classifier sees only r),dim_rest_test,spearman,positivity,0.0006327975257820473,-0.006055642396215774,0.007099566329567954,0.409
+42,Ablation: bottleneck (classifier sees only r),dim_lap_test,spearman,positivity,0.002460424177304632,-0.0034489012603004686,0.007756178904536212,0.201
+42,Ablation: bottleneck (classifier sees only r),dim_rest_test,rank_acc,opinion_strength,0.007685184478759766,0.0011732161045074465,0.014401590824127194,0.014
+42,Ablation: bottleneck (classifier sees only r),dim_lap_test,rank_acc,opinion_strength,-0.004986882209777832,-0.014961594343185424,0.005276139080524445,0.839
+43,Ablation: no similar pairs,rest_test,macro_f1,,-0.004051349575034613,-0.012892401017859694,0.004577954745122071,0.81
+43,Ablation: no similar pairs,lap_test,macro_f1,,0.003145653347659816,-0.01127337042923364,0.017787551164036654,0.344
+43,Ablation: no similar pairs,dim_rest_test,rank_acc,positivity,-0.0026377439498901367,-0.0042913839221000675,-0.0010596111416816712,1.0
+43,Ablation: no similar pairs,dim_lap_test,rank_acc,positivity,-0.003907501697540283,-0.0055764630436897274,-0.0021729245781898503,1.0
+43,Ablation: no similar pairs,dim_rest_test,spearman,positivity,-0.00447912146922258,-0.00740144065905724,-0.0017193901533416468,1.0
+43,Ablation: no similar pairs,dim_lap_test,spearman,positivity,-0.006410403584776958,-0.009276561909475654,-0.003469584071970766,1.0
+43,Ablation: no similar pairs,dim_rest_test,rank_acc,opinion_strength,-0.0034995079040527344,-0.006081017851829529,-0.0009453415870666504,0.995
+43,Ablation: no similar pairs,dim_lap_test,rank_acc,opinion_strength,-0.0035144686698913574,-0.007191792130470276,0.0002025544643402088,0.971
+43,Ablation: labels only (no DimABSA pairs),rest_test,macro_f1,,-0.006541441708974083,-0.02557307703071992,0.013178142833190312,0.732
+43,Ablation: labels only (no DimABSA pairs),lap_test,macro_f1,,0.02102601409431737,-0.0024282873955029506,0.04326757100613016,0.043
+43,Ablation: labels only (no DimABSA pairs),dim_rest_test,rank_acc,positivity,0.04347729682922363,0.03547877371311188,0.05204353928565979,0.0
+43,Ablation: labels only (no DimABSA pairs),dim_lap_test,rank_acc,positivity,0.021443188190460205,0.015223282575607299,0.02783842831850052,0.0
+43,Ablation: labels only (no DimABSA pairs),dim_rest_test,spearman,positivity,0.08358771710297475,0.06763193867792128,0.10053452393407587,0.0
+43,Ablation: labels only (no DimABSA pairs),dim_lap_test,spearman,positivity,0.03487895602508906,0.023254057650310543,0.04667939372357645,0.0
+43,Ablation: labels only (no DimABSA pairs),dim_rest_test,rank_acc,opinion_strength,0.10131192207336426,0.08621665388345719,0.11728627383708953,0.0
+43,Ablation: labels only (no DimABSA pairs),dim_lap_test,rank_acc,opinion_strength,0.06498414278030396,0.05252859443426132,0.0787048265337944,0.0
+43,Ablation: + arousal (P+S+A),rest_test,macro_f1,,-0.0026320146613749706,-0.01911464002745443,0.013543677349801364,0.61
+43,Ablation: + arousal (P+S+A),lap_test,macro_f1,,0.029014807170391066,0.003945507858044556,0.05270725952851305,0.011
+43,Ablation: + arousal (P+S+A),dim_rest_test,rank_acc,positivity,0.003192007541656494,0.00010956525802612312,0.006304137408733368,0.023
+43,Ablation: + arousal (P+S+A),dim_lap_test,rank_acc,positivity,0.004385888576507568,0.0017801582813262939,0.007348239421844481,0.002
+43,Ablation: + arousal (P+S+A),dim_rest_test,spearman,positivity,0.0060959765492438756,0.00030714940469868954,0.01207367541538056,0.016
+43,Ablation: + arousal (P+S+A),dim_lap_test,spearman,positivity,0.007294706352678593,0.002827557937561351,0.012669689661093438,0.002
+43,Ablation: + arousal (P+S+A),dim_rest_test,rank_acc,opinion_strength,0.004112839698791504,-0.0010746434330940245,0.008940446376800536,0.056
+43,Ablation: + arousal (P+S+A),dim_lap_test,rank_acc,opinion_strength,0.009574949741363525,0.0035215780138969422,0.015741871297359468,0.0
+43,Ablation: bottleneck (classifier sees only r),rest_test,macro_f1,,0.1767827481923263,0.13925402543367488,0.21595284483458727,0.0
+43,Ablation: bottleneck (classifier sees only r),lap_test,macro_f1,,0.2225771373596952,0.17377820887007214,0.26605924043783985,0.0
+43,Ablation: bottleneck (classifier sees only r),dim_rest_test,rank_acc,positivity,9.47713851928711e-05,-0.0032262057065963745,0.0035469919443130494,0.482
+43,Ablation: bottleneck (classifier sees only r),dim_lap_test,rank_acc,positivity,0.0002713203430175781,-0.0026270821690559387,0.003436365723609923,0.437
+43,Ablation: bottleneck (classifier sees only r),dim_rest_test,spearman,positivity,0.00026231969822576584,-0.005570785987371115,0.006302990188285354,0.478
+43,Ablation: bottleneck (classifier sees only r),dim_lap_test,spearman,positivity,0.0009448224668708871,-0.004188019394452178,0.0063523531313134035,0.361
+43,Ablation: bottleneck (classifier sees only r),dim_rest_test,rank_acc,opinion_strength,0.0008376836776733398,-0.00473557561635971,0.006403148174285884,0.393
+43,Ablation: bottleneck (classifier sees only r),dim_lap_test,rank_acc,opinion_strength,0.0079728364944458,0.0008477911353111268,0.015145139396190643,0.013
+44,Ablation: no similar pairs,rest_test,macro_f1,,-0.014469416053972783,-0.026480280363236502,-0.00370772509795454,0.994
+44,Ablation: no similar pairs,lap_test,macro_f1,,0.0015139150752708774,-0.015024707287222893,0.019543132346124734,0.434
+44,Ablation: no similar pairs,dim_rest_test,rank_acc,positivity,-0.0024602413177490234,-0.00402248501777649,-0.0009293347597122193,0.998
+44,Ablation: no similar pairs,dim_lap_test,rank_acc,positivity,-0.002224445343017578,-0.0038335055112838747,-0.0006564214825630189,0.999
+44,Ablation: no similar pairs,dim_rest_test,spearman,positivity,-0.004679312454023421,-0.007486862164404126,-0.0018196135765979398,0.999
+44,Ablation: no similar pairs,dim_lap_test,spearman,positivity,-0.0031358263157305055,-0.005906478520797778,-0.0005220177667309535,0.988
+44,Ablation: no similar pairs,dim_rest_test,rank_acc,opinion_strength,-0.004743695259094238,-0.007337233424186707,-0.002007313072681428,1.0
+44,Ablation: no similar pairs,dim_lap_test,rank_acc,opinion_strength,-0.010254502296447754,-0.013901734352111816,-0.006563034653663636,1.0
+44,Ablation: labels only (no DimABSA pairs),rest_test,macro_f1,,0.017533827286822068,-0.0002728293116147334,0.03483509275886629,0.026
+44,Ablation: labels only (no DimABSA pairs),lap_test,macro_f1,,0.004360093419483069,-0.02022802173498536,0.029216894037118482,0.352
+44,Ablation: labels only (no DimABSA pairs),dim_rest_test,rank_acc,positivity,0.04392349720001221,0.035658019781112674,0.05287387818098068,0.0
+44,Ablation: labels only (no DimABSA pairs),dim_lap_test,rank_acc,positivity,0.026927053928375244,0.020832334458827973,0.03274019956588745,0.0
+44,Ablation: labels only (no DimABSA pairs),dim_rest_test,spearman,positivity,0.08210567565829463,0.0656288172304839,0.09997609201006774,0.0
+44,Ablation: labels only (no DimABSA pairs),dim_lap_test,spearman,positivity,0.041270363630434126,0.029901014333671917,0.052039600547963284,0.0
+44,Ablation: labels only (no DimABSA pairs),dim_rest_test,rank_acc,opinion_strength,0.1088222861289978,0.09179908037185669,0.12429006546735763,0.0
+44,Ablation: labels only (no DimABSA pairs),dim_lap_test,rank_acc,opinion_strength,0.12144225835800171,0.10448068231344224,0.13816682398319244,0.0
+44,Ablation: + arousal (P+S+A),rest_test,macro_f1,,-0.0009913253222819662,-0.019568907440891077,0.0162199308736055,0.502
+44,Ablation: + arousal (P+S+A),lap_test,macro_f1,,-0.0020613873116385184,-0.028750418466139984,0.02314882572525253,0.556
+44,Ablation: + arousal (P+S+A),dim_rest_test,rank_acc,positivity,0.0025502443313598633,-0.0005523264408111571,0.00558098703622818,0.057
+44,Ablation: + arousal (P+S+A),dim_lap_test,rank_acc,positivity,0.00487828254699707,0.002011963725090027,0.00791715681552887,0.001
+44,Ablation: + arousal (P+S+A),dim_rest_test,spearman,positivity,0.005309112740429889,-0.0002264092886804292,0.010755340831557238,0.034
+44,Ablation: + arousal (P+S+A),dim_lap_test,spearman,positivity,0.00788397148543285,0.0028818143239769584,0.013282297317550916,0.002
+44,Ablation: + arousal (P+S+A),dim_rest_test,rank_acc,opinion_strength,0.0042075514793396,-0.0012392014265060424,0.009193870425224304,0.058
+44,Ablation: + arousal (P+S+A),dim_lap_test,rank_acc,opinion_strength,0.012199699878692627,0.006050463020801544,0.018196381628513336,0.0
+44,Ablation: bottleneck (classifier sees only r),rest_test,macro_f1,,0.024190569413634733,0.0023465929014222842,0.04524461644827442,0.016
+44,Ablation: bottleneck (classifier sees only r),lap_test,macro_f1,,0.015425601024775859,-0.012672895593931482,0.04381835809651412,0.127
+44,Ablation: bottleneck (classifier sees only r),dim_rest_test,rank_acc,positivity,-0.0015797615051269531,-0.005172099173069,0.0019282937049865715,0.809
+44,Ablation: bottleneck (classifier sees only r),dim_lap_test,rank_acc,positivity,0.0015120506286621094,-0.0013328015804290772,0.0042718321084976195,0.147
+44,Ablation: bottleneck (classifier sees only r),dim_rest_test,spearman,positivity,-0.003554936513999185,-0.009660840888362134,0.0027229937675920177,0.864
+44,Ablation: bottleneck (classifier sees only r),dim_lap_test,spearman,positivity,0.0005337749262245284,-0.004277812740543304,0.005325475822428493,0.403
+44,Ablation: bottleneck (classifier sees only r),dim_rest_test,rank_acc,opinion_strength,-0.001544356346130371,-0.0066762611269950865,0.003596091270446777,0.717
+44,Ablation: bottleneck (classifier sees only r),dim_lap_test,rank_acc,opinion_strength,0.00857686996459961,0.0035618990659713745,0.01406359076499939,0.0

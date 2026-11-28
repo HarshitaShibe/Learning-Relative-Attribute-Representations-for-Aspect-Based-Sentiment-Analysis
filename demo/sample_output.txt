@@ -1,0 +1,29 @@
+
+Sentence (rest26_aspect_va_test_688, dim_rest_test):
+  "I can't vouch for the peanut butter or meatless menu , but the meat sandwiches that we bought were absolutely phenomenal"
+
+  aspect                       human valence (1-9)  model positivity  model opinion strength
+  meat sandwiches                             8.12              4.16                    2.98
+  meatless menu                               6.17             -2.01                    0.14
+  peanut butter                               4.75             -2.50                    0.43
+
+  order by human rating : meat sandwiches > meatless menu > peanut butter
+  order by model score  : meat sandwiches > meatless menu > peanut butter
+  same order            : True
+  (model scores are relative: only their order is meaningful, not their scale)
+
+Laptop brands ranked by mean model positivity over all their test mentions
+(main-experiment model with the similar-pair term, seed 42; brands with at least 8 mentions)
+
+  brand        mentions   mean model positivity   mean human valence
+  samsung             8                   0.724                 6.59
+  asus               40                   0.437                 6.23
+  macbook            14                   0.125                 5.80
+  acer               32                   0.009                 5.54
+  dell               26                  -0.147                 5.10
+  microsoft          11                  -0.264                 5.03
+  lenovo             14                  -0.414                 3.71
+  hp                 31                  -0.553                 4.03
+
+  human order: samsung > asus > macbook > acer > dell > microsoft > hp > lenovo
+  model order: samsung > asus > macbook > acer > dell > microsoft > lenovo > hp

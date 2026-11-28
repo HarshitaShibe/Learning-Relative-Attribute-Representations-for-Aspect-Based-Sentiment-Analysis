@@ -1,0 +1,6 @@
+split,sentences,pct_sent_ge2_aspects,within_sentence_pairs,ordered_within_pairs
+rest_train,1646,29.3,1230,321
+rest_dev,200,50.5,188,46
+rest_test,1000,41.8,599,259
+lap_train,3231,16.4,920,293
+lap_test,1000,34.8,499,242

@@ -1,0 +1,74 @@
+{
+  "rest": {
+    "train_domain": "rest",
+    "dim_dropped_for_overlap": {
+      "rest_train": 3,
+      "lap_train": 3
+    },
+    "sentence_overlap": {
+      "train__rest_test": 0,
+      "train__lap_test": 0,
+      "train__dim_rest_test": 0,
+      "train__dim_lap_test": 0,
+      "train__compsent": 0,
+      "val__rest_test": 1,
+      "val__lap_test": 0,
+      "val__dim_rest_test": 0,
+      "val__dim_lap_test": 0,
+      "val__compsent": 0,
+      "dim_train__rest_test": 0,
+      "dim_train__lap_test": 0,
+      "dim_train__dim_rest_test": 0,
+      "dim_train__dim_lap_test": 0,
+      "dim_train__compsent": 0
+    },
+    "sizes": {
+      "train": 3061,
+      "val": 541,
+      "rest_test": 1120,
+      "lap_test": 638,
+      "dim_train": 2334,
+      "dim_dev": 340,
+      "dim_rest_test": 1504,
+      "dim_lap_test": 1421,
+      "conflict": 166,
+      "compsent": 1860
+    }
+  },
+  "lap": {
+    "train_domain": "lap",
+    "dim_dropped_for_overlap": {
+      "rest_train": 3,
+      "lap_train": 3
+    },
+    "sentence_overlap": {
+      "train__rest_test": 0,
+      "train__lap_test": 1,
+      "train__dim_rest_test": 0,
+      "train__dim_lap_test": 0,
+      "train__compsent": 0,
+      "val__rest_test": 0,
+      "val__lap_test": 0,
+      "val__dim_rest_test": 0,
+      "val__dim_lap_test": 0,
+      "val__compsent": 0,
+      "dim_train__rest_test": 0,
+      "dim_train__lap_test": 0,
+      "dim_train__dim_rest_test": 0,
+      "dim_train__dim_lap_test": 0,
+      "dim_train__compsent": 0
+    },
+    "sizes": {
+      "train": 1966,
+      "val": 347,
+      "rest_test": 1120,
+      "lap_test": 638,
+      "dim_train": 3927,
+      "dim_dev": 340,
+      "dim_rest_test": 1504,
+      "dim_lap_test": 1421,
+      "conflict": 166,
+      "compsent": 1860
+    }
+  }
+}

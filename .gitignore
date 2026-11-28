@@ -1,0 +1,34 @@
+# data (not redistributed)
+data/*.xml
+external/
+
+# written reports are submitted separately, not part of the code repository
+Claude outputs/
+*.docx
+
+# Python / notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# model checkpoints, archives and scratch outputs
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+*.zip
+*.tgz
+results_*/
+figs_*/
+smoke*/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

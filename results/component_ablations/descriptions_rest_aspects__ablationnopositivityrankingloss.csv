@@ -1,0 +1,9 @@
+statement,model_gap,gold_agrees
+'customer service' is reviewed more positively than 'beer',0.50804234,False
+'server' is reviewed more positively than 'beer',0.47031772,False
+'customer service' is reviewed more positively than 'waitress',0.40420574,True
+'lunch' is reviewed more positively than 'beer',0.39408803,True
+'customer service' is reviewed more positively than 'burger',0.37814647,False
+'customer service' is reviewed more positively than 'dessert',0.37440342,False
+'restaurant' is reviewed more positively than 'beer',0.37311432,False
+'customer service' is reviewed more positively than 'drinks',0.36877406,False

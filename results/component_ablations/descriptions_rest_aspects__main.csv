@@ -1,0 +1,9 @@
+statement,model_gap,gold_agrees
+'staff' is reviewed more positively than 'waitress',1.9257619,True
+'coffee' is reviewed more positively than 'waitress',1.9058106,True
+'atmosphere' is reviewed more positively than 'waitress',1.798847,True
+'lunch' is reviewed more positively than 'waitress',1.5322826,True
+'meal' is reviewed more positively than 'waitress',1.4973261,True
+'staff' is reviewed more positively than 'dishes',1.483074,True
+'brunch' is reviewed more positively than 'waitress',1.4808044,True
+'coffee' is reviewed more positively than 'dishes',1.4631226,True

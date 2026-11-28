@@ -1,0 +1,67 @@
+seed,vs,test,metric,attribute,diff,ci_lo,ci_hi,p_one_sided
+42,Ablation: no positivity ranking loss,rest_test,macro_f1,,0.0032713746864491133,-0.017316187489096038,0.02411878391261495,0.379
+42,Ablation: no positivity ranking loss,lap_test,macro_f1,,-0.01583506268173107,-0.04204615759215906,0.012389151826967756,0.853
+42,Ablation: no positivity ranking loss,dim_rest_test,rank_acc,positivity,0.42090123891830444,0.3962769478559494,0.444894989579916,0.0
+42,Ablation: no positivity ranking loss,dim_lap_test,rank_acc,positivity,0.3961215615272522,0.3727280706167221,0.41998669430613517,0.0
+42,Ablation: no positivity ranking loss,dim_rest_test,spearman,positivity,0.900337889692534,0.8431272023115517,0.955972513887843,0.0
+42,Ablation: no positivity ranking loss,dim_lap_test,spearman,positivity,0.8732175481563785,0.8187057148762757,0.9271514881691414,0.0
+42,Ablation: no positivity ranking loss,dim_rest_test,rank_acc,opinion_strength,0.012999951839447021,0.006924186646938324,0.0198995903134346,0.0
+42,Ablation: no positivity ranking loss,dim_lap_test,rank_acc,opinion_strength,0.0015840530395507812,-0.0072153106331825255,0.01003897190093994,0.344
+42,Ablation: no opinion-strength ranking loss,rest_test,macro_f1,,0.004253203935115635,-0.01354428816260873,0.021037041077634752,0.318
+42,Ablation: no opinion-strength ranking loss,lap_test,macro_f1,,-0.00876720733307046,-0.02747492642667633,0.010354763336814808,0.812
+42,Ablation: no opinion-strength ranking loss,dim_rest_test,rank_acc,positivity,-0.0015906095504760742,-0.004509221017360687,0.001257257163524627,0.849
+42,Ablation: no opinion-strength ranking loss,dim_lap_test,rank_acc,positivity,0.00048476457595825195,-0.0023061633110046387,0.0031111240386962878,0.373
+42,Ablation: no opinion-strength ranking loss,dim_rest_test,spearman,positivity,-0.0022156129938266655,-0.007514644045064645,0.0028814799892656054,0.764
+42,Ablation: no opinion-strength ranking loss,dim_lap_test,spearman,positivity,0.0015148663033226484,-0.003684440871863048,0.006731384948102611,0.291
+42,Ablation: no opinion-strength ranking loss,dim_rest_test,rank_acc,opinion_strength,0.17639660835266113,0.15439727157354355,0.1995847076177597,0.0
+42,Ablation: no opinion-strength ranking loss,dim_lap_test,rank_acc,opinion_strength,0.24795836210250854,0.22214818149805068,0.27225981578230857,0.0
+42,Ablation: no classification objective,dim_rest_test,rank_acc,positivity,-0.0013518929481506348,-0.00472344160079956,0.0018770471215248095,0.801
+42,Ablation: no classification objective,dim_lap_test,rank_acc,positivity,0.0026718974113464355,-6.276071071624751e-05,0.0052512332797050474,0.031
+42,Ablation: no classification objective,dim_rest_test,spearman,positivity,-0.001796060095497154,-0.00767640673909361,0.004147931303184884,0.731
+42,Ablation: no classification objective,dim_lap_test,spearman,positivity,0.004038978724905662,-0.0006903717881913321,0.008444254459906307,0.052
+42,Ablation: no classification objective,dim_rest_test,rank_acc,opinion_strength,0.008565127849578857,0.003517258167266846,0.01347011774778366,0.001
+42,Ablation: no classification objective,dim_lap_test,rank_acc,opinion_strength,0.006498754024505615,0.00011701136827468896,0.013377821445465087,0.025
+43,Ablation: no positivity ranking loss,rest_test,macro_f1,,-0.019710735532510237,-0.037134614591617945,-0.0020513174082758584,0.985
+43,Ablation: no positivity ranking loss,lap_test,macro_f1,,-0.017581266639714488,-0.0458623779085277,0.012791514727128344,0.889
+43,Ablation: no positivity ranking loss,dim_rest_test,rank_acc,positivity,0.31070566177368164,0.288139183819294,0.3339977353811264,0.0
+43,Ablation: no positivity ranking loss,dim_lap_test,rank_acc,positivity,0.3716490864753723,0.34778869301080706,0.39378921762108804,0.0
+43,Ablation: no positivity ranking loss,dim_rest_test,spearman,positivity,0.6383250840862383,0.587339517307488,0.69356841839783,0.0
+43,Ablation: no positivity ranking loss,dim_lap_test,spearman,positivity,0.8159876271779983,0.758631354574013,0.8675250714008792,0.0
+43,Ablation: no positivity ranking loss,dim_rest_test,rank_acc,opinion_strength,0.0061029791831970215,0.0017539158463478089,0.010957911610603333,0.004
+43,Ablation: no positivity ranking loss,dim_lap_test,rank_acc,opinion_strength,0.0029071569442749023,-0.0027449309825897214,0.008656789362430571,0.175
+43,Ablation: no opinion-strength ranking loss,rest_test,macro_f1,,0.00968395711239367,-0.005426010419253463,0.02624029119480168,0.125
+43,Ablation: no opinion-strength ranking loss,lap_test,macro_f1,,0.002510569035936605,-0.020123198888924613,0.022955911909794336,0.414
+43,Ablation: no opinion-strength ranking loss,dim_rest_test,rank_acc,positivity,-0.0030204057693481445,-0.005556441843509674,-0.00035388618707656884,0.988
+43,Ablation: no opinion-strength ranking loss,dim_lap_test,rank_acc,positivity,-0.0014580488204956055,-0.00411420464515686,0.0012393563985824577,0.855
+43,Ablation: no opinion-strength ranking loss,dim_rest_test,spearman,positivity,-0.004725017811604171,-0.009227780537042932,-2.6576355247834422e-05,0.977
+43,Ablation: no opinion-strength ranking loss,dim_lap_test,spearman,positivity,-0.0030359123857262027,-0.007727732907106788,0.0016912903171844198,0.889
+43,Ablation: no opinion-strength ranking loss,dim_rest_test,rank_acc,opinion_strength,0.03834289312362671,0.02405788451433182,0.0533557042479515,0.0
+43,Ablation: no opinion-strength ranking loss,dim_lap_test,rank_acc,opinion_strength,0.043135643005371094,0.02831227332353592,0.05699345320463179,0.0
+43,Ablation: no classification objective,dim_rest_test,rank_acc,positivity,8.040666580200195e-05,-0.002927011251449585,0.0029877126216888423,0.496
+43,Ablation: no classification objective,dim_lap_test,rank_acc,positivity,0.0033739209175109863,0.00020242333412170412,0.0063382372260093675,0.015
+43,Ablation: no classification objective,dim_rest_test,spearman,positivity,0.0009096011810486582,-0.00426663755300011,0.006043232948235374,0.392
+43,Ablation: no classification objective,dim_lap_test,spearman,positivity,0.006599131046028717,0.0004695841902447429,0.012400723444309026,0.014
+43,Ablation: no classification objective,dim_rest_test,rank_acc,opinion_strength,0.0035373568534851074,-0.001203419268131256,0.008099921047687527,0.073
+43,Ablation: no classification objective,dim_lap_test,rank_acc,opinion_strength,0.00784975290298462,0.0019792720675468447,0.014011400938034057,0.002
+44,Ablation: no positivity ranking loss,rest_test,macro_f1,,0.014152371833482502,-0.0063712966673570405,0.0371272987672205,0.099
+44,Ablation: no positivity ranking loss,lap_test,macro_f1,,0.023168052429907604,-0.0005452877533573314,0.04922508216801309,0.028
+44,Ablation: no positivity ranking loss,dim_rest_test,rank_acc,positivity,0.10179764032363892,0.09009068459272385,0.1145363375544548,0.0
+44,Ablation: no positivity ranking loss,dim_lap_test,rank_acc,positivity,0.09459435939788818,0.08328914493322373,0.10723446905612945,0.0
+44,Ablation: no positivity ranking loss,dim_rest_test,spearman,positivity,0.18611437151287202,0.16184369232409845,0.21182428625068372,0.0
+44,Ablation: no positivity ranking loss,dim_lap_test,spearman,positivity,0.16428873770884667,0.14231297295501244,0.1892955989100007,0.0
+44,Ablation: no positivity ranking loss,dim_rest_test,rank_acc,opinion_strength,0.010986506938934326,0.00383826345205307,0.018894945085048673,0.002
+44,Ablation: no positivity ranking loss,dim_lap_test,rank_acc,opinion_strength,0.02249854803085327,0.013115717470645905,0.03200178146362305,0.0
+44,Ablation: no opinion-strength ranking loss,rest_test,macro_f1,,0.008881965728761876,-0.007739538534077361,0.02525702906348394,0.148
+44,Ablation: no opinion-strength ranking loss,lap_test,macro_f1,,-0.015355496287208448,-0.03949059672363581,0.007941400048148018,0.896
+44,Ablation: no opinion-strength ranking loss,dim_rest_test,rank_acc,positivity,-0.0015593767166137695,-0.004099643230438233,0.0010274425148963928,0.884
+44,Ablation: no opinion-strength ranking loss,dim_lap_test,rank_acc,positivity,-0.0008164644241333008,-0.003560274839401245,0.0017629355192184443,0.74
+44,Ablation: no opinion-strength ranking loss,dim_rest_test,spearman,positivity,-0.0016041075494556134,-0.0061457715937900505,0.0031004222068862605,0.743
+44,Ablation: no opinion-strength ranking loss,dim_lap_test,spearman,positivity,-0.002555677162184633,-0.007286828495223016,0.002077938185087438,0.859
+44,Ablation: no opinion-strength ranking loss,dim_rest_test,rank_acc,opinion_strength,0.09752833843231201,0.0797576665878296,0.11600085943937301,0.0
+44,Ablation: no opinion-strength ranking loss,dim_lap_test,rank_acc,opinion_strength,0.09507298469543457,0.0789682224392891,0.1125169277191162,0.0
+44,Ablation: no classification objective,dim_rest_test,rank_acc,positivity,-0.004301548004150391,-0.007658486068248749,-0.0008107155561447149,0.995
+44,Ablation: no classification objective,dim_lap_test,rank_acc,positivity,0.0018579363822937012,-0.0013833403587341308,0.0051239728927612305,0.129
+44,Ablation: no classification objective,dim_rest_test,spearman,positivity,-0.008239895618709081,-0.014261141650029435,-0.0018446787537441793,0.993
+44,Ablation: no classification objective,dim_lap_test,spearman,positivity,0.0020098337316498682,-0.0032677686407962146,0.00713917282874111,0.239
+44,Ablation: no classification objective,dim_rest_test,rank_acc,opinion_strength,-0.004166781902313232,-0.009138453006744384,0.0013383090496063227,0.938
+44,Ablation: no classification objective,dim_lap_test,rank_acc,opinion_strength,0.005435049533843994,-0.000499051809310913,0.012116108834743499,0.036

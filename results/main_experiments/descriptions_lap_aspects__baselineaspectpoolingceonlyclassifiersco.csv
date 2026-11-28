@@ -1,0 +1,9 @@
+statement,model_gap,gold_agrees
+'weight' is reviewed more positively than 'battery',1.3149168,True
+'weight' is reviewed more positively than 'hp',1.299238,True
+'sound' is reviewed more positively than 'battery',1.2511253,True
+'sound' is reviewed more positively than 'hp',1.2354465,True
+'speed' is reviewed more positively than 'battery',1.1988748,True
+'speed' is reviewed more positively than 'hp',1.183196,True
+'weight' is reviewed more positively than 'fan',1.1225867,True
+'touch screen' is reviewed more positively than 'battery',1.1129668,True

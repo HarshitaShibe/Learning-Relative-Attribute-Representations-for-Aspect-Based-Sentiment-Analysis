@@ -1,0 +1,9 @@
+statement,model_gap,gold_agrees
+'touch screen' is reviewed more positively than 'hp',1.7764814,True
+'sound' is reviewed more positively than 'hp',1.742693,True
+'touch screen' is reviewed more positively than 'battery',1.7300858,True
+'speed' is reviewed more positively than 'hp',1.7262869,True
+'sound' is reviewed more positively than 'battery',1.6962973,True
+'speed' is reviewed more positively than 'battery',1.6798913,True
+'weight' is reviewed more positively than 'hp',1.5465587,True
+'size' is reviewed more positively than 'hp',1.5028741,True

@@ -1,0 +1,1226 @@
+sentence,aspect,label,positivity,opinion_strength
+The bread is top notch as well.,bread,positive,2.2597656,1.5224609
+I have to say they have one of the fastest delivery times in the city.,delivery times,positive,1.7998047,1.3378906
+Food is always fresh and hot- ready to eat!,Food,positive,1.7900391,0.96875
+Did I mention that the coffee is OUTSTANDING?,coffee,positive,2.3417969,1.6943359
+"Certainly not the best sushi in New York, however, it is always fresh, and the place is very clean, sterile.",place,positive,-1.2001953,0.29858398
+"I trust the people at Go Sushi, it never disappoints.",people,positive,1.7421875,1.2617188
+"Straight-forward, no surprises, very decent Japanese food.",Japanese food,positive,1.453125,0.3244629
+"BEST spicy tuna roll, great asian salad.",asian salad,positive,2.0,1.4326172
+"BEST spicy tuna roll, great asian salad.",spicy tuna roll,positive,2.0527344,1.6162109
+Try the rose roll (not on menu).,rose roll,positive,0.06774902,-0.57177734
+Try the rose roll (not on menu).,menu,neutral,-0.75097656,0.050994873
+"I love the drinks, esp lychee martini, and the food is also VERY good.",drinks,positive,1.7539062,1.1337891
+"I love the drinks, esp lychee martini, and the food is also VERY good.",lychee martini,positive,1.9208984,1.2470703
+"I love the drinks, esp lychee martini, and the food is also VERY good.",food,positive,1.8623047,1.1552734
+"In fact, this was not a Nicoise salad and was barely eatable.",Nicoise salad,negative,-1.4121094,0.2548828
+"While there's a decent menu, it shouldn't take ten minutes to get your drinks and 45 for a dessert pizza.",menu,positive,0.42138672,-0.33007812
+"While there's a decent menu, it shouldn't take ten minutes to get your drinks and 45 for a dessert pizza.",drinks,neutral,0.10681152,-1.5712891
+"While there's a decent menu, it shouldn't take ten minutes to get your drinks and 45 for a dessert pizza.",dessert pizza,neutral,0.088256836,-1.3066406
+"Once we sailed, the top-notch food and live entertainment sold us on a unforgettable evening.",food,positive,2.5546875,1.7314453
+"Once we sailed, the top-notch food and live entertainment sold us on a unforgettable evening.",live entertainment,positive,2.5371094,1.7373047
+Our waiter was horrible; so rude and disinterested.,waiter,negative,-2.3125,1.7470703
+The sangria's - watered down.,sangria,negative,1.1542969,0.40356445
+"menu - uneventful, small.",menu,negative,-1.0380859,-0.032287598
+Anytime and everytime I find myself in the neighborhood I will go to Sushi Rose for fresh sushi and great portions all at a reasonable price.,sushi,positive,2.1171875,1.2617188
+Anytime and everytime I find myself in the neighborhood I will go to Sushi Rose for fresh sushi and great portions all at a reasonable price.,portions,positive,2.1367188,1.4365234
+Anytime and everytime I find myself in the neighborhood I will go to Sushi Rose for fresh sushi and great portions all at a reasonable price.,price,positive,2.1796875,1.5566406
+Great food but the service was dreadful!,food,positive,1.1630859,1.0771484
+Great food but the service was dreadful!,service,negative,-2.0175781,1.4853516
+The portions of the food that came out were mediocre.,portions of the food,neutral,-0.4645996,-1.3642578
+the two waitress's looked like they had been sucking on lemons.,waitress's,negative,-0.6796875,-0.49804688
+"From the beginning, we were met by friendly staff memebers, and the convienent parking at Chelsea Piers made it easy for us to get to the boat.",staff memebers,positive,1.7041016,0.8725586
+"From the beginning, we were met by friendly staff memebers, and the convienent parking at Chelsea Piers made it easy for us to get to the boat.",parking,positive,0.9609375,0.15612793
+We enjoyed ourselves thoroughly and will be going back for the desserts ....,desserts,positive,1.0966797,0.041992188
+Desserts are almost incredible: my personal favorite is their Tart of the Day.,Desserts,positive,2.5917969,1.7734375
+Desserts are almost incredible: my personal favorite is their Tart of the Day.,Tart of the Day,positive,1.6552734,1.1347656
+"The food was extremely tasty, creatively presented and the wine excellent.",food,positive,2.1542969,1.4902344
+"The food was extremely tasty, creatively presented and the wine excellent.",wine,positive,2.1972656,1.4775391
+THE LASAGNA WAS PROBABLY THE BEST I HAVE TASTED.,LASAGNA,positive,2.1621094,1.3740234
+Harumi Sushi has the freshest and most delicious array of sushi in NYC.,array of sushi,positive,2.3027344,1.4755859
+"I highly recommend it for not just its superb cuisine, but also for its friendly owners and staff.",cuisine,positive,2.3925781,1.6845703
+"I highly recommend it for not just its superb cuisine, but also for its friendly owners and staff.",owners,positive,1.9912109,1.2802734
+"I highly recommend it for not just its superb cuisine, but also for its friendly owners and staff.",staff,positive,1.9130859,1.2353516
+"If you're craving some serious indian food and desire a cozy ambiance, this is quite and exquisite choice.",indian food,positive,1.34375,0.35375977
+"If you're craving some serious indian food and desire a cozy ambiance, this is quite and exquisite choice.",ambiance,positive,1.6699219,0.95410156
+I definitely enjoyed the food as well.,food,positive,1.2558594,0.69873047
+"It was pleasantly uncrowded, the service was delightful, the garden adorable, the food (from appetizers to entrees) was delectable.",service,positive,2.2910156,1.6982422
+"It was pleasantly uncrowded, the service was delightful, the garden adorable, the food (from appetizers to entrees) was delectable.",garden,positive,2.2910156,1.6611328
+"It was pleasantly uncrowded, the service was delightful, the garden adorable, the food (from appetizers to entrees) was delectable.",food,positive,2.3222656,1.515625
+"It was pleasantly uncrowded, the service was delightful, the garden adorable, the food (from appetizers to entrees) was delectable.",appetizers,positive,1.2675781,-0.7705078
+"It was pleasantly uncrowded, the service was delightful, the garden adorable, the food (from appetizers to entrees) was delectable.",entrees,positive,1.8007812,0.0013809204
+"The food is surprisingly good, and the decor is nice.",food,positive,1.2314453,0.35888672
+"The food is surprisingly good, and the decor is nice.",decor,positive,1.3554688,0.3791504
+How pretentious and inappropriate for MJ Grill to claim that it provides power lunch and dinners!,lunch,negative,-0.11743164,-0.039245605
+How pretentious and inappropriate for MJ Grill to claim that it provides power lunch and dinners!,dinners,negative,-0.13439941,-0.22912598
+Two wasted steaks -- what a crime!,steaks,negative,-1.4003906,1.3408203
+The staff should be a bit more friendly.,staff,negative,0.46704102,-0.019500732
+I think the meatball parm is good.,meatball parm,positive,1.265625,0.3239746
+"If you want good tasting, well seasoned latin food eat at Cabana and you can't go wrong.",latin food,positive,1.5673828,1.0078125
+Definitely try the taglierini with truffles - it was incredible.,taglierini with truffles,positive,2.7617188,1.9794922
+"Also, the staff is very attentive and really personable.",staff,positive,1.8408203,1.03125
+The gnocchi literally melts in your mouth!,gnocchi,positive,-0.15344238,-0.022644043
+Had a great experience at Trio ... staff was pleasant; food was tasty and large in portion size - I would highly recommend the portobello/gorgonzola/sausage appetizer and the lobster risotto.,staff,positive,1.7216797,1.0009766
+Had a great experience at Trio ... staff was pleasant; food was tasty and large in portion size - I would highly recommend the portobello/gorgonzola/sausage appetizer and the lobster risotto.,food,positive,1.71875,0.96191406
+Had a great experience at Trio ... staff was pleasant; food was tasty and large in portion size - I would highly recommend the portobello/gorgonzola/sausage appetizer and the lobster risotto.,portion size,positive,1.2734375,0.4519043
+Had a great experience at Trio ... staff was pleasant; food was tasty and large in portion size - I would highly recommend the portobello/gorgonzola/sausage appetizer and the lobster risotto.,portobello/gorgonzola/sausage appetizer,positive,1.8798828,0.5786133
+Had a great experience at Trio ... staff was pleasant; food was tasty and large in portion size - I would highly recommend the portobello/gorgonzola/sausage appetizer and the lobster risotto.,lobster risotto,positive,2.0136719,0.97558594
+"Entrees include classics like lasagna, fettuccine Alfredo and chicken parmigiana.",Entrees,neutral,1.7695312,0.5366211
+"Entrees include classics like lasagna, fettuccine Alfredo and chicken parmigiana.",lasagna,neutral,1.8027344,0.6347656
+"Entrees include classics like lasagna, fettuccine Alfredo and chicken parmigiana.",fettuccine Alfredo,neutral,1.7587891,0.50341797
+"Entrees include classics like lasagna, fettuccine Alfredo and chicken parmigiana.",chicken parmigiana,neutral,1.8564453,0.61865234
+"The food is good, the teriyaki I recommend.",food,positive,1.4169922,0.54785156
+"The food is good, the teriyaki I recommend.",teriyaki,positive,1.4785156,0.5263672
+Meal was very expensive for what you get.,Meal,negative,-1.3525391,0.5595703
+Try the Peanut Butter Sorbet and the pizza with soy cheese!,Peanut Butter Sorbet,positive,1.8632812,1.1455078
+Try the Peanut Butter Sorbet and the pizza with soy cheese!,pizza with soy cheese,positive,1.5673828,0.7807617
+"Good food at the right price, what more can you ask for.",food,positive,1.3427734,0.4621582
+"Good food at the right price, what more can you ask for.",price,positive,1.5175781,0.671875
+"The food is top notch, the service is attentive, and the atmosphere is great.",food,positive,2.1796875,1.3183594
+"The food is top notch, the service is attentive, and the atmosphere is great.",service,positive,2.1464844,1.3115234
+"The food is top notch, the service is attentive, and the atmosphere is great.",atmosphere,positive,2.15625,1.2724609
+"Great food, great waitstaff, great atmosphere, and best of all GREAT beer!",food,positive,1.9755859,1.2724609
+"Great food, great waitstaff, great atmosphere, and best of all GREAT beer!",waitstaff,positive,1.9414062,1.1982422
+"Great food, great waitstaff, great atmosphere, and best of all GREAT beer!",atmosphere,positive,1.9960938,1.2529297
+"Great food, great waitstaff, great atmosphere, and best of all GREAT beer!",beer,positive,1.875,1.3818359
+this is still one of my most favorite restaurants in the area the food is inexpensive but very good (kimono shrimp special was excellent) and has a great atmosphere.,food,positive,1.8291016,1.0585938
+this is still one of my most favorite restaurants in the area the food is inexpensive but very good (kimono shrimp special was excellent) and has a great atmosphere.,kimono shrimp special,positive,2.3261719,1.4462891
+this is still one of my most favorite restaurants in the area the food is inexpensive but very good (kimono shrimp special was excellent) and has a great atmosphere.,atmosphere,positive,2.1015625,1.2109375
+The menu is interesting and quite reasonably priced.,menu,positive,1.6767578,0.81884766
+The menu is interesting and quite reasonably priced.,priced,positive,1.7998047,0.77734375
+The food was delicious and clearly fresh ingredients were used.,food,positive,2.1171875,1.4736328
+The food was delicious and clearly fresh ingredients were used.,ingredients,positive,1.3613281,0.63427734
+This made it obvious that the food wasn't cooked fresh; it was obviously made before hand and then reheated.,food,negative,-1.4316406,0.47973633
+Appetizer are excellent here; you can make a great (and inexpensive) meal out of them.,Appetizer,positive,2.2109375,1.6103516
+Appetizer are excellent here; you can make a great (and inexpensive) meal out of them.,meal,positive,1.4716797,0.8857422
+The spicy mussels are a highlight.,spicy mussels,positive,2.0234375,1.3310547
+Also get the Onion Rings -- best we've ever had.,Onion Rings,positive,2.2871094,1.5732422
+"However, being foodies, we were utterly disappointed with the food.",food,negative,-1.8457031,0.7363281
+"Huge portions, great and attentive service, and pretty good prices.",portions,positive,1.9794922,1.1777344
+"Huge portions, great and attentive service, and pretty good prices.",service,positive,1.9794922,1.1669922
+"Huge portions, great and attentive service, and pretty good prices.",prices,positive,1.6826172,0.7841797
+I was highly disappointed by their service and food.,service,negative,-2.1425781,1.2148438
+I was highly disappointed by their service and food.,food,negative,-2.1484375,1.234375
+"I complained to the waiter and then to the manager, but the intensity of rudeness from them just went up.",waiter,negative,-1.4296875,0.5288086
+"I complained to the waiter and then to the manager, but the intensity of rudeness from them just went up.",manager,negative,-1.7333984,0.48046875
+The food is great and the milkshakes are even better!,food,positive,2.0410156,1.2666016
+The food is great and the milkshakes are even better!,milkshakes,positive,2.1542969,1.4755859
+the mushroom barley soup is amazing.,mushroom barley soup,positive,2.484375,1.7685547
+"I'm glad I did as the food was very good and the staff was friendly, courteous and efficient.",food,positive,1.8876953,1.1845703
+"I'm glad I did as the food was very good and the staff was friendly, courteous and efficient.",staff,positive,1.9980469,1.2910156
+Their duck here is also absolutely delicious.,duck,positive,2.4394531,1.8652344
+"While it was large and a bit noisy, the drinks were fantastic, and the food was superb.",drinks,positive,1.9394531,1.2529297
+"While it was large and a bit noisy, the drinks were fantastic, and the food was superb.",food,positive,2.2363281,1.4892578
+One caveat: Some of the curried casseroles can be a trifle harsh.,curried casseroles,negative,-1.9814453,0.8847656
+The food was almost always EXCELLENT.,food,positive,2.3242188,1.6279297
+I was pleasently surprised at the taste.,taste,positive,1.4707031,1.5654297
+"A nice space, as long as it doesn't get too crowded and a singleminded devotion to its chosen cuisine make Mare a great choice for seafood lovers.",seafood,positive,1.8603516,0.7558594
+"A nice space, as long as it doesn't get too crowded and a singleminded devotion to its chosen cuisine make Mare a great choice for seafood lovers.",cuisine,positive,1.8388672,0.8935547
+I never had an orange donut before so I gave it a shot.,orange donut,neutral,0.3112793,-1.3867188
+"they really provide a relaxing, laid-back atmosphere.",atmosphere,positive,1.4414062,0.7451172
+This particular location certainly uses substandard meats.,meats,negative,-1.6445312,0.68652344
+The Management was less than accomodating.,Management,negative,-1.7080078,0.5498047
+The ambience is also more laid-back and relaxed.,ambience,positive,1.015625,0.17700195
+the teas are great and all the sweets are homemade.,teas,positive,1.9375,1.0507812
+the teas are great and all the sweets are homemade.,sweets,positive,1.65625,0.9511719
+mojitos and the service are the best part in there,mojitos,positive,2.0625,1.3271484
+mojitos and the service are the best part in there,service,positive,2.0664062,1.1855469
+"Sandwiches, burgers and salads, like the lemon-dressed cobb, are classic successes.",Sandwiches,positive,1.1884766,0.47680664
+"Sandwiches, burgers and salads, like the lemon-dressed cobb, are classic successes.",burgers,positive,1.8867188,0.8691406
+"Sandwiches, burgers and salads, like the lemon-dressed cobb, are classic successes.",salads,positive,1.9755859,0.92871094
+"Sandwiches, burgers and salads, like the lemon-dressed cobb, are classic successes.",lemon-dressed cobb,positive,1.7978516,1.0263672
+The design is very intimate and romantic.,design,positive,1.6142578,0.9951172
+The food was wonderful and imaginative.,food,positive,2.2539062,1.7255859
+The staff is very sharp and they look good too.,staff,positive,1.6289062,0.8569336
+The worst though was the taste.,taste,negative,-1.9267578,1.1826172
+The fajita we tried was tasteless and burned and the mole sauce was way too sweet.,fajita,negative,-1.5820312,0.4963379
+The fajita we tried was tasteless and burned and the mole sauce was way too sweet.,mole sauce,negative,-1.8652344,0.5864258
+Stay with the roasted chickens and you'll be fine.,roasted chickens,positive,0.08459473,-0.390625
+"The atmosphere is warm, comfortable, artsy and sexy.",atmosphere,positive,1.7998047,1.0888672
+"The food is great (big selection, reasonable prices) and the drinks are really good.",food,positive,1.6777344,0.8354492
+"The food is great (big selection, reasonable prices) and the drinks are really good.",selection,positive,1.4189453,0.5805664
+"The food is great (big selection, reasonable prices) and the drinks are really good.",prices,positive,1.4365234,0.59521484
+"The food is great (big selection, reasonable prices) and the drinks are really good.",drinks,positive,1.4042969,0.4711914
+The steak melted in my mouth.,steak,positive,0.27319336,-0.5024414
+"The food did take a few extra minutes to come, but the cute waiters' jokes and friendliness made up for it.",waiters,positive,1.3818359,0.7260742
+"The food did take a few extra minutes to come, but the cute waiters' jokes and friendliness made up for it.",food,neutral,-0.4501953,-1.6015625
+"Most importantly, it is reasonably priced.",priced,positive,1.5390625,0.6928711
+"The selection of food is excellent (I'm not used to having much choice at restaurants), and the atmosphere is great.",selection of food,positive,2.3417969,1.5078125
+"The selection of food is excellent (I'm not used to having much choice at restaurants), and the atmosphere is great.",atmosphere,positive,2.2382812,1.2988281
+"Only suggestion is that you skip the dessert, it was overpriced and fell short on taste.",dessert,negative,-1.8378906,0.76171875
+"Only suggestion is that you skip the dessert, it was overpriced and fell short on taste.",taste,negative,-1.6953125,0.73291016
+"Food was decent, but not great.",Food,positive,0.09893799,-0.8183594
+i dont know what some people who rave about this hot dog are talking about.,hot dog,negative,-0.68408203,0.1809082
+it is a hidden delight complete with a quaint bar and good food.,bar,positive,1.6220703,1.0244141
+it is a hidden delight complete with a quaint bar and good food.,food,positive,1.7167969,1.0507812
+The waiters ALWAYS look angry and even ignore their high-tipping regulars.,waiters,negative,-1.8974609,0.83154297
+"the atmosphere is very nice, and a welcome escape from the rest of the SI mall.",atmosphere,positive,1.6806641,0.82177734
+"Yes, they're a bit more expensive then typical, but then again, so is their food.",food,positive,-0.16711426,-0.7871094
+"I can say that the wraps, burgers and salads were all fresh, tasty and the mango margareta at $9 was WELL WORTH the money.",wraps,positive,1.8837891,1.25
+"I can say that the wraps, burgers and salads were all fresh, tasty and the mango margareta at $9 was WELL WORTH the money.",burgers,positive,1.9335938,1.1074219
+"I can say that the wraps, burgers and salads were all fresh, tasty and the mango margareta at $9 was WELL WORTH the money.",salads,positive,1.9150391,1.1621094
+"I can say that the wraps, burgers and salads were all fresh, tasty and the mango margareta at $9 was WELL WORTH the money.",mango margareta,positive,1.8925781,1.2431641
+"Anywhere else, the prices would be 3x as high!",prices,positive,-1.2851562,1.1816406
+The service we experienced was friendly and good.,service,positive,1.3457031,0.73535156
+Our waiter was friendly and it is a shame that he didnt have a supportive staff to work with.,waiter,positive,1.3964844,1.0068359
+Our waiter was friendly and it is a shame that he didnt have a supportive staff to work with.,staff,negative,0.49072266,0.4091797
+The folding chair I was seated at was uncomfortable.,folding chair,negative,-1.890625,1.09375
+Service was among the best I have ever had in NYC.,Service,positive,2.0859375,1.5146484
+The fettucino alfredo was amazing.,fettucino alfredo,positive,2.6640625,1.8642578
+The food was very good and I was pleasantly surprised to see so many vegan options.,food,positive,1.5234375,0.7631836
+The food was very good and I was pleasantly surprised to see so many vegan options.,vegan options,positive,1.3876953,0.2783203
+I know real Indian food and this wasn't it.,Indian food,negative,-0.75097656,-0.39379883
+"Be sure to try the Smoked Trout...Lamb Chops, Veal Chops, Rabbit, the potato gratin, on and on and on...",Smoked Trout,positive,0.84033203,-0.4477539
+"Be sure to try the Smoked Trout...Lamb Chops, Veal Chops, Rabbit, the potato gratin, on and on and on...",Lamb Chops,positive,1.3662109,-0.039276123
+"Be sure to try the Smoked Trout...Lamb Chops, Veal Chops, Rabbit, the potato gratin, on and on and on...",Veal Chops,positive,1.3085938,-0.21948242
+"Be sure to try the Smoked Trout...Lamb Chops, Veal Chops, Rabbit, the potato gratin, on and on and on...",Rabbit,positive,1.0146484,-0.22143555
+"Be sure to try the Smoked Trout...Lamb Chops, Veal Chops, Rabbit, the potato gratin, on and on and on...",potato gratin,positive,1.2480469,-0.059143066
+"Even when the chef is not in the house, the food and service are right on target.",chef,neutral,-0.19482422,-0.48779297
+"Even when the chef is not in the house, the food and service are right on target.",food,positive,1.2578125,0.4987793
+"Even when the chef is not in the house, the food and service are right on target.",service,positive,1.1357422,0.35253906
+Everything from the eggs benedict to the mussels and even the hamburger were done well and very tasty.,eggs benedict,positive,1.9013672,1.1337891
+Everything from the eggs benedict to the mussels and even the hamburger were done well and very tasty.,mussels,positive,1.8466797,1.0683594
+Everything from the eggs benedict to the mussels and even the hamburger were done well and very tasty.,hamburger,positive,1.7089844,1.0166016
+"The waiters were very professional, courteous and attentive.",waiters,positive,2.0703125,1.3105469
+The falafal was rather over cooked and dried but the chicken was fine.,falafal,negative,-1.6044922,0.30517578
+The falafal was rather over cooked and dried but the chicken was fine.,chicken,positive,0.74365234,0.15771484
+"I highly reccomend the grand marnier shrimp, it's insanely good.",grand marnier shrimp,positive,2.65625,1.9121094
+"We been there and we really enjoy the food, was areally great food, and the service was really good.",food,positive,1.6904297,1.2929688
+"We been there and we really enjoy the food, was areally great food, and the service was really good.",food,positive,1.7587891,1.2275391
+"We been there and we really enjoy the food, was areally great food, and the service was really good.",service,positive,1.6611328,0.9526367
+Desserts include flan and sopaipillas.,Desserts,neutral,1.4130859,0.1730957
+Desserts include flan and sopaipillas.,flan,neutral,1.0957031,0.4020996
+Desserts include flan and sopaipillas.,sopaipillas,neutral,1.2158203,0.20288086
+I was starving and the small portions were driving me crazy!,portions,negative,-1.2392578,0.91503906
+The wait staff was loud and inconsiderate.,wait staff,negative,-2.0039062,1.2578125
+"However, the food and service and dramatically lacking.",food,negative,-1.6953125,0.3310547
+"However, the food and service and dramatically lacking.",service,negative,-1.6572266,0.29223633
+The sushi is cut in blocks bigger than my cell phone.,sushi,negative,-0.3232422,0.010520935
+"The service is great, my soup always arrives nice and hot.",service,positive,1.8378906,1.0712891
+"The service is great, my soup always arrives nice and hot.",soup,positive,1.6103516,0.94140625
+It had been awhile and I forgot just how delicious crepes can be.,crepes,positive,1.4951172,0.70751953
+Montparnasse's desserts--especially the silken creme brulee and paper-thin apple tart--are good enough on their own to make the restaurant worth the trip.,desserts,positive,1.7226562,0.7368164
+Montparnasse's desserts--especially the silken creme brulee and paper-thin apple tart--are good enough on their own to make the restaurant worth the trip.,creme brulee,positive,1.9013672,0.65625
+Montparnasse's desserts--especially the silken creme brulee and paper-thin apple tart--are good enough on their own to make the restaurant worth the trip.,apple tart,positive,1.5810547,0.39794922
+i had a delicious shrimp creole.,shrimp creole,positive,2.3339844,1.6982422
+The chicken dinner was real good.,chicken dinner,positive,1.3320312,0.6660156
+Beware of the chili signed food items not unless you want to call the fire department to douse the flames in your mouth.,chili signed food items,negative,-1.5556641,0.82714844
+The decor is designed in a contemporary Japanese style restaurant.,decor,neutral,1.2275391,-0.07727051
+but the food was delicious.,food,positive,1.5849609,1.1982422
+"Try the ribs, sizzling beef and couple it with coconut rice.",coconut rice,positive,1.0546875,0.29785156
+"Try the ribs, sizzling beef and couple it with coconut rice.",ribs,positive,1.4726562,0.75097656
+"Try the ribs, sizzling beef and couple it with coconut rice.",beef,positive,1.3496094,0.83935547
+The avocado salad is a personal fave.,avocado salad,positive,1.1445312,0.1776123
+"And, the honey BBQ rib tips are yummy!",honey BBQ rib tips,positive,1.9003906,1.1787109
+The BEST Chinese food Uptown!,Chinese food,positive,2.2949219,1.7529297
+Service is known for bending over backwards to make everyone happy.,Service,positive,0.5180664,-0.19299316
+The staff is very friendly.,staff,positive,1.3505859,0.61083984
+Waiters are very friendly and the pasta is out of this world.,Waiters,positive,2.1113281,1.2783203
+Waiters are very friendly and the pasta is out of this world.,pasta,positive,2.3652344,1.5849609
+Great wine list and great cocktail menu.,wine list,positive,1.8515625,1.1289062
+Great wine list and great cocktail menu.,cocktail menu,positive,1.8964844,1.1328125
+The crab cakes are delicious and the BBQ rib was perfect.,crab cakes,positive,2.3359375,1.5410156
+The crab cakes are delicious and the BBQ rib was perfect.,BBQ rib,positive,2.4238281,1.6777344
+"The food is wonderful, artfully done and simply delicious.",food,positive,2.4824219,1.8115234
+Tiny restaurant with very fast service.,service,positive,0.90185547,0.16479492
+My husband and I have been there at least 6 times and we've always been given the highest service and often free desserts.,service,positive,1.8222656,1.1611328
+My husband and I have been there at least 6 times and we've always been given the highest service and often free desserts.,desserts,positive,1.796875,1.1337891
+"A beautiful atmosphere, perfect for drinks and/or appetizers.",atmosphere,positive,2.03125,1.1953125
+"A beautiful atmosphere, perfect for drinks and/or appetizers.",drinks,neutral,1.4892578,0.3894043
+"A beautiful atmosphere, perfect for drinks and/or appetizers.",appetizers,neutral,1.2421875,-0.058166504
+They make the best pizza in New Jersey.,pizza,positive,1.7607422,1.09375
+"What a difference, the service was very comforting and the food was better than average, but what really standed out was such a dynamic and extensive beer list.",service,positive,1.4541016,0.9301758
+"What a difference, the service was very comforting and the food was better than average, but what really standed out was such a dynamic and extensive beer list.",food,positive,1.2939453,0.5830078
+"What a difference, the service was very comforting and the food was better than average, but what really standed out was such a dynamic and extensive beer list.",beer list,positive,2.1640625,1.3583984
+"Frankly, the chinese food here is something I can make better at home.",chinese food,negative,0.69970703,-0.25561523
+There was only one waiter for the whole restaurant upstairs.,waiter,neutral,-0.7636719,-0.5517578
+We started with the scallops and asparagus and also had the soft shell crab as well as the cheese plate.,scallops,neutral,0.55908203,-0.7602539
+We started with the scallops and asparagus and also had the soft shell crab as well as the cheese plate.,asparagus,neutral,0.6669922,-0.5078125
+We started with the scallops and asparagus and also had the soft shell crab as well as the cheese plate.,soft shell crab,neutral,1.0947266,-0.15368652
+We started with the scallops and asparagus and also had the soft shell crab as well as the cheese plate.,cheese plate,neutral,0.50878906,-1.0107422
+"Not to be overlooked, the service is excellent.",service,positive,2.5585938,1.6123047
+this without question is one of the worst hotdogs i have ever had.,hotdogs,negative,-2.1210938,1.6611328
+"The staff is unbelievably friendly, and I dream about their Saag gosht...so good.",staff,positive,2.5957031,1.8564453
+"The staff is unbelievably friendly, and I dream about their Saag gosht...so good.",Saag gosht,positive,2.53125,1.6230469
+I also recommend the garlic knots.,garlic knots,positive,1.9150391,1.1523438
+Best Indian food I have ever eaten.,Indian food,positive,2.4609375,1.78125
+This place has the best pizza.,pizza,positive,1.6513672,1.0322266
+The music which is sometimes a little too heavy for my taste.,music,negative,-0.78759766,-0.44628906
+The service is excellent and always informative without an air.,service,positive,2.3925781,1.5849609
+The owner and staff go to great lengths to make you feel comfortable.,owner,positive,1.1455078,0.4050293
+The owner and staff go to great lengths to make you feel comfortable.,staff,positive,1.1650391,0.5078125
+The sushi is always fresh and yummy and the menu is pretty varied.,sushi,positive,1.7578125,0.81591797
+The sushi is always fresh and yummy and the menu is pretty varied.,menu,positive,1.1738281,0.28027344
+"The food was great - sushi was good, but the cooked food amazed us.",food,positive,1.5527344,0.89990234
+"The food was great - sushi was good, but the cooked food amazed us.",sushi,positive,1.2939453,0.32495117
+"The food was great - sushi was good, but the cooked food amazed us.",cooked food,positive,1.0703125,0.7890625
+their dinner specials are fantastic.,dinner specials,positive,2.1113281,1.40625
+"Great food, great drinks, nice dining atmosphere.",food,positive,1.6064453,0.8691406
+"Great food, great drinks, nice dining atmosphere.",drinks,positive,1.5800781,0.8300781
+"Great food, great drinks, nice dining atmosphere.",dining atmosphere,positive,1.6005859,0.79589844
+"For the price you pay for the food here, you'd expect it to be at least on par with other Japanese restaurants.",price,negative,0.32495117,-0.34545898
+"For the price you pay for the food here, you'd expect it to be at least on par with other Japanese restaurants.",food,negative,0.32299805,-0.7939453
+Food portion was SMALL and below average.,Food portion,negative,-1.6386719,0.39208984
+Sit back in one of those comfortable chairs.,chairs,positive,0.9555664,0.029083252
+My favs here are the Tacos Pastor and the Tostada de Tinga...,Tacos Pastor,positive,1.2236328,0.13720703
+My favs here are the Tacos Pastor and the Tostada de Tinga...,Tostada de Tinga,positive,1.2851562,0.20605469
+"The bartenders and the managers are really nice and the decor is very comfy and laid-back, all the while being trendy.",bartenders,positive,1.5,0.5283203
+"The bartenders and the managers are really nice and the decor is very comfy and laid-back, all the while being trendy.",managers,positive,1.4472656,0.5185547
+"The bartenders and the managers are really nice and the decor is very comfy and laid-back, all the while being trendy.",decor,positive,1.3681641,0.46704102
+"For a savory take on the soup and sandwich meal, try the hot and sour soup.",hot and sour soup,positive,0.37158203,-0.47436523
+"For a savory take on the soup and sandwich meal, try the hot and sour soup.",soup and sandwich meal,positive,0.35668945,-0.7915039
+"This bar has it all - great drinks, cool atmosphere, excellent service and delicious food.",drinks,positive,1.7060547,1.0058594
+"This bar has it all - great drinks, cool atmosphere, excellent service and delicious food.",atmosphere,positive,1.7109375,0.9614258
+"This bar has it all - great drinks, cool atmosphere, excellent service and delicious food.",service,positive,1.8457031,1.1650391
+"This bar has it all - great drinks, cool atmosphere, excellent service and delicious food.",food,positive,1.9414062,1.2539062
+"Also, the chick peas with shrimp (appetizer) is divine.",chick peas with shrimp (appetizer),positive,2.46875,1.7919922
+"Finally, I got sick of the bad service, obnoxious smirks, and snotty back talk.",service,negative,-2.1933594,0.67333984
+We ordered lamb which was perfectly cooked and tasted awesome.,lamb,positive,2.5273438,1.8408203
+i especially like their soft shell crab sandwich with fries.,soft shell crab sandwich with fries,positive,1.6591797,0.8359375
+"if you're looking for authentic hong kong-style food, look no further.",hong kong-style food,positive,1.0449219,0.45336914
+good food good wine that's it.,food,positive,0.34448242,-0.4321289
+good food good wine that's it.,wine,positive,0.45166016,-0.47583008
+The staff was extremely friendly and pleasant.,staff,positive,1.5400391,0.9135742
+"While their kitchen food is delicious, their Sushi is out of this world.",kitchen food,positive,2.1425781,1.4511719
+"While their kitchen food is delicious, their Sushi is out of this world.",Sushi,positive,2.1328125,1.3125
+"everything is scrumptious, from the excellent service by cute waitresses, to the extremely lush atmosphere.",service,positive,2.4804688,1.8203125
+"everything is scrumptious, from the excellent service by cute waitresses, to the extremely lush atmosphere.",waitresses,positive,2.4667969,1.8017578
+"everything is scrumptious, from the excellent service by cute waitresses, to the extremely lush atmosphere.",atmosphere,positive,2.6152344,1.7509766
+"It's traditional, simple italian food.",italian food,positive,1.3652344,0.25195312
+"The food is all-around good, with the rolls usually excellent and the sushi/sashimi not quite on the same level.",food,positive,1.4257812,0.4362793
+"The food is all-around good, with the rolls usually excellent and the sushi/sashimi not quite on the same level.",rolls,positive,1.8818359,1.2333984
+"The food is all-around good, with the rolls usually excellent and the sushi/sashimi not quite on the same level.",sushi/sashimi,neutral,-0.41186523,-0.85595703
+(The sashimi is cut a little thinly.,sashimi,negative,-0.875,-0.46166992
+Could have had better for 1/3 the price in Chinatown.,price,negative,-0.90527344,0.7397461
+"In addition to great hot dogs, DOTP has wonderful breakfast sandwiches that feature, in addition to great things like tator tots and English muffins, a delicious NJ-based pork product know to us Jersey girls and boys as Taylor ham.",hot dogs,positive,1.8349609,1.2958984
+"In addition to great hot dogs, DOTP has wonderful breakfast sandwiches that feature, in addition to great things like tator tots and English muffins, a delicious NJ-based pork product know to us Jersey girls and boys as Taylor ham.",breakfast sandwiches,positive,1.7392578,1.1455078
+"In addition to great hot dogs, DOTP has wonderful breakfast sandwiches that feature, in addition to great things like tator tots and English muffins, a delicious NJ-based pork product know to us Jersey girls and boys as Taylor ham.",tator tots,positive,1.7744141,0.6425781
+"In addition to great hot dogs, DOTP has wonderful breakfast sandwiches that feature, in addition to great things like tator tots and English muffins, a delicious NJ-based pork product know to us Jersey girls and boys as Taylor ham.",English muffins,positive,1.8662109,0.9423828
+"In addition to great hot dogs, DOTP has wonderful breakfast sandwiches that feature, in addition to great things like tator tots and English muffins, a delicious NJ-based pork product know to us Jersey girls and boys as Taylor ham.",Taylor ham,positive,0.9580078,-0.03555298
+"In addition to great hot dogs, DOTP has wonderful breakfast sandwiches that feature, in addition to great things like tator tots and English muffins, a delicious NJ-based pork product know to us Jersey girls and boys as Taylor ham.",pork product,positive,1.734375,1.0703125
+"Well, it happened because of a graceless manager and a rude bartender who had us waiting 20 minutes for drinks, and then tells us to chill out.",manager,negative,-1.8173828,0.94189453
+"Well, it happened because of a graceless manager and a rude bartender who had us waiting 20 minutes for drinks, and then tells us to chill out.",bartender,negative,-2.0058594,0.9169922
+"Well, it happened because of a graceless manager and a rude bartender who had us waiting 20 minutes for drinks, and then tells us to chill out.",drinks,neutral,-0.68359375,-1.0683594
+"Well, it happened because of a graceless manager and a rude bartender who had us waiting 20 minutes for drinks, and then tells us to chill out.",waiting,negative,-1.6064453,0.23486328
+"Not only is the service great, but forming conversation around a table is so easy beacuse the atmosphere can be both romantic and comfortable.",service,positive,1.8203125,1.2099609
+"Not only is the service great, but forming conversation around a table is so easy beacuse the atmosphere can be both romantic and comfortable.",atmosphere,positive,1.7089844,1.1972656
+"When the dish arrived it was blazing with green chillis, definitely not edible by a human.",green chillis,negative,-1.5205078,0.45874023
+"When the dish arrived it was blazing with green chillis, definitely not edible by a human.",dish,negative,-1.2089844,0.2578125
+The absolute worst service I've ever experienced and the food was below average (when they actually gave people the meals they ordered).,service,negative,-2.0761719,1.3681641
+The absolute worst service I've ever experienced and the food was below average (when they actually gave people the meals they ordered).,food,negative,-1.9316406,1.0556641
+The absolute worst service I've ever experienced and the food was below average (when they actually gave people the meals they ordered).,meals,neutral,-0.78271484,-0.5131836
+It's about $7 for lunch and they have take-out or dine-in.,lunch,neutral,0.029953003,-1.0107422
+It's about $7 for lunch and they have take-out or dine-in.,take-out,neutral,0.29418945,-1.1328125
+It's about $7 for lunch and they have take-out or dine-in.,dine-in,neutral,0.2052002,-1.2226562
+Be sure to accompany your food with one of their fresh juice concoctions.,food,neutral,0.4086914,-0.62109375
+Be sure to accompany your food with one of their fresh juice concoctions.,fresh juice concoctions,positive,0.91845703,-0.051361084
+The food is great and the prices are reasonable.,food,positive,1.7431641,0.86865234
+The food is great and the prices are reasonable.,prices,positive,1.5927734,0.60253906
+"The place is clean, and if you like soul food, then this is the place to be!",place,positive,0.93066406,0.23461914
+"The place is clean, and if you like soul food, then this is the place to be!",soul food,positive,0.90283203,-0.10736084
+I had roast chicken and a salad.,roast chicken,neutral,0.20593262,-1.2919922
+I had roast chicken and a salad.,salad,neutral,0.06097412,-1.2412109
+They have a very good chicken with avocado and good tuna as well.,chicken with avocado,positive,1.4902344,0.8310547
+They have a very good chicken with avocado and good tuna as well.,tuna,positive,1.3632812,0.81591797
+But the meals were terrible.,meals,negative,-1.6220703,1.0449219
+My chicken was completely dried out and on the cold side and the sauce was not very flavorful.,chicken,negative,-1.7861328,0.77978516
+My chicken was completely dried out and on the cold side and the sauce was not very flavorful.,sauce,negative,-1.8378906,0.6401367
+Malted Milk Ball Gelato - have you ever in your life heard of anything so ridiculously wonderful?,Malted Milk Ball Gelato,positive,0.2800293,0.76904297
+Way too much money for such a terrible meal.,meal,negative,-1.4648438,1.1855469
+"However, the service is absolutely horrible.",service,negative,-2.1894531,1.4755859
+A con was the slow bar service.,bar service,negative,-1.3046875,-0.10845947
+Dessert was also to die for!,Dessert,positive,2.2675781,1.7509766
+"BTW, the service is very good .",service,positive,1.4355469,0.73876953
+It's eaten with black vinegar and shredded ginger.,black vinegar,neutral,-1.3828125,0.03793335
+It's eaten with black vinegar and shredded ginger.,shredded ginger,neutral,-1.3105469,0.107666016
+"The unattractive lighting made me want to gag, the food was overpriced, there was the most awful disco pop duo performing-and my escargot looked like it might crawl off the plate.",lighting,negative,-1.9814453,1.1396484
+"The unattractive lighting made me want to gag, the food was overpriced, there was the most awful disco pop duo performing-and my escargot looked like it might crawl off the plate.",food,negative,-1.8886719,1.0625
+"The unattractive lighting made me want to gag, the food was overpriced, there was the most awful disco pop duo performing-and my escargot looked like it might crawl off the plate.",disco pop duo,negative,-1.8818359,1.390625
+"The unattractive lighting made me want to gag, the food was overpriced, there was the most awful disco pop duo performing-and my escargot looked like it might crawl off the plate.",escargot,negative,-1.3955078,0.30200195
+it is a cozy place to go with a couple of friends.,place,positive,1.4501953,0.57128906
+"The service is always great, and the owner walks around to make sure you enjoy.",service,positive,1.7265625,0.99609375
+"The service is always great, and the owner walks around to make sure you enjoy.",owner,positive,1.2363281,0.15600586
+because the waiters need SEVERE ATTITUE ADJUSTMENTS.,waiters,negative,-1.7236328,0.6425781
+the food is delicious and highly recommended.,food,positive,2.1835938,1.5205078
+"When it came time to take the order the waiter gave us a hard time, walked away then came back with a paper and pen for us to write down what we wanted...excuse me but isn't that his job???",waiter,negative,-1.8261719,0.45458984
+Dieters stick to salads or indulge in vegetarian platters.,salads,positive,0.081970215,-1.1542969
+Dieters stick to salads or indulge in vegetarian platters.,vegetarian platters,positive,0.31933594,-1.1064453
+So for a filling and healthy meal give it a go.,meal,positive,1.5996094,0.8125
+"Since I cook for a living, I'm very fussy about the food I eat in restaurants.",food,neutral,-1.0048828,0.024841309
+The service was outstanding.,service,positive,2.03125,1.3583984
+My friends and I stop here for pizza before hitting the Kips Bay movie theater.,pizza,neutral,0.07336426,-1.4892578
+We always enjoy the pizza.,pizza,positive,1.3457031,0.80566406
+The service is pretty good.,service,positive,0.31445312,-0.65722656
+"Yum, the chicken is great here.",chicken,positive,1.8652344,1.15625
+"The food here was great, a treat from beginning to end.",food,positive,1.6181641,0.87353516
+The host (owner) and servers are personable and caring.,host (owner),positive,1.1474609,0.13842773
+The host (owner) and servers are personable and caring.,servers,positive,1.2050781,0.4411621
+"It's just everything...the food, the atmosphere...the incrediby kind and gracious hostess.",food,positive,1.8896484,0.6621094
+"It's just everything...the food, the atmosphere...the incrediby kind and gracious hostess.",atmosphere,positive,1.8828125,0.64453125
+"It's just everything...the food, the atmosphere...the incrediby kind and gracious hostess.",hostess,positive,2.2558594,1.1708984
+The food is very good and the service is great.,food,positive,1.6650391,0.9038086
+The food is very good and the service is great.,service,positive,1.8134766,1.0273438
+I usually get one the Vietnamese Beef Noodle Soup.,Vietnamese Beef Noodle Soup,neutral,-0.18383789,-1.6328125
+We were wondering why they were there to make our dining experience miserable?,dining experience,negative,-1.5439453,0.66308594
+"This place has the best Indian food in New York, hands down.",Indian food,positive,1.84375,1.1630859
+The waiters are very friendly and helpful and if you frequent they will remember you.,waiters,positive,1.7080078,1.0341797
+Intimate but charming interior with extremely friendly and attentive service.,interior,positive,1.7412109,0.9951172
+Intimate but charming interior with extremely friendly and attentive service.,service,positive,1.7744141,1.0966797
+The food was as creative as the decor and both worked.,food,positive,1.4726562,1.0957031
+The food was as creative as the decor and both worked.,decor,positive,1.5595703,1.0185547
+"The menu is great, with a good selection, and everything that I have tried is absolutely delicious.",menu,positive,2.1210938,1.2392578
+"The menu is great, with a good selection, and everything that I have tried is absolutely delicious.",selection,positive,1.7792969,0.9355469
+The sauce is zesty and flavorful and the crust is nice and crispy.,sauce,positive,1.5810547,0.78222656
+The sauce is zesty and flavorful and the crust is nice and crispy.,crust,positive,1.5537109,0.609375
+This place has the best sushi in the city.,sushi,positive,1.6279297,0.90234375
+They have an excellent selection (the rolls with crab are really great).,selection,positive,2.1816406,1.3447266
+They have an excellent selection (the rolls with crab are really great).,rolls with crab,positive,2.1914062,1.3828125
+"Everyone who works there (the host, the bartender, the servers) is so helpful.",host,positive,1.7509766,0.9736328
+"Everyone who works there (the host, the bartender, the servers) is so helpful.",bartender,positive,1.1992188,0.27172852
+"Everyone who works there (the host, the bartender, the servers) is so helpful.",servers,positive,1.5722656,1.0458984
+And the food is fantastic.,food,positive,2.3789062,1.7587891
+Favourites include: potato spinach gnocchi and the lamb.,potato spinach gnocchi,positive,2.0527344,1.2236328
+Favourites include: potato spinach gnocchi and the lamb.,lamb,positive,1.4199219,0.35351562
+"Unfortunately, we chose this spot for lunch as we had done a lot of walking and ended up at the South St Seaport.",lunch,neutral,-0.5566406,-1.2529297
+But regulars know that the sandwiches are the real star here.,sandwiches,positive,1.6582031,1.0195312
+The skillfully chosen Portuguese cheese cart paired with quality port provides the perfect Iberian ending.,port,positive,2.3359375,1.6123047
+The skillfully chosen Portuguese cheese cart paired with quality port provides the perfect Iberian ending.,Portuguese cheese cart,positive,2.3867188,1.6103516
+My friend had a burger and I had these wonderful blueberry pancakes.,burger,neutral,1.0224609,0.116882324
+My friend had a burger and I had these wonderful blueberry pancakes.,blueberry pancakes,positive,2.0507812,1.5830078
+We were so happy with our food and were even more thrilled when we saw the bill.,food,positive,1.5673828,1.21875
+We were so happy with our food and were even more thrilled when we saw the bill.,bill,positive,0.7792969,0.011421204
+"All toppings are so fresh you'd think they had their own vegetable garden and the crust is so perfect, that one actually thinks of how it was made.",toppings,positive,2.1855469,1.3291016
+"All toppings are so fresh you'd think they had their own vegetable garden and the crust is so perfect, that one actually thinks of how it was made.",crust,positive,2.3730469,1.5166016
+We've always gotten amazing service and we love the food.,service,positive,1.4970703,1.0107422
+We've always gotten amazing service and we love the food.,food,positive,1.6455078,1.109375
+"The waitstaff is solicitous and friendly and always seems glad to see us, and the food is wonderful, if not stunningly creative.",waitstaff,positive,1.9404297,1.2822266
+"The waitstaff is solicitous and friendly and always seems glad to see us, and the food is wonderful, if not stunningly creative.",food,positive,2.2128906,1.5634766
+I'm in love with the lobster ravioli!,lobster ravioli,positive,2.5605469,1.9238281
+We came across this restaurant by accident while at a DUMBO art festival and thoroughly enjoyed our meal.,meal,positive,1.7070312,0.9550781
+"Service is excellent, no wait, and you get a lot for the price.",Service,positive,2.484375,1.5878906
+"Service is excellent, no wait, and you get a lot for the price.",price,positive,0.39453125,0.53564453
+"Service is excellent, no wait, and you get a lot for the price.",wait,positive,0.04321289,0.37939453
+I thought the food isn't cheap at all compared to Chinatown.,food,negative,-1.3037109,-0.32006836
+Coffee is a better deal than overpriced Cosi sandwiches.,Coffee,positive,0.6098633,-0.76123047
+Coffee is a better deal than overpriced Cosi sandwiches.,Cosi sandwiches,negative,-0.044952393,-0.6166992
+We didn't know if we should order a drink or leave?,drink,neutral,-0.51904297,-1.3779297
+") It's not the best Japanese restaurant in the East Village, but it's a pretty solid one for its modest prices, and worth repeat visits.",prices,positive,0.3786621,0.07922363
+The food is so good and so popular that waiting can really be a nightmare.,food,positive,1.6708984,0.91064453
+The food is so good and so popular that waiting can really be a nightmare.,waiting,negative,-1.625,0.3791504
+First walking in the place seemed to have great ambience.,place,positive,1.2382812,0.6557617
+First walking in the place seemed to have great ambience.,ambience,positive,1.3994141,0.7558594
+I went to Kitchenette this weekend for brunch.,brunch,neutral,0.08929443,-2.0429688
+Even for two very hungry people there is plenty of food left to be taken home (it reheats really well also).,food,positive,-0.20739746,-0.48266602
+"Then they somehow made a dry and burnt crust, around a raw and cold inside.",crust,negative,-0.9091797,0.25341797
+"It's just good food, nothing more and that's all we want!",food,positive,0.58496094,-0.0892334
+Average cake thats been courted by a LOT of hype.,cake,negative,0.9458008,0.23425293
+My wife and I recently visited the bistro for dinner and had a wonderful experience.,dinner,neutral,1.6308594,0.33618164
+THE SERVICE IS PERFECT TOO  NOTHING WRONG IN THIS ITALIAN/FRENCH RESTAURANT,SERVICE,positive,2.5234375,1.7089844
+The $72 Delmonico steak had to be sent back because it was not cooked to order.,Delmonico steak,negative,-1.7421875,0.859375
+Everytime I go there I can't pick anything to eat and not because the menu is filled with great things to eat.,menu,negative,1.03125,0.3083496
+Half a chicken with a mountain of rice and beans for $6.25.,rice,neutral,-0.1899414,-1.1640625
+Half a chicken with a mountain of rice and beans for $6.25.,beans,neutral,-0.15515137,-1.2744141
+Half a chicken with a mountain of rice and beans for $6.25.,chicken,neutral,-0.12384033,-0.70751953
+"The service is really fast and friendly, and the value is great.",service,positive,1.6083984,0.9140625
+"The service is really fast and friendly, and the value is great.",value,positive,1.6679688,0.9604492
+We were very impressed with the food and value.,food,positive,1.7666016,1.2998047
+We were very impressed with the food and value.,value,positive,1.9082031,1.3496094
+You must try the garlic soup!,garlic soup,positive,1.1611328,0.46142578
+"Casablanca servces delicious falafel, tabouleh, humus and other Mediterranean delights, which are all very inexpensive.",falafel,positive,1.9882812,1.3242188
+"Casablanca servces delicious falafel, tabouleh, humus and other Mediterranean delights, which are all very inexpensive.",tabouleh,positive,1.9091797,1.0869141
+"Casablanca servces delicious falafel, tabouleh, humus and other Mediterranean delights, which are all very inexpensive.",humus,positive,1.8955078,1.1904297
+"Casablanca servces delicious falafel, tabouleh, humus and other Mediterranean delights, which are all very inexpensive.",Mediterranean delights,positive,2.1757812,1.3925781
+"The pizza's are made fresh, crispy, and ready to serve.",pizza's,positive,2.0527344,0.9589844
+Staff is accomodating make sure you are satified.,Staff,positive,1.4375,0.8911133
+Chef Waldy's always measures up.,Chef,positive,0.8413086,0.077941895
+Reasonably priced with very fresh sushi.,sushi,positive,1.6103516,0.6669922
+Reasonably priced with very fresh sushi.,priced,positive,1.7480469,0.7055664
+Go for the Seafood Paella for two.,Seafood Paella for two,positive,0.20812988,-1.1962891
+All of the apetizers are good and the Sangria is very good.,apetizers,positive,1.7324219,0.8222656
+All of the apetizers are good and the Sangria is very good.,Sangria,positive,1.796875,1.0244141
+"The one positive thing I can say is that the service was prompt, we got seated right away and the server was very friendly.",service,positive,1.7021484,1.0654297
+"The one positive thing I can say is that the service was prompt, we got seated right away and the server was very friendly.",server,positive,1.9111328,1.1640625
+The staff greeted me warmly at the door and I was seated promptly and the food was excellent.,staff,positive,2.0703125,1.4697266
+The staff greeted me warmly at the door and I was seated promptly and the food was excellent.,food,positive,2.5839844,1.8535156
+Service is usually pretty good.,Service,positive,-0.045715332,-1.1376953
+Host and Hostess was quite rude.,Host,negative,-2.1738281,1.7041016
+Host and Hostess was quite rude.,Hostess,negative,-2.1464844,1.6933594
+"the wait staff is very friendly, if your not rude or picky.......our meal at Leon last weekend was great -.",wait staff,positive,1.5791016,0.8779297
+"the wait staff is very friendly, if your not rude or picky.......our meal at Leon last weekend was great -.",meal,positive,1.7441406,1.0712891
+I recommend any of their salmon dishes......,salmon dishes,positive,1.7333984,0.9140625
+The foie gras was sweet and luscious.,foie gras,positive,1.6865234,0.98046875
+"The menu, which changes seasonally, shows both regional and international influences.",menu,neutral,0.55126953,-0.7949219
+but their mac cheese was YUMMY!,mac cheese,positive,1.4472656,1.0839844
+their brunch menu had something for everyone.,brunch menu,positive,0.40966797,-1.5117188
+jazz singer had a nice voice + she made us all get up to dance to shake some cals to eat some more.,jazz singer,positive,1.5751953,0.8598633
+They have very quick service which is great when you don't have much time.,service,positive,1.4873047,0.9355469
+"The food is average: breakfast food, soups, salads, sandwiches, etc.",food,neutral,0.22375488,-1.4716797
+"The food is average: breakfast food, soups, salads, sandwiches, etc.",breakfast food,neutral,0.2944336,-1.3740234
+"The food is average: breakfast food, soups, salads, sandwiches, etc.",soups,neutral,0.32861328,-1.4414062
+"The food is average: breakfast food, soups, salads, sandwiches, etc.",salads,neutral,0.39038086,-1.4111328
+"The food is average: breakfast food, soups, salads, sandwiches, etc.",sandwiches,neutral,0.36816406,-1.4316406
+I WAS HIGHLY DISAPPOINTED BY THE FOOD.,FOOD,negative,-2.2890625,1.3056641
+"THE BANANA PUDDING THEY SERVE HAS NEVER SEEN AN OVEN,THE CRABCAKES ARE WAY OVER SALTED AND DON'T GET ME STARTED ON THE VERY GREASY MAC AND CHEESE.",BANANA PUDDING,negative,0.53222656,0.7597656
+"THE BANANA PUDDING THEY SERVE HAS NEVER SEEN AN OVEN,THE CRABCAKES ARE WAY OVER SALTED AND DON'T GET ME STARTED ON THE VERY GREASY MAC AND CHEESE.",CRABCAKES,negative,-1.5429688,0.5708008
+"THE BANANA PUDDING THEY SERVE HAS NEVER SEEN AN OVEN,THE CRABCAKES ARE WAY OVER SALTED AND DON'T GET ME STARTED ON THE VERY GREASY MAC AND CHEESE.",MAC AND CHEESE,negative,-1.5,0.43579102
+"The staff is arrogant, the prices are way high for Brooklyn.",staff,negative,-2.125,1.0556641
+"The staff is arrogant, the prices are way high for Brooklyn.",prices,negative,-1.8466797,1.171875
+the service is prompt friendly.,service,positive,1.4121094,0.6533203
+This is literally a hot spot when it comes to the food.,food,positive,0.88378906,-0.059173584
+The downstairs bar scene is very cool and chill...,downstairs bar scene,positive,0.97021484,0.36987305
+"The food was definitely good, but when all was said and done, I just couldn't justify it for the price (including 2 drinks, $100/person)...",food,positive,0.8466797,0.35253906
+"The food was definitely good, but when all was said and done, I just couldn't justify it for the price (including 2 drinks, $100/person)...",price,negative,-1.1464844,0.6254883
+"The food was definitely good, but when all was said and done, I just couldn't justify it for the price (including 2 drinks, $100/person)...",drinks,neutral,-0.62841797,-0.4777832
+I've come here for casual lunches as well as for a friend's birthday and I always enjoy myself.,casual lunches,neutral,1.2646484,-0.048614502
+If you are a Tequila fan you will not be disappointed.,Tequila,positive,1.0869141,0.76904297
+"Great beer selection too, something like 50 beers.",beer selection,positive,1.3125,0.6875
+"Great beer selection too, something like 50 beers.",beers,neutral,0.390625,-0.71533203
+Not to sound too negative but be wary of the delivary.,delivary,negative,0.10119629,-0.13781738
+"I found the food to be just as good as its owner, Da Silvano, just much less expensive.",food,positive,0.9111328,0.20324707
+"I found the food to be just as good as its owner, Da Silvano, just much less expensive.",owner,positive,0.8769531,0.11602783
+They have homemade pastas of all kinds -- I recommend the gnocchi -- yum!,homemade pastas,positive,2.2226562,1.3203125
+They have homemade pastas of all kinds -- I recommend the gnocchi -- yum!,gnocchi,positive,2.1425781,1.0908203
+"My vegetable risotto was burnt, and infused totally in a burnt flavor.",vegetable risotto,negative,-1.921875,1.3779297
+"My vegetable risotto was burnt, and infused totally in a burnt flavor.",flavor,negative,-1.703125,1.2861328
+The main draw of this place is the price.,price,positive,-0.46533203,-0.42016602
+How can hope to stay in business with service like this?,service,negative,0.36767578,-0.22045898
+"But dinner here is never disappointing, even if the prices are a bit over the top.",dinner,positive,1.2041016,0.3449707
+"But dinner here is never disappointing, even if the prices are a bit over the top.",prices,negative,-0.56396484,0.084228516
+"Not only did they have amazing, sandwiches, soup, pizza etc, but their homemade sorbets are out of this world!",sandwiches,positive,2.4902344,1.7949219
+"Not only did they have amazing, sandwiches, soup, pizza etc, but their homemade sorbets are out of this world!",soup,positive,2.4960938,1.8105469
+"Not only did they have amazing, sandwiches, soup, pizza etc, but their homemade sorbets are out of this world!",pizza,positive,2.4921875,1.7675781
+"Not only did they have amazing, sandwiches, soup, pizza etc, but their homemade sorbets are out of this world!",homemade sorbets,positive,2.7363281,1.9970703
+"the homemade Guacamole, the unbelievable entree, and thee most amazing deserts.",homemade Guacamole,positive,3.0703125,2.2929688
+"the homemade Guacamole, the unbelievable entree, and thee most amazing deserts.",entree,positive,3.0234375,2.1933594
+"the homemade Guacamole, the unbelievable entree, and thee most amazing deserts.",deserts,positive,2.7949219,2.1367188
+The sushi is reasonably priced and fresh.,sushi,positive,1.8525391,0.83691406
+The sushi is reasonably priced and fresh.,priced,positive,1.8710938,0.8901367
+Save room for deserts - they're to die for.,deserts,positive,1.1289062,0.68847656
+Best things to order are from the grill (Churrasco and Ribs).,grill,positive,1.1523438,-0.22021484
+Best things to order are from the grill (Churrasco and Ribs).,Churrasco,positive,1.4414062,0.40454102
+Best things to order are from the grill (Churrasco and Ribs).,Ribs,positive,1.3056641,0.15600586
+The traditional Italian items are great - cheap and served in a cozy setting.,traditional Italian items,positive,2.0078125,1.1835938
+The traditional Italian items are great - cheap and served in a cozy setting.,setting,positive,2.0175781,1.0488281
+The traditional Italian items are great - cheap and served in a cozy setting.,served,positive,1.84375,1.0751953
+Whether your choose the iced blended mocha or the hot white mocha you are sure to be extremely happy.,iced blended mocha,positive,1.9238281,1.0927734
+Whether your choose the iced blended mocha or the hot white mocha you are sure to be extremely happy.,hot white mocha,positive,1.8007812,1.1103516
+last Tuesday for a late lunch with a friend.,late lunch,neutral,0.46923828,-1.1347656
+Another friend had to ask 3 times for parmesan cheese.,parmesan cheese,neutral,0.11859131,-0.9433594
+"Our waitress had apparently never tried any of the food, and there was no one to recommend any wine.",waitress,negative,-1.5126953,0.27783203
+"Our waitress had apparently never tried any of the food, and there was no one to recommend any wine.",food,neutral,-1.1376953,-0.07397461
+"Our waitress had apparently never tried any of the food, and there was no one to recommend any wine.",wine,neutral,-0.76660156,-0.5385742
+"The service was a bit slow and the portions are a bit small so if you are hungry and in a rush, this is not the place for you.",service,negative,-1.7548828,0.2541504
+"The service was a bit slow and the portions are a bit small so if you are hungry and in a rush, this is not the place for you.",portions,negative,-1.5615234,0.18652344
+The unfortunate lady next to us thought she had ordered a salad (including asking for salad dressing) and was instead given a quesedilla.,salad,neutral,-1.1875,-0.50927734
+The unfortunate lady next to us thought she had ordered a salad (including asking for salad dressing) and was instead given a quesedilla.,salad dressing,neutral,-1.1533203,-0.6274414
+The unfortunate lady next to us thought she had ordered a salad (including asking for salad dressing) and was instead given a quesedilla.,quesedilla,neutral,-0.27441406,-0.9121094
+"El Nidos one of the best restaurants in New York which I've ever been to, has a great variety of tasty, mouth watering pizza's.",pizza's,positive,2.2773438,1.6416016
+"The service was pretty poor all around, the food was well below average relative to the cost, and outside there is a crazy bum who harasses every customer who leaves the place.",service,negative,-1.640625,0.16442871
+"The service was pretty poor all around, the food was well below average relative to the cost, and outside there is a crazy bum who harasses every customer who leaves the place.",food,negative,-1.6425781,0.41625977
+"The service was pretty poor all around, the food was well below average relative to the cost, and outside there is a crazy bum who harasses every customer who leaves the place.",cost,negative,-1.6582031,0.3713379
+Although I moved uptown I try to stop in as often as possible for the GREAT cheap food and to pay the friendly staff a visit.,food,positive,1.7832031,1.0800781
+Although I moved uptown I try to stop in as often as possible for the GREAT cheap food and to pay the friendly staff a visit.,staff,positive,1.5097656,0.66845703
+I had to wait for my friend at the bar for a few minutes,bar,neutral,-0.07305908,-2.2753906
+"Chef Vincenzo, always there if you need him, is a real talent and a real Roman.",Chef,positive,1.4746094,0.75341797
+"If you're looking to taste some great Indian food and want good service, definitely visit Curry Leaf.",Indian food,positive,1.4667969,0.6459961
+"If you're looking to taste some great Indian food and want good service, definitely visit Curry Leaf.",service,positive,0.90478516,0.21289062
+"You must try Odessa stew or Rabbit stew; salads-all good; and kompot is soo refreshing during the hot summer day (they make it the way my mom does, reminds me of home a lot).",Odessa stew,positive,1.4541016,0.8129883
+"You must try Odessa stew or Rabbit stew; salads-all good; and kompot is soo refreshing during the hot summer day (they make it the way my mom does, reminds me of home a lot).",Rabbit stew,positive,1.3642578,0.5644531
+"You must try Odessa stew or Rabbit stew; salads-all good; and kompot is soo refreshing during the hot summer day (they make it the way my mom does, reminds me of home a lot).",salads,positive,1.6591797,0.74658203
+"You must try Odessa stew or Rabbit stew; salads-all good; and kompot is soo refreshing during the hot summer day (they make it the way my mom does, reminds me of home a lot).",kompot,positive,2.1816406,1.4013672
+My daughter and I left feeling satisfied (not stuffed) and it felt good to know we had a healthy lunch.,lunch,positive,1.171875,0.6376953
+"When she complained, the waitress said, Sorry.",waitress,neutral,-1.2324219,-0.70947266
+The quality of the meat was on par with your local grocery store.,quality of the meat,negative,1.5908203,0.66748047
+They specialize in smoothies and fresh juices.,smoothies,positive,0.99560547,0.5546875
+They specialize in smoothies and fresh juices.,fresh juices,positive,1.1328125,0.60839844
+"I recommend the black roasted codfish, it was the best dish of the evening.",black roasted codfish,positive,2.1152344,1.3378906
+"I recommend the black roasted codfish, it was the best dish of the evening.",dish,positive,2.203125,1.3164062
+The manager then told us we could order from whatever menu we wanted but by that time we were so annoyed with the waiter and the resturant that we let and went some place else.,waiter,negative,-2.0429688,1.1289062
+The manager then told us we could order from whatever menu we wanted but by that time we were so annoyed with the waiter and the resturant that we let and went some place else.,menu,neutral,-0.3491211,-0.83154297
+The manager then told us we could order from whatever menu we wanted but by that time we were so annoyed with the waiter and the resturant that we let and went some place else.,manager,neutral,-1.3193359,0.07293701
+"In mi burrito, here was nothing but dark chicken that had that cooked last week and just warmed up in a microwave taste.",taste,negative,0.31420898,-0.58154297
+"In mi burrito, here was nothing but dark chicken that had that cooked last week and just warmed up in a microwave taste.",chicken,negative,-0.9301758,-0.39941406
+"during busy hrs, i recommend that you make a reservation.",reservation,neutral,-0.04208374,-0.6508789
+I went to Common Stock for brunch and I was so impressed.,brunch,neutral,1.1357422,-0.2421875
+"now called nikki sushi, sushi is OK.",sushi,neutral,-0.062927246,-1.7509766
+The food is also outstanding and is served quite quickly.,food,positive,2.4453125,1.7294922
+The food is also outstanding and is served quite quickly.,served,positive,2.1972656,1.4326172
+"From the erbazzone emiliana to the mostarda on the cheese plate, the dishes at this restaurant are all handled with delicate care.",erbazzone emiliana,positive,1.7294922,0.80371094
+"From the erbazzone emiliana to the mostarda on the cheese plate, the dishes at this restaurant are all handled with delicate care.",mostarda on the cheese plate,positive,1.7480469,0.77978516
+"From the erbazzone emiliana to the mostarda on the cheese plate, the dishes at this restaurant are all handled with delicate care.",dishes,positive,1.3671875,0.5097656
+The food is delicious and the bar has a great vibe.,food,positive,1.9570312,1.2734375
+The food is delicious and the bar has a great vibe.,bar,positive,1.6552734,0.9506836
+The food is delicious and the bar has a great vibe.,vibe,positive,1.7802734,1.0869141
+There's candlelight and music.,candlelight,neutral,0.9213867,-0.5151367
+There's candlelight and music.,music,neutral,0.71240234,-0.60009766
+Simple healthy unglamorous food cheap.,food,positive,1.1464844,0.22619629
+"It was such a fantastic dining experience, that I returned again the same week.",dining experience,positive,2.28125,1.640625
+"To be fair, the food still is good and the service is quick and attentative even though its usually very busy.",food,positive,1.1679688,0.5180664
+"To be fair, the food still is good and the service is quick and attentative even though its usually very busy.",service,positive,1.2929688,0.7675781
+The place is absolutely adorable and the food is delicious.,place,positive,2.3183594,1.6894531
+The place is absolutely adorable and the food is delicious.,food,positive,2.3886719,1.765625
+I ordered the Chicken Teriyaki and my husband got Garlic Shrimp.,Chicken Teriyaki,neutral,-0.4091797,-1.2109375
+I ordered the Chicken Teriyaki and my husband got Garlic Shrimp.,Garlic Shrimp,neutral,-0.027420044,-1.2197266
+I've had better Japanese food at a mall food court.,Japanese food,negative,0.040985107,-0.89404297
+The staff members are extremely friendly and even replaced my drink once when I dropped it outside.,staff members,positive,1.7724609,0.9423828
+The staff members are extremely friendly and even replaced my drink once when I dropped it outside.,drink,neutral,-0.89990234,-0.6118164
+Cool atmosphere but such a let down.,atmosphere,positive,-0.15795898,-0.41796875
+"The Sashimi portion are big enough to appease most people, but I didn't like the fact they used artifical lobster meat.",Sashimi portion,positive,-0.4260254,-0.6669922
+"The Sashimi portion are big enough to appease most people, but I didn't like the fact they used artifical lobster meat.",artifical lobster meat,negative,-1.8681641,1.0253906
+They have wheat crusted pizza made with really fresh and yummy ingredients.,wheat crusted pizza,positive,1.5419922,0.6484375
+They have wheat crusted pizza made with really fresh and yummy ingredients.,ingredients,positive,1.4648438,0.9116211
+"Had a lovely dinner in this dedicated seafood joint, food was well-prepared and -presented and the service was pleasant and prompt.",dinner,positive,2.2363281,1.5478516
+"Had a lovely dinner in this dedicated seafood joint, food was well-prepared and -presented and the service was pleasant and prompt.",food,positive,2.1777344,1.4697266
+"Had a lovely dinner in this dedicated seafood joint, food was well-prepared and -presented and the service was pleasant and prompt.",service,positive,2.1191406,1.3349609
+"the icing MADE this cake, it was fluffy, not ultra sweet, creamy and light.",cake,positive,0.21960449,0.36035156
+"Finally let into the store 5 at a time, to buy expensive slices from a harried staff.",staff,negative,-1.4414062,0.77783203
+"Finally let into the store 5 at a time, to buy expensive slices from a harried staff.",slices,negative,-0.8300781,0.13378906
+We ended up having to just leave because we were essentially being ignored by the wait staff--even though the rest of the restaurant was largely empty.,wait staff,negative,-1.8994141,0.7841797
+"The wine list is extensive, well priced and covers alot of regions.",wine list,positive,1.9365234,1.1542969
+"The wine list is extensive, well priced and covers alot of regions.",priced,positive,2.0214844,1.1152344
+Go here if you want fresh and tasty salads of any type you can imagine.,salads,positive,1.53125,0.74316406
+Everything about this place is adorable - even the bathroom!,bathroom,positive,2.0800781,1.5244141
+"Speedy delivers, great food, decent prices, and friendly service combine to ensure an enjoyable repast.",delivers,positive,1.640625,1.0078125
+"Speedy delivers, great food, decent prices, and friendly service combine to ensure an enjoyable repast.",food,positive,1.6367188,0.9609375
+"Speedy delivers, great food, decent prices, and friendly service combine to ensure an enjoyable repast.",prices,positive,1.4150391,0.6352539
+"Speedy delivers, great food, decent prices, and friendly service combine to ensure an enjoyable repast.",service,positive,1.4609375,0.86328125
+"Speedy delivers, great food, decent prices, and friendly service combine to ensure an enjoyable repast.",repast,positive,1.5634766,0.9951172
+THEY HAVE WAITERS ON THE SIDEWALK TRYING TO PULL YOU IN WHICH MADE US SUSPICIOUS.,WAITERS,neutral,-1.3310547,0.6772461
+IT WAS OUR ONLY OPPORTUNITY TO VISIT AND WANTED AN AUTHENTIC ITALIAN MEAL.,ITALIAN MEAL,neutral,1.7558594,0.94970703
+It took 100 years for Parisi to get around to making pizza (at least I don't think they ever made it before this year)...but it was worth the wait.,pizza,positive,0.28955078,-1.0029297
+I asked for a simple medium rare steak.,steak,neutral,0.7788086,-0.6010742
+"Generously garnished, organic grilled burgers are the most popular dish, but the Jerusalem market-style falafel wraps and Mediterranean salads--layered with beets, goat cheese and walnuts--are equally scrumptious.",organic grilled burgers,positive,1.5371094,0.34228516
+"Generously garnished, organic grilled burgers are the most popular dish, but the Jerusalem market-style falafel wraps and Mediterranean salads--layered with beets, goat cheese and walnuts--are equally scrumptious.",dish,positive,1.2158203,0.3659668
+"Generously garnished, organic grilled burgers are the most popular dish, but the Jerusalem market-style falafel wraps and Mediterranean salads--layered with beets, goat cheese and walnuts--are equally scrumptious.",Jerusalem market-style falafel wraps,positive,1.8525391,0.7470703
+"Generously garnished, organic grilled burgers are the most popular dish, but the Jerusalem market-style falafel wraps and Mediterranean salads--layered with beets, goat cheese and walnuts--are equally scrumptious.","Mediterranean salads--layered with beets, goat cheese and walnuts",positive,1.7548828,0.5698242
+"Probably my worst dining experience in new york, and I'm a former waiter so I know what I'm talking about.",dining experience,negative,-1.5244141,1.2597656
+"Probably my worst dining experience in new york, and I'm a former waiter so I know what I'm talking about.",waiter,neutral,-1.2324219,0.84228516
+"Result (red velvet): Great texture, soft and velvety, nice hint of cocoa.",texture,positive,1.3183594,1.015625
+"Result (red velvet): Great texture, soft and velvety, nice hint of cocoa.",hint of cocoa,positive,1.3427734,0.82958984
+Ask for the round corner table next to the large window.,round corner table next to the large window,positive,0.045074463,-0.63623047
+"Their twist on pizza is heatlhy, but full of flavor.",flavor,positive,0.109313965,0.15356445
+"Their twist on pizza is heatlhy, but full of flavor.",twist on pizza,positive,0.24523926,0.18859863
+The lack of AC and the fact that there are a million swarming bodies (although everyone is polite and no one is pushing) is a slight turn off.,AC,negative,-1.5048828,-0.017333984
+"I love the Little Pie Company as much as anyone else who has written reviews, but must discourage anyone from visiting the Grand Central location due to their RUDE service from two sales people.",service,negative,-1.9951172,1.3779297
+"I love the Little Pie Company as much as anyone else who has written reviews, but must discourage anyone from visiting the Grand Central location due to their RUDE service from two sales people.",sales people,negative,-1.9130859,1.4716797
+"Unfortunately, unless you live in the neighborhood, it's not in a convenient location but is more like a hidden treasure.",location,negative,-0.62353516,-0.084472656
+Didn't seem like any effort was made to the display and quality of the food.,display and quality of the food,negative,-0.28881836,0.032806396
+The food--though mostly deep-fried--is simple and satisfying.,food,positive,1.4443359,0.45214844
+"Glechik might be way too tiny for a restaurant by Russian standards, but it is cozy and the food is simply GREAT.",food,positive,1.8632812,1.0566406
+The food was excellent - authentic Italian cuisine made absolutely fresh.,food,positive,2.7109375,1.9169922
+The food was excellent - authentic Italian cuisine made absolutely fresh.,Italian cuisine,positive,2.6035156,1.859375
+At night the atmoshere changes turning into this hidden jewel that is waiting to be discovered.,atmoshere,positive,0.9707031,0.15844727
+"The other times I've gone it's romantic date heaven, you can walk in get a booth by the windows, be treated like a VIP in a not-crowded place, with great food and service.",booth by the windows,neutral,1.3046875,0.5864258
+"The other times I've gone it's romantic date heaven, you can walk in get a booth by the windows, be treated like a VIP in a not-crowded place, with great food and service.",place,positive,1.5263672,0.81689453
+"The other times I've gone it's romantic date heaven, you can walk in get a booth by the windows, be treated like a VIP in a not-crowded place, with great food and service.",food,positive,1.9560547,1.2929688
+"The other times I've gone it's romantic date heaven, you can walk in get a booth by the windows, be treated like a VIP in a not-crowded place, with great food and service.",service,positive,1.8369141,1.171875
+I would only go for the coffee which is way better than Starbucks or the like.,coffee,positive,1.1005859,0.022094727
+Somewhat disappointing wine list (only new vintages.,wine list,negative,-1.2255859,0.06378174
+Somewhat disappointing wine list (only new vintages.,vintages,negative,-0.77197266,-0.0368042
+If your looking for nasty high priced food with a dash of ghetto scenery cheap BX A$$ this is the place to be!!,priced,negative,-0.19519043,0.125
+If your looking for nasty high priced food with a dash of ghetto scenery cheap BX A$$ this is the place to be!!,food,negative,-0.6044922,-0.06970215
+If your looking for nasty high priced food with a dash of ghetto scenery cheap BX A$$ this is the place to be!!,scenery,negative,-0.38061523,-0.24768066
+new hamburger with special sauce is ok - at least better than big mac!,new hamburger with special sauce,positive,0.2902832,-0.8852539
+new hamburger with special sauce is ok - at least better than big mac!,big mac,negative,0.41064453,-0.60302734
+"Perfectly al dente pasta, not drowned in sauce -- generous portions.",pasta,positive,2.4941406,1.5791016
+"Perfectly al dente pasta, not drowned in sauce -- generous portions.",sauce,neutral,-0.3005371,-0.2709961
+"Perfectly al dente pasta, not drowned in sauce -- generous portions.",portions,positive,2.3125,1.4599609
+"I can understand the prices if it served better food, like some Chinese restaurants in midtown/uptown area.",prices,negative,-1.3681641,0.0960083
+"I can understand the prices if it served better food, like some Chinese restaurants in midtown/uptown area.",food,negative,-0.28564453,-0.51904297
+Service was awful - mostly because staff were overwhelmed on a Saturday night.,Service,negative,-2.109375,1.3251953
+Service was awful - mostly because staff were overwhelmed on a Saturday night.,staff,negative,-1.9697266,1.2402344
+"To the owners; good job guys, this place is a keeper!",owners,positive,0.546875,0.10217285
+and the owner is simply lovely and friendly.,owner,positive,1.9902344,1.3300781
+This little place is wonderfully warm welcoming.,place,positive,1.5703125,0.90625
+perfect for a quick meal.,meal,positive,1.9121094,1.1494141
+Has the warmth of a family local yet it is a great place to watch sporting events.,place,positive,1.4619141,0.6738281
+"The service was great, and they have a whole great deal for birthdays.",service,positive,1.7167969,0.93847656
+The staff is 100% Italian and the food is as authentic as it gets.,staff,positive,1.8994141,0.9111328
+The staff is 100% Italian and the food is as authentic as it gets.,food,positive,1.9462891,1.1474609
+My only complaint might be the fortune cookies - I've never had a cookie predict bad luck for me before I visited Kar.,fortune cookies,negative,-1.2324219,0.3605957
+My only complaint might be the fortune cookies - I've never had a cookie predict bad luck for me before I visited Kar.,cookie,negative,-0.88964844,-0.64160156
+Good for a quick sushi lunch.,sushi lunch,positive,0.6484375,-0.12475586
+Have a mojito and sit in the back patio.,mojito,positive,0.80126953,-0.75878906
+Have a mojito and sit in the back patio.,back patio,positive,0.19482422,-0.71240234
+The service was dreadfully slow (the place was only half full) and a smile would have been nice...,service,negative,-1.5751953,0.5463867
+I went this past Saturday and had a excellent meal of consisting of a braised lamb shank with mashed potatoes.,meal,positive,2.3027344,1.5849609
+I went this past Saturday and had a excellent meal of consisting of a braised lamb shank with mashed potatoes.,braised lamb shank with mashed potatoes,positive,2.2792969,1.2880859
+The waitress came by to pick up the soy sauce WHILE we were eating our lunch!!!!!,waitress,negative,-0.25610352,-0.5996094
+The waitress came by to pick up the soy sauce WHILE we were eating our lunch!!!!!,soy sauce,neutral,0.1459961,-0.9248047
+The waitress came by to pick up the soy sauce WHILE we were eating our lunch!!!!!,lunch,neutral,-0.1262207,-1.4619141
+"So we sat at the bar, the bartender didn't seem like he wanted to be there.",bar,neutral,-0.6040039,-1.7255859
+"So we sat at the bar, the bartender didn't seem like he wanted to be there.",bartender,negative,-1.6425781,-0.07434082
+"I reccomend the fried pork dumplings, the orange chicken/beef, and the fried rice.",fried pork dumplings,positive,1.3212891,-0.14758301
+"I reccomend the fried pork dumplings, the orange chicken/beef, and the fried rice.",orange chicken/beef,positive,0.9316406,-0.31298828
+"I reccomend the fried pork dumplings, the orange chicken/beef, and the fried rice.",fried rice,positive,0.9458008,-0.43139648
+You will not be dissapointed by any of the choices in the menu.,menu,positive,0.07470703,-0.48266602
+The french fries -- with the kalmata dip were terrific!,french fries -- with the kalmata dip,positive,2.3984375,1.6826172
+"Would you ever believe that when you complain about over an hour wait, when they tell you it will be 20-30 minutes, the manager tells the bartender to spill the drinks you just paid for?",wait,negative,-1.8925781,0.6430664
+"Would you ever believe that when you complain about over an hour wait, when they tell you it will be 20-30 minutes, the manager tells the bartender to spill the drinks you just paid for?",manager,negative,-1.5849609,0.057647705
+"Would you ever believe that when you complain about over an hour wait, when they tell you it will be 20-30 minutes, the manager tells the bartender to spill the drinks you just paid for?",bartender,neutral,-1.3193359,-0.34936523
+"Would you ever believe that when you complain about over an hour wait, when they tell you it will be 20-30 minutes, the manager tells the bartender to spill the drinks you just paid for?",drinks,neutral,-1.1650391,-0.31420898
+The boutique selection of wines covers a wide variety without being imposeing.,boutique selection of wines,neutral,1.8554688,1.1132812
+They also have a great assortment of wraps if your not in the mood for traditional Mediterranean fare.,assortment of wraps,positive,1.4599609,0.87060547
+They also have a great assortment of wraps if your not in the mood for traditional Mediterranean fare.,traditional Mediterranean fare,neutral,0.3701172,-0.4309082
+"Fresh veggies, all sorts of middle eastern spreads, cheese and falafel, soup, fish, rice, root vegetables, a rice medley, some spinach thing, lamb kebabs, cheese baclava... soooo much fooood, and all of it delicious.",Fresh veggies,positive,2.7441406,1.8154297
+"Fresh veggies, all sorts of middle eastern spreads, cheese and falafel, soup, fish, rice, root vegetables, a rice medley, some spinach thing, lamb kebabs, cheese baclava... soooo much fooood, and all of it delicious.",middle eastern spreads,positive,1.9824219,0.90185547
+"Fresh veggies, all sorts of middle eastern spreads, cheese and falafel, soup, fish, rice, root vegetables, a rice medley, some spinach thing, lamb kebabs, cheese baclava... soooo much fooood, and all of it delicious.",cheese,positive,1.4121094,0.43188477
+"Fresh veggies, all sorts of middle eastern spreads, cheese and falafel, soup, fish, rice, root vegetables, a rice medley, some spinach thing, lamb kebabs, cheese baclava... soooo much fooood, and all of it delicious.",falafel,positive,1.6044922,0.53759766
+"Fresh veggies, all sorts of middle eastern spreads, cheese and falafel, soup, fish, rice, root vegetables, a rice medley, some spinach thing, lamb kebabs, cheese baclava... soooo much fooood, and all of it delicious.",soup,positive,1.8642578,0.91015625
+"Fresh veggies, all sorts of middle eastern spreads, cheese and falafel, soup, fish, rice, root vegetables, a rice medley, some spinach thing, lamb kebabs, cheese baclava... soooo much fooood, and all of it delicious.",fish,positive,1.8623047,0.8911133
+"Fresh veggies, all sorts of middle eastern spreads, cheese and falafel, soup, fish, rice, root vegetables, a rice medley, some spinach thing, lamb kebabs, cheese baclava... soooo much fooood, and all of it delicious.",rice,positive,2.0664062,1.0966797
+"Fresh veggies, all sorts of middle eastern spreads, cheese and falafel, soup, fish, rice, root vegetables, a rice medley, some spinach thing, lamb kebabs, cheese baclava... soooo much fooood, and all of it delicious.",root vegetables,positive,2.140625,1.0898438
+"Fresh veggies, all sorts of middle eastern spreads, cheese and falafel, soup, fish, rice, root vegetables, a rice medley, some spinach thing, lamb kebabs, cheese baclava... soooo much fooood, and all of it delicious.",rice medley,positive,2.2558594,1.3310547
+"Fresh veggies, all sorts of middle eastern spreads, cheese and falafel, soup, fish, rice, root vegetables, a rice medley, some spinach thing, lamb kebabs, cheese baclava... soooo much fooood, and all of it delicious.",spinach thing,positive,2.2910156,1.3496094
+"Fresh veggies, all sorts of middle eastern spreads, cheese and falafel, soup, fish, rice, root vegetables, a rice medley, some spinach thing, lamb kebabs, cheese baclava... soooo much fooood, and all of it delicious.",lamb kebabs,positive,2.3613281,1.4453125
+"Fresh veggies, all sorts of middle eastern spreads, cheese and falafel, soup, fish, rice, root vegetables, a rice medley, some spinach thing, lamb kebabs, cheese baclava... soooo much fooood, and all of it delicious.",cheese baclava,positive,2.4941406,1.6201172
+"Fresh veggies, all sorts of middle eastern spreads, cheese and falafel, soup, fish, rice, root vegetables, a rice medley, some spinach thing, lamb kebabs, cheese baclava... soooo much fooood, and all of it delicious.",fooood,positive,2.609375,1.9208984
+"Disappointingly, their wonderful Saketini has been taken off the bar menu.",Saketini,positive,0.4663086,1.1513672
+"Disappointingly, their wonderful Saketini has been taken off the bar menu.",bar menu,negative,-1.4052734,0.10046387
+In Short The Black Sheep distinguishes itself from the Midtown pub herd with a look that's a mix of sports-bar butch and ornate kitsch.,look,negative,0.74316406,0.15881348
+I would definitely go back -- if only for some of those exotic martinis on the blackboard.,martinis,positive,1.6455078,0.80615234
+then she made a fuss about not being able to add 1 or 2 chairs on either end of the table for additional people.,chairs,neutral,-0.8935547,-0.0066452026
+then she made a fuss about not being able to add 1 or 2 chairs on either end of the table for additional people.,table,neutral,-0.9770508,-0.84228516
+"The happy hour is so cheap, but that does not reflect the service or the atmosphere.",happy hour,positive,1.6962891,1.0791016
+"The happy hour is so cheap, but that does not reflect the service or the atmosphere.",service,positive,-0.35107422,-0.95214844
+"The happy hour is so cheap, but that does not reflect the service or the atmosphere.",atmosphere,positive,-0.1274414,-1.0644531
+"After waiting for almost an hour, the waiter brusquely told us he'd forgotten to give the kitchen our order.",waiter,negative,-1.2109375,0.26049805
+"After waiting for almost an hour, the waiter brusquely told us he'd forgotten to give the kitchen our order.",kitchen,neutral,-0.75,-0.6220703
+"After waiting for almost an hour, the waiter brusquely told us he'd forgotten to give the kitchen our order.",waiting,negative,-0.6308594,0.21032715
+With all the mundane or mediocre places on 8th avenue it is nice to have one that is a step above in quaility and atmosphere.,quaility,positive,1.4150391,0.7109375
+With all the mundane or mediocre places on 8th avenue it is nice to have one that is a step above in quaility and atmosphere.,atmosphere,positive,1.4453125,0.5449219
+"A mix of students and area residents crowd into this narrow, barely there space for its quick, tasty treats at dirt-cheap prices.",space,negative,-1.7705078,0.09375
+"A mix of students and area residents crowd into this narrow, barely there space for its quick, tasty treats at dirt-cheap prices.",prices,positive,0.13708496,0.58154297
+"A mix of students and area residents crowd into this narrow, barely there space for its quick, tasty treats at dirt-cheap prices.",treats,positive,0.71191406,0.4267578
+"Give it a try, menu is typical French but varied.",menu,neutral,0.8359375,-0.29003906
+It gets crowded at lunchtime but there are lots of seats in back and everyone who works there is so nice.,seats,positive,1.0058594,0.48657227
+"but for the value, it was a great affordable spot to enjoy a fun night out with small group.",value,positive,0.4987793,0.75878906
+the negative reviews on city search are probably from jealous competing restaurants who realize they can't compete with Temple's entire positive attitude about the proper way to treat their customers and deliver top quality food.,food,positive,1.3408203,0.55810547
+the negative reviews on city search are probably from jealous competing restaurants who realize they can't compete with Temple's entire positive attitude about the proper way to treat their customers and deliver top quality food.,attitude,positive,-0.25073242,-0.1463623
+We ordered a glass of wine and were finished eating and paying before the wine came.,glass of wine,neutral,0.2590332,-1.6923828
+"It was good, but none of the flavors WOW.",flavors,neutral,-1.0664062,0.4111328
+"Overall, this is a nice place to take a few friends to hang out at and the service is excellent.",place,positive,1.3574219,0.6542969
+"Overall, this is a nice place to take a few friends to hang out at and the service is excellent.",service,positive,2.2558594,1.4453125
+Food is excellent quality for a good restaurant price.,Food,positive,1.9804688,1.1728516
+Food is excellent quality for a good restaurant price.,price,positive,1.734375,0.9277344
+"for about eleven bucks you get a gigantic burrito (or tacos), margarita, and dessert.",burrito,positive,0.6357422,-0.5292969
+"for about eleven bucks you get a gigantic burrito (or tacos), margarita, and dessert.",tacos,positive,0.5234375,-0.79296875
+"for about eleven bucks you get a gigantic burrito (or tacos), margarita, and dessert.",margarita,neutral,0.8652344,-0.64501953
+"for about eleven bucks you get a gigantic burrito (or tacos), margarita, and dessert.",dessert,neutral,0.7290039,-0.703125
+The space is traditional in feel.,space,neutral,0.58154297,-0.27148438
+"the restaurant was completely empty, but she gave me a dirty look and asked, no reservations?",reservations,neutral,-0.31274414,-1.2451172
+the food was mediocre to be kind - the interior is small and average - the owners are a tag-team of unpleasantries - so rude and snotty i actually let out a hearty guffaw whilst dining.,food,negative,-0.049468994,-1.3193359
+the food was mediocre to be kind - the interior is small and average - the owners are a tag-team of unpleasantries - so rude and snotty i actually let out a hearty guffaw whilst dining.,interior,negative,-0.66064453,-1.2685547
+the food was mediocre to be kind - the interior is small and average - the owners are a tag-team of unpleasantries - so rude and snotty i actually let out a hearty guffaw whilst dining.,owners,negative,-1.5478516,0.828125
+the food was mediocre to be kind - the interior is small and average - the owners are a tag-team of unpleasantries - so rude and snotty i actually let out a hearty guffaw whilst dining.,dining,neutral,-0.2578125,-0.8486328
+"Good service, great food, good value, and never have to wait in line!",service,positive,1.2714844,0.55078125
+"Good service, great food, good value, and never have to wait in line!",food,positive,1.4482422,0.69921875
+"Good service, great food, good value, and never have to wait in line!",value,positive,1.484375,0.74316406
+"Good service, great food, good value, and never have to wait in line!",wait,positive,-1.1269531,0.5048828
+Offerings like hot cakes and the Egg McMuffin sandwich are available for breakfast.,Egg McMuffin sandwich,neutral,0.9536133,-0.5239258
+Offerings like hot cakes and the Egg McMuffin sandwich are available for breakfast.,hot cakes,neutral,0.95214844,-0.24633789
+Offerings like hot cakes and the Egg McMuffin sandwich are available for breakfast.,breakfast,neutral,-0.0070991516,-1.109375
+"I have been going to this restaurant for years, in the past the service was average and the food inconsistant.",service,neutral,-0.6928711,-0.5908203
+"I have been going to this restaurant for years, in the past the service was average and the food inconsistant.",food,negative,-1.1425781,-0.15429688
+"The music was fascinating, but left room for conversation, and the bartender made superb drinks.",music,positive,1.9765625,1.4589844
+"The music was fascinating, but left room for conversation, and the bartender made superb drinks.",bartender,positive,2.1171875,1.4423828
+"The music was fascinating, but left room for conversation, and the bartender made superb drinks.",drinks,positive,2.1933594,1.4775391
+rice dishes and noodle dishes rarely exceed $5 and add on a refreshing ice drink for $2 and you're set for the night!,rice dishes,positive,0.35327148,-0.4572754
+rice dishes and noodle dishes rarely exceed $5 and add on a refreshing ice drink for $2 and you're set for the night!,noodle dishes,positive,0.5,-0.40966797
+rice dishes and noodle dishes rarely exceed $5 and add on a refreshing ice drink for $2 and you're set for the night!,ice drink,positive,1.5400391,1.0527344
+Cuisine is billed as asian fusion - doesn't meet the bill.,Cuisine,negative,-1.4570312,0.11193848
+Cuisine is billed as asian fusion - doesn't meet the bill.,bill,negative,-1.8789062,0.16003418
+Cuisine is billed as asian fusion - doesn't meet the bill.,asian fusion,neutral,-1.5507812,0.1282959
+Cuisine is billed as asian fusion - doesn't meet the bill.,billed,negative,-1.5419922,0.2331543
+Creative dishes like king crab salad with passion fruit vinaigrette and fettuccine with grilled seafood in a rosemary-orange sauce are unexpected elements on an otherwise predictable bistro menu.,dishes,positive,1.6425781,0.62109375
+Creative dishes like king crab salad with passion fruit vinaigrette and fettuccine with grilled seafood in a rosemary-orange sauce are unexpected elements on an otherwise predictable bistro menu.,king crab salad with passion fruit vinaigrette,positive,1.4365234,0.38989258
+Creative dishes like king crab salad with passion fruit vinaigrette and fettuccine with grilled seafood in a rosemary-orange sauce are unexpected elements on an otherwise predictable bistro menu.,fettuccine with grilled seafood in a rosemary-orange sauce,positive,1.1445312,-0.28198242
+Creative dishes like king crab salad with passion fruit vinaigrette and fettuccine with grilled seafood in a rosemary-orange sauce are unexpected elements on an otherwise predictable bistro menu.,bistro menu,neutral,0.2479248,-0.55810547
+"Dishes denoted as ""Roy's Classics"" (marked on the menu with asterisks) are tried-and-true recipes, such as macadamia-crusted mahi mahi, or subtly sweet honey-mustard beef short ribs.",Dishes,positive,1.1806641,0.0027542114
+"Dishes denoted as ""Roy's Classics"" (marked on the menu with asterisks) are tried-and-true recipes, such as macadamia-crusted mahi mahi, or subtly sweet honey-mustard beef short ribs.","""Roy's Classics""",positive,0.5229492,-0.14855957
+"Dishes denoted as ""Roy's Classics"" (marked on the menu with asterisks) are tried-and-true recipes, such as macadamia-crusted mahi mahi, or subtly sweet honey-mustard beef short ribs.",menu,neutral,-0.024230957,-0.86083984
+"Dishes denoted as ""Roy's Classics"" (marked on the menu with asterisks) are tried-and-true recipes, such as macadamia-crusted mahi mahi, or subtly sweet honey-mustard beef short ribs.",recipes,positive,1.2958984,0.038848877
+"Dishes denoted as ""Roy's Classics"" (marked on the menu with asterisks) are tried-and-true recipes, such as macadamia-crusted mahi mahi, or subtly sweet honey-mustard beef short ribs.",macadamia-crusted mahi mahi,positive,1.3847656,0.19885254
+"Dishes denoted as ""Roy's Classics"" (marked on the menu with asterisks) are tried-and-true recipes, such as macadamia-crusted mahi mahi, or subtly sweet honey-mustard beef short ribs.",sweet honey-mustard beef short ribs,positive,1.3710938,0.29125977
+"The cold sesame noodles, which are a freebie when you order $10+, are delectable.",cold sesame noodles,positive,2.1933594,1.4316406
+"I came to fresh expecting a great meal, and all I got was marginally so-so food served in a restaurant that was just so freezing we couldn't enjoy eating.",food,negative,-1.4042969,0.18725586
+"I came to fresh expecting a great meal, and all I got was marginally so-so food served in a restaurant that was just so freezing we couldn't enjoy eating.",meal,negative,1.2998047,0.96972656
+"I came to fresh expecting a great meal, and all I got was marginally so-so food served in a restaurant that was just so freezing we couldn't enjoy eating.",served,neutral,-1.7021484,0.8330078
+The lone argentine chorizo appetizer at $8.95 was a heavy fennel flavored Italian sausage like the ones that sell for $2.99/lb at the store.,argentine chorizo appetizer,negative,0.030319214,-0.6591797
+The lone argentine chorizo appetizer at $8.95 was a heavy fennel flavored Italian sausage like the ones that sell for $2.99/lb at the store.,fennel flavored Italian sausage,negative,0.28076172,-0.47705078
+"I went to Swiftys with some friends of the family and we had a very nice dinner, but nothing amazing.",dinner,positive,1.0263672,0.2614746
+"Best Chinese on the Upper East, prompt delivery, good value.",delivery,positive,1.7773438,0.9111328
+"Best Chinese on the Upper East, prompt delivery, good value.",value,positive,1.7177734,0.8203125
+Most of the sandwiches are made with soy mayonaise which is actually pretty good.,sandwiches,positive,0.06915283,-0.6376953
+Most of the sandwiches are made with soy mayonaise which is actually pretty good.,soy mayonaise,positive,0.30981445,-0.6401367
+i went in one day asking for a table for a group and was greeted by a very rude hostess.,hostess,negative,-1.8701172,1.1162109
+i went in one day asking for a table for a group and was greeted by a very rude hostess.,table,neutral,-1.2255859,-0.1484375
+It's worthwhile to take a cab to Chelsea just for an awesome dinner at My Chelsea.,dinner,positive,2.0859375,1.4228516
+"Not only is the food authentic, but the staff here are practically off-the-boat, they are young and hip and know what they are doing when it comes to food and wine.",food,positive,1.8583984,1.1259766
+"Not only is the food authentic, but the staff here are practically off-the-boat, they are young and hip and know what they are doing when it comes to food and wine.",staff,positive,1.4238281,0.8652344
+"Not only is the food authentic, but the staff here are practically off-the-boat, they are young and hip and know what they are doing when it comes to food and wine.",food,positive,0.5957031,-0.97265625
+"Not only is the food authentic, but the staff here are practically off-the-boat, they are young and hip and know what they are doing when it comes to food and wine.",wine,positive,0.7036133,-1.1904297
+"It has good music, nice tapas, an interesting selection of wines (primarily Spanish) and a lowkey hip neighborhood clientele.",music,positive,1.3173828,0.4633789
+"It has good music, nice tapas, an interesting selection of wines (primarily Spanish) and a lowkey hip neighborhood clientele.",tapas,positive,1.4433594,0.5683594
+"It has good music, nice tapas, an interesting selection of wines (primarily Spanish) and a lowkey hip neighborhood clientele.",selection of wines (primarily Spanish),positive,1.1083984,0.32788086
+"It has good music, nice tapas, an interesting selection of wines (primarily Spanish) and a lowkey hip neighborhood clientele.",clientele,positive,0.5551758,0.038726807
+"The food is great, I love their dumplings, cold sesame noodles, chicken and shrimp dishs.",food,positive,1.8808594,1.0019531
+"The food is great, I love their dumplings, cold sesame noodles, chicken and shrimp dishs.",dumplings,positive,1.875,0.93408203
+"The food is great, I love their dumplings, cold sesame noodles, chicken and shrimp dishs.",cold sesame noodles,positive,1.9755859,1.1230469
+"The food is great, I love their dumplings, cold sesame noodles, chicken and shrimp dishs.",chicken,positive,1.7587891,0.9501953
+"The food is great, I love their dumplings, cold sesame noodles, chicken and shrimp dishs.",shrimp dishs,positive,1.9560547,1.0478516
+"And the food, well the food will keep you coming back.",food,positive,-0.16394043,-0.94189453
+"And the food, well the food will keep you coming back.",food,positive,-0.20324707,-0.8720703
+Waiting three hours before getting our entrees was a treat as well.,entrees,neutral,0.70214844,-0.5449219
+Waiting three hours before getting our entrees was a treat as well.,Waiting,negative,0.49072266,0.117492676
+It's the conversations that make this a fun place to be.,place,positive,1.0087891,0.2697754
+"My gf's duck confitte was very solid as well, although i have little base of reference.",duck confitte,positive,1.7021484,0.7558594
+"The wine list was superb, our tapas delightful, and the quiet atmosphere perfect for good conversation.",wine list,positive,2.6347656,1.8193359
+"The wine list was superb, our tapas delightful, and the quiet atmosphere perfect for good conversation.",tapas,positive,2.4492188,1.6259766
+"The wine list was superb, our tapas delightful, and the quiet atmosphere perfect for good conversation.",atmosphere,positive,2.0585938,1.2646484
+You can eat gourmet food at a fast food price.,price,positive,0.033996582,-0.03488159
+You can eat gourmet food at a fast food price.,food,positive,0.19824219,-1.1386719
+"I've eaten at all three locations and I always love, love the food, the service is always wonderful and the prices are really reasonable.",food,positive,2.0898438,1.3769531
+"I've eaten at all three locations and I always love, love the food, the service is always wonderful and the prices are really reasonable.",service,positive,2.1933594,1.4814453
+"I've eaten at all three locations and I always love, love the food, the service is always wonderful and the prices are really reasonable.",prices,positive,1.6640625,0.6972656
+"Not because I was pregnant, but the food here is always delicious.",food,positive,1.9111328,1.1699219
+Had a great meal there this weekend before heading to the movies!,meal,positive,1.9277344,1.2490234
+We had a birthday party here recently and the food and service was amazing.,food,positive,2.4414062,1.7753906
+We had a birthday party here recently and the food and service was amazing.,service,positive,2.4023438,1.7060547
+"the dinner menu offers a variety of great entrees, including fresh seafood and huge steaks, there's also a couple of non-meat alternatives.",dinner menu,positive,1.6142578,0.5986328
+"the dinner menu offers a variety of great entrees, including fresh seafood and huge steaks, there's also a couple of non-meat alternatives.",entrees,positive,1.8300781,1.1298828
+"the dinner menu offers a variety of great entrees, including fresh seafood and huge steaks, there's also a couple of non-meat alternatives.",seafood,positive,1.6992188,1.0751953
+"the dinner menu offers a variety of great entrees, including fresh seafood and huge steaks, there's also a couple of non-meat alternatives.",steaks,positive,1.8759766,1.1679688
+"the dinner menu offers a variety of great entrees, including fresh seafood and huge steaks, there's also a couple of non-meat alternatives.",non-meat alternatives,neutral,-0.06707764,-0.6323242
+This place has the strangest menu and the restaurants tries too hard to make fancy food.,menu,negative,-1.453125,0.53125
+This place has the strangest menu and the restaurants tries too hard to make fancy food.,food,negative,-1.0800781,0.009529114
+"The appetizers are ok, but the service is slow.",appetizers,neutral,0.025924683,-1.6396484
+"The appetizers are ok, but the service is slow.",service,negative,-1.8642578,0.43286133
+the food - not worth the price.,food,negative,-1.3330078,0.38549805
+the food - not worth the price.,price,negative,-1.5732422,0.8208008
+"What can you say about a place where the waitress brings out the wrong entree, then verbally assaults your 80 year old grandmother and gives her lip about sending it back (which she did politely, by the way).",waitress,negative,-1.4179688,0.5229492
+"What can you say about a place where the waitress brings out the wrong entree, then verbally assaults your 80 year old grandmother and gives her lip about sending it back (which she did politely, by the way).",entree,neutral,-1.2822266,0.2434082
+The prices are not terrible.,prices,positive,0.95410156,0.7104492
+15% gratuity automatically added to the bill.,bill,negative,-0.6977539,-0.24597168
+15% gratuity automatically added to the bill.,gratuity,negative,-0.2692871,-0.029144287
+"The halibut cheek appetizer came with a generous portion of foie gras, but that's about the only positive thing I can say about the meal.",halibut cheek appetizer,neutral,-0.029525757,-1.3310547
+"The halibut cheek appetizer came with a generous portion of foie gras, but that's about the only positive thing I can say about the meal.",portion of foie gras,positive,0.124816895,-1.4833984
+Food is excellent and they also have empenadas and plaintains which are good for an afternoon snack.,Food,positive,2.1972656,1.3945312
+Food is excellent and they also have empenadas and plaintains which are good for an afternoon snack.,empenadas,positive,1.8525391,1.0595703
+Food is excellent and they also have empenadas and plaintains which are good for an afternoon snack.,plaintains,positive,1.6464844,0.97558594
+Food is excellent and they also have empenadas and plaintains which are good for an afternoon snack.,afternoon snack,positive,0.6772461,-0.3791504
+Both a number of the appetizer and pasta specials were amazing.,pasta specials,positive,2.1953125,1.5947266
+Both a number of the appetizer and pasta specials were amazing.,appetizer,positive,2.0800781,1.5117188
+"All-time favorites include the Big Mac, Chicken McNuggets, Filet-O-Fish sandwich and McDonald's famous french fries; lighter options like entree-sized salads are also available.",Big Mac,positive,1.4482422,0.29589844
+"All-time favorites include the Big Mac, Chicken McNuggets, Filet-O-Fish sandwich and McDonald's famous french fries; lighter options like entree-sized salads are also available.",Chicken McNuggets,positive,1.5390625,0.24975586
+"All-time favorites include the Big Mac, Chicken McNuggets, Filet-O-Fish sandwich and McDonald's famous french fries; lighter options like entree-sized salads are also available.",Filet-O-Fish sandwich,positive,1.3173828,-0.04071045
+"All-time favorites include the Big Mac, Chicken McNuggets, Filet-O-Fish sandwich and McDonald's famous french fries; lighter options like entree-sized salads are also available.",McDonald's famous french fries,positive,1.296875,0.09613037
+"All-time favorites include the Big Mac, Chicken McNuggets, Filet-O-Fish sandwich and McDonald's famous french fries; lighter options like entree-sized salads are also available.",entree-sized salads,neutral,0.38208008,-0.7529297
+"It's a basic pizza joint, not much to look at, but the pizza is what I go for.",pizza,positive,0.47314453,-0.7910156
+"Tables are close, so you better be comfortable bumping elbows with other patrons.",Tables,negative,0.117614746,-0.40161133
+Was her Monday for lunch - was working on a film in the area - and found this rare jewel.,lunch,neutral,0.16918945,-1.6884766
+"Not too much so, but enough that there's a great scene.",scene,positive,1.9160156,1.1582031
+Dug the blue bar area too.,blue bar area,positive,-0.5004883,-0.69677734
+"I got the opportunity to dine at your establishment again a few weeks ago, I was in your upstrairs dining area.",upstrairs dining area,neutral,1.4023438,0.34350586
+"Meat-phobes are in luck with the extraordinary veggie burger, made from a distinctive blend of chickpeas, carrots and other vegetables and spices.",veggie burger,positive,2.3027344,1.3457031
+"Meat-phobes are in luck with the extraordinary veggie burger, made from a distinctive blend of chickpeas, carrots and other vegetables and spices.",chickpeas,positive,1.5175781,0.48339844
+"Meat-phobes are in luck with the extraordinary veggie burger, made from a distinctive blend of chickpeas, carrots and other vegetables and spices.",carrots,positive,1.3486328,0.3725586
+"Meat-phobes are in luck with the extraordinary veggie burger, made from a distinctive blend of chickpeas, carrots and other vegetables and spices.",vegetables,positive,1.4511719,0.42456055
+"Meat-phobes are in luck with the extraordinary veggie burger, made from a distinctive blend of chickpeas, carrots and other vegetables and spices.",spices,positive,1.5527344,0.41088867
+"At peak times, the restaurant is overcrowded and tables are uncomfortably close.",tables,negative,-1.6630859,0.6098633
+The service was on point - what else you would expect from a Ritz?,service,positive,1.2177734,0.22680664
+"Menus feature seasonal picks, like sweet corn-foie gras brulee.",Menus,neutral,0.40234375,-0.6357422
+"Menus feature seasonal picks, like sweet corn-foie gras brulee.",sweet corn-foie gras brulee,neutral,0.84716797,-0.98046875
+"Innovations are just as assured, from the simple Carinthia cheese ravioli with wild mushrooms to the caviar-topped sturgeon, beautifully matched with a bright green spinach-vodka sauce.",Carinthia cheese ravioli with wild mushrooms,positive,2.1796875,1.3818359
+"Innovations are just as assured, from the simple Carinthia cheese ravioli with wild mushrooms to the caviar-topped sturgeon, beautifully matched with a bright green spinach-vodka sauce.",caviar-topped sturgeon,positive,2.234375,1.2929688
+"Innovations are just as assured, from the simple Carinthia cheese ravioli with wild mushrooms to the caviar-topped sturgeon, beautifully matched with a bright green spinach-vodka sauce.",green spinach-vodka sauce,positive,2.3378906,1.5410156
+"And these are not small, wimpy fast food type burgers - these are real, full sized patties.",burgers,positive,-0.40795898,-0.81884766
+"And these are not small, wimpy fast food type burgers - these are real, full sized patties.",patties,positive,0.43310547,-0.68066406
+"There restaurant is very casual, but perfect for lunch, and their delivery service is always very fast.",lunch,neutral,0.94873047,-0.13256836
+"There restaurant is very casual, but perfect for lunch, and their delivery service is always very fast.",delivery service,positive,1.4257812,0.87353516
+Chinatown definitely has better quality with cheaper prices.,quality,positive,1.1210938,0.7661133
+Chinatown definitely has better quality with cheaper prices.,prices,positive,0.85058594,0.39086914
+I had to flag down a third staff person for a fork... so now it's goodbye Little RUDE Pie Company.,staff person,neutral,-1.2783203,-0.15637207
+I had to flag down a third staff person for a fork... so now it's goodbye Little RUDE Pie Company.,fork,neutral,-1.1767578,0.07489014
+"Go with the specials, and stay away from the salmon. ",specials,positive,0.008590698,-0.9140625
+"Go with the specials, and stay away from the salmon. ",salmon,negative,-0.79785156,-0.051330566
+The pastas were pretty good.,pastas,positive,0.8354492,-0.07098389
+Atmosphere is a bore.,Atmosphere,negative,-0.55908203,-0.3203125
+The decor is what initially got me in the door.,decor,positive,0.40893555,-0.19897461
+The wait staff was very attentive and polite.,wait staff,positive,1.7783203,0.96240234
+"Great restaurant, and even greater food!",food,positive,2.3222656,1.5947266
+The dishes are remarkably tasty and such a cozy and intimate place!,dishes,positive,2.1699219,1.3847656
+The dishes are remarkably tasty and such a cozy and intimate place!,place,positive,2.1464844,1.3388672
+Save room for the desserts! ;-),desserts,positive,1.4287109,0.72753906
+"I love the simplicity and respect which was given to the food, as well the staff was freindly and knowledgable.",food,positive,2.1152344,1.5126953
+"I love the simplicity and respect which was given to the food, as well the staff was freindly and knowledgable.",staff,positive,2.2871094,1.6298828
+Service was good and so was the atmosphere.,Service,positive,0.9584961,0.044311523
+Service was good and so was the atmosphere.,atmosphere,positive,0.859375,-0.44458008
+MY date and I both ordered the Branzini and both felt the fish was very average.,Branzini,neutral,-0.50341797,-1.1777344
+MY date and I both ordered the Branzini and both felt the fish was very average.,fish,negative,-0.55615234,-0.6772461
+"The food was good, the service prompt, and the price very reasonable. ",food,positive,1.21875,0.4255371
+"The food was good, the service prompt, and the price very reasonable. ",service,positive,1.2392578,0.41723633
+"The food was good, the service prompt, and the price very reasonable. ",price,positive,1.2675781,0.4880371
+"Wonderful menu, warm inviting ambiance, great service the FOOD keeps me coming back!",menu,positive,2.1875,1.4199219
+"Wonderful menu, warm inviting ambiance, great service the FOOD keeps me coming back!",ambiance,positive,1.8945312,1.2509766
+"Wonderful menu, warm inviting ambiance, great service the FOOD keeps me coming back!",service,positive,2.0917969,1.3691406
+"Wonderful menu, warm inviting ambiance, great service the FOOD keeps me coming back!",FOOD,positive,1.7460938,1.0869141
+"Great food, good wine and an excellent host.",food,positive,2.0957031,1.3173828
+"Great food, good wine and an excellent host.",wine,positive,2.0507812,1.265625
+"Great food, good wine and an excellent host.",host,positive,2.0878906,1.3623047
+Pizzas were excellent in addition to appetizers and main courses.,Pizzas,positive,2.4277344,1.6445312
+Pizzas were excellent in addition to appetizers and main courses.,appetizers,positive,2.1835938,1.2333984
+Pizzas were excellent in addition to appetizers and main courses.,main courses,positive,1.8466797,0.87841797
+"Definitely try the calamari, any pasta, or even the Sliced steak entree.",calamari,positive,2.0253906,0.9042969
+"Definitely try the calamari, any pasta, or even the Sliced steak entree.",pasta,positive,1.6865234,0.66503906
+"Definitely try the calamari, any pasta, or even the Sliced steak entree.",Sliced steak entree,positive,1.7119141,0.6303711
+The caeser salad was great.,caeser salad,positive,2.0117188,1.2158203
+The fried calamari was even better!,fried calamari,positive,2.421875,1.8378906
+The food was good overall. ,food,positive,0.95751953,0.34277344
+The food was outstanding and the service was tops.,food,positive,2.5859375,1.8759766
+The food was outstanding and the service was tops.,service,positive,2.4257812,1.609375
+The portions are very large and the service is fantastic!!,portions,positive,2.3925781,1.5839844
+The portions are very large and the service is fantastic!!,service,positive,2.6542969,1.8603516
+I recomend the chicken milanese.,chicken milanese,positive,1.078125,-0.03164673
+"excellent tapas at great prices, romantic, small but not overly crowed, excellent",tapas,positive,2.4433594,1.7646484
+"excellent tapas at great prices, romantic, small but not overly crowed, excellent",prices,positive,2.3730469,1.7216797
+"The chocolate raspberry cake is heavenly- not too sweet, but full of flavor.",chocolate raspberry cake,positive,2.2402344,1.6064453
+"The chocolate raspberry cake is heavenly- not too sweet, but full of flavor.",flavor,positive,1.4589844,1.1054688
+"Our waiter was helpful and charming, the food was perfect, and the wine was good, too.",waiter,positive,1.9121094,1.5380859
+"Our waiter was helpful and charming, the food was perfect, and the wine was good, too.",food,positive,2.0449219,1.5283203
+"Our waiter was helpful and charming, the food was perfect, and the wine was good, too.",wine,positive,1.5683594,0.6567383
+I HAVE NEVER HAD A BAD MEAL(OR BAD SERVICE )@ PIGALLE.,MEAL,positive,-0.5444336,0.45922852
+I HAVE NEVER HAD A BAD MEAL(OR BAD SERVICE )@ PIGALLE.,SERVICE,positive,-0.7084961,0.48999023
+Best hot dogs in the tri-state area.,hot dogs,positive,2.2558594,1.7753906
+The service was very attentive and very generous.,service,positive,1.9619141,1.2294922
+"We had tons of great food, wine, and desserts.",food,positive,2.1523438,1.4833984
+"We had tons of great food, wine, and desserts.",wine,positive,2.078125,1.3623047
+"We had tons of great food, wine, and desserts.",desserts,positive,2.2246094,1.4873047
+Really Lovely dining experience in the midst of buzzing midtown area.,dining experience,positive,2.3515625,1.4736328
+The food really isn't very good and the service is terrible.,food,negative,-1.3642578,-0.0046920776
+The food really isn't very good and the service is terrible.,service,negative,-2.0820312,1.0771484
+"Not only do they have the best escargot in town,they always try to accomodate our toddler.",escargot,positive,2.1328125,1.2382812
+"Between my guest and I, we sampled at least 80% of the menu, and they were all hits.",menu,positive,1.3271484,0.3857422
+The Deco and ambiance was really romantic.,Deco,positive,1.7363281,1.2490234
+The Deco and ambiance was really romantic.,ambiance,positive,1.8027344,1.1611328
+Just go in and sample the greatest french food west of Daniel.,french food,positive,2.2792969,1.6025391
+"For someone who used to hate Indian food, Baluchi's has changed my mid.",Indian food,positive,-0.8652344,-0.3137207
+"Finally a curry that I can eat, enjoy and not suffer from gastritis from 3 hours later.",curry,positive,1.5908203,1.1181641
+"All are GREAT - poori, naan, paratha all FRESH.",poori,positive,2.546875,1.7529297
+"All are GREAT - poori, naan, paratha all FRESH.",naan,positive,2.4882812,1.7011719
+"All are GREAT - poori, naan, paratha all FRESH.",paratha,positive,2.5175781,1.7109375
+Try the homemade breads.,homemade breads,positive,1.3710938,0.8125
+"This place has beautiful sushi, and it's delicious CHEAP. ",sushi,positive,1.8974609,1.2011719
+It also has lots of other Korean dishes that are affordable and just as yummy.,Korean dishes,positive,1.2783203,0.65966797
+I went for restaurant week and ordered off the prix fixe menu,prix fixe menu,neutral,-0.296875,-1.1298828
+"Not only was the waiter efficient and courteous, but also extremely helpful. ",waiter,positive,1.6630859,1.2255859
+"This place is classy, chic, the service is warm and hospitable, and the food is outstanding.",place,positive,1.9267578,1.1298828
+"This place is classy, chic, the service is warm and hospitable, and the food is outstanding.",service,positive,1.9912109,1.2333984
+"This place is classy, chic, the service is warm and hospitable, and the food is outstanding.",food,positive,2.3125,1.5634766
+"Great burgers, grilled cheeses and french fries.",burgers,positive,1.9736328,1.1298828
+"Great burgers, grilled cheeses and french fries.",grilled cheeses,positive,1.8896484,0.9863281
+"Great burgers, grilled cheeses and french fries.",french fries,positive,1.8007812,0.97558594
+The Yellowfin Tuna and Calf's liver are my favorites!,Yellowfin Tuna,positive,1.8535156,1.3720703
+The Yellowfin Tuna and Calf's liver are my favorites!,Calf's liver,positive,1.9921875,1.4677734
+Sushi so fresh that it crunches in your mouth.,Sushi,positive,1.4824219,1.125
+But make sure you have enough room on your credit card as the bill will leave a big dent in your wallet.,bill,negative,-1.7578125,0.8935547
+They bring a sauce cart up to your table and offer you up to 7 or 8 choices of sauces for your steak (I tried them ALL).,steak,neutral,-0.105163574,-1.2783203
+They bring a sauce cart up to your table and offer you up to 7 or 8 choices of sauces for your steak (I tried them ALL).,choices of sauces,positive,-0.112976074,-1.1523438
+They bring a sauce cart up to your table and offer you up to 7 or 8 choices of sauces for your steak (I tried them ALL).,sauce cart,neutral,0.042755127,-1.1337891
+They bring a sauce cart up to your table and offer you up to 7 or 8 choices of sauces for your steak (I tried them ALL).,table,neutral,-0.43188477,-1.7822266
+"Not only was the sushi fresh, they also served other entrees allowed each guest something to choose from and we all left happy (try the duck!",sushi,positive,2.0136719,1.4501953
+"Not only was the sushi fresh, they also served other entrees allowed each guest something to choose from and we all left happy (try the duck!",duck,positive,0.8901367,0.06185913
+"Not only was the sushi fresh, they also served other entrees allowed each guest something to choose from and we all left happy (try the duck!",entrees,neutral,1.6044922,0.67285156
+good variety but nothing surprising.,variety,positive,0.44702148,0.0040664673
+"After I paid for my purchase, I noticed they had not given me utensils so I could eat my pie.",utensils,neutral,-0.4802246,-0.7739258
+"After I paid for my purchase, I noticed they had not given me utensils so I could eat my pie.",pie,neutral,-0.6010742,-1.6435547
+Likewise if you like really thin crust or really big slices then Nick and Joe's may not be your favorite.,thin crust,negative,-0.5566406,-0.5942383
+Likewise if you like really thin crust or really big slices then Nick and Joe's may not be your favorite.,slices,negative,-0.53808594,-0.5625
+"No green beans, no egg, no anchovy dressing, no nicoise olives, no red onion.",green beans,neutral,-0.84716797,-0.5024414
+"No green beans, no egg, no anchovy dressing, no nicoise olives, no red onion.",egg,neutral,-0.44262695,-0.89746094
+"No green beans, no egg, no anchovy dressing, no nicoise olives, no red onion.",anchovy dressing,neutral,-0.20544434,-0.80322266
+"No green beans, no egg, no anchovy dressing, no nicoise olives, no red onion.",nicoise olives,neutral,-0.3383789,-0.45629883
+"No green beans, no egg, no anchovy dressing, no nicoise olives, no red onion.",red onion,neutral,-0.3659668,-0.8911133
+"Build a meal with side orders like Amazin' Greens salads, Buffalo Chicken Kickers and Cinna Stix.",meal,neutral,0.83691406,-0.08111572
+"Build a meal with side orders like Amazin' Greens salads, Buffalo Chicken Kickers and Cinna Stix.",Amazin' Greens salads,neutral,0.98535156,-0.21606445
+"Build a meal with side orders like Amazin' Greens salads, Buffalo Chicken Kickers and Cinna Stix.",Buffalo Chicken Kickers,neutral,1.2099609,0.23339844
+"Build a meal with side orders like Amazin' Greens salads, Buffalo Chicken Kickers and Cinna Stix.",Cinna Stix,neutral,1.2880859,-0.08459473
+"Build a meal with side orders like Amazin' Greens salads, Buffalo Chicken Kickers and Cinna Stix.",side orders,neutral,0.8017578,-0.4855957
+"Thick fries, meaty chili and stuffed baked potatoes round out a menu that includes a cool, ultra-thick chocolate Frosty.",fries,neutral,1.1777344,-0.24829102
+"Thick fries, meaty chili and stuffed baked potatoes round out a menu that includes a cool, ultra-thick chocolate Frosty.",meaty chili,neutral,1.2021484,0.121154785
+"Thick fries, meaty chili and stuffed baked potatoes round out a menu that includes a cool, ultra-thick chocolate Frosty.",stuffed baked potatoes,neutral,1.1904297,0.15698242
+"Thick fries, meaty chili and stuffed baked potatoes round out a menu that includes a cool, ultra-thick chocolate Frosty.",menu,neutral,1.1074219,-0.03942871
+"Thick fries, meaty chili and stuffed baked potatoes round out a menu that includes a cool, ultra-thick chocolate Frosty.",chocolate Frosty,positive,1.4980469,1.2578125
+I always find myself asking the waiter to make something bland and different than what is on the menu.,waiter,neutral,-1.1884766,-0.3569336
+I always find myself asking the waiter to make something bland and different than what is on the menu.,menu,neutral,-0.64990234,-0.9663086
+"Good cake BUT: it was not the best cake i've ever had, and definately not worth standing outside on the sidewalk being herded like cattle by indifferent and overworked employees.",cake,negative,-1.7236328,1.0820312
+"Good cake BUT: it was not the best cake i've ever had, and definately not worth standing outside on the sidewalk being herded like cattle by indifferent and overworked employees.",employees,negative,-1.7949219,1.0166016
+"The closest that I got was the Cherry Marscapone, but they were out of it that day.",Cherry Marscapone,neutral,-0.6401367,-0.42041016
+"The homage to India is most evident in the delectable roti canai appetizer, a fried pancake served with pungent curry dipping sauce, while the mango chicken offers a surprisingly sophisticated, fresh take on sweet-and-sour.",roti canai appetizer,positive,2.1015625,1.3408203
+"The homage to India is most evident in the delectable roti canai appetizer, a fried pancake served with pungent curry dipping sauce, while the mango chicken offers a surprisingly sophisticated, fresh take on sweet-and-sour.",mango chicken,positive,2.2109375,1.4199219
+"The homage to India is most evident in the delectable roti canai appetizer, a fried pancake served with pungent curry dipping sauce, while the mango chicken offers a surprisingly sophisticated, fresh take on sweet-and-sour.",fried pancake served with pungent curry dipping sauce,positive,1.3320312,0.06768799
+"It doesn't look like much on the outside, but the minute you walk inside, it's a whole other atmosphere.",outside,negative,-0.32739258,-0.82666016
+"It doesn't look like much on the outside, but the minute you walk inside, it's a whole other atmosphere.",atmosphere,positive,0.02116394,-0.28393555
+The ground chickpea soup we sampled as a starter tasted somewhat thin.,ground chickpea soup,negative,-1.2460938,-0.21350098
+The ground chickpea soup we sampled as a starter tasted somewhat thin.,starter,neutral,-0.60253906,-0.7583008
+"We requested they re-slice the sushi, and it was returned to us in small cheese-like cubes.",sushi,negative,-0.34545898,-0.8642578
+"The service, however, is a peg or two below the quality of food (horrible bartenders), and the clientele, for the most part, are rowdy, loud-mouthed commuters (this could explain the bad attitudes from the staff) getting loaded for an AC/DC concert or a Knicks game.",service,negative,-1.7373047,0.18603516
+"The service, however, is a peg or two below the quality of food (horrible bartenders), and the clientele, for the most part, are rowdy, loud-mouthed commuters (this could explain the bad attitudes from the staff) getting loaded for an AC/DC concert or a Knicks game.",quality of food,positive,-1.3369141,0.17053223
+"The service, however, is a peg or two below the quality of food (horrible bartenders), and the clientele, for the most part, are rowdy, loud-mouthed commuters (this could explain the bad attitudes from the staff) getting loaded for an AC/DC concert or a Knicks game.",bartenders,negative,-1.9287109,1.0947266
+"The service, however, is a peg or two below the quality of food (horrible bartenders), and the clientele, for the most part, are rowdy, loud-mouthed commuters (this could explain the bad attitudes from the staff) getting loaded for an AC/DC concert or a Knicks game.",clientele,negative,-1.5507812,0.328125
+"The service, however, is a peg or two below the quality of food (horrible bartenders), and the clientele, for the most part, are rowdy, loud-mouthed commuters (this could explain the bad attitudes from the staff) getting loaded for an AC/DC concert or a Knicks game.",staff,negative,-1.8789062,0.34472656
+"If you're in the neighborhood, definitely stop by for a great meal.",meal,positive,1.4335938,0.74365234
+"Unfortunately, with our show tickets, we didn't have time to sample any desserts.",desserts,neutral,-0.7963867,0.033813477
+Make more tables- perhaps a rooftop bar?,tables,negative,0.014480591,-0.58935547
+Make more tables- perhaps a rooftop bar?,rooftop bar,neutral,0.13134766,-0.8803711
+"The decoration was feeling like we was on the Cairo, actually the street is part of that adventure.",decoration,positive,0.8623047,0.5683594
+"Although small, it has beautiful ambience, excellent food (the catfish is delicious - if ya don't mind it a lil salty) and attentive service.",ambience,positive,1.7978516,1.0244141
+"Although small, it has beautiful ambience, excellent food (the catfish is delicious - if ya don't mind it a lil salty) and attentive service.",food,positive,1.9091797,1.2460938
+"Although small, it has beautiful ambience, excellent food (the catfish is delicious - if ya don't mind it a lil salty) and attentive service.",catfish,positive,1.6953125,1.1914062
+"Although small, it has beautiful ambience, excellent food (the catfish is delicious - if ya don't mind it a lil salty) and attentive service.",service,positive,2.0761719,1.2900391
+I didn't go there for food so I can't comment.,food,neutral,-0.3251953,-1.1699219
+"Stick to the items the place does best, brisket, ribs, wings, cajun shrimp is good, not great.",brisket,positive,0.8022461,-0.11352539
+"Stick to the items the place does best, brisket, ribs, wings, cajun shrimp is good, not great.",ribs,positive,0.8203125,0.11932373
+"Stick to the items the place does best, brisket, ribs, wings, cajun shrimp is good, not great.",wings,positive,0.8886719,0.26049805
+"Stick to the items the place does best, brisket, ribs, wings, cajun shrimp is good, not great.",cajun shrimp,neutral,0.2064209,-0.2746582
+"Hip boutiques and bars on Ludlow add to the artsy, laid-back atmosphere at this Israeli-style takeout and eat-in burger joint.",atmosphere,positive,1.25,0.37426758
+"Young neighborhood trendies graze at the counter during the day, while chic, art-house drinkers with heavy doses of the munchies pile in late at night.",counter,neutral,0.26708984,-1.1835938
+Bring your date and a bottle of wine!,bottle of wine,neutral,0.38183594,-1.4873047
+"My Chelsea's impressive and creative menu includes modern, Westernized Japanese dishes such as Foie Gras Unagi Napolean, Jap style hamburger steak, spicy cod roe spaghetti, black cod with miso base, and rack of lamb in black truffle sauce, to name a few.",menu,positive,2.0859375,1.0351562
+"My Chelsea's impressive and creative menu includes modern, Westernized Japanese dishes such as Foie Gras Unagi Napolean, Jap style hamburger steak, spicy cod roe spaghetti, black cod with miso base, and rack of lamb in black truffle sauce, to name a few.",Japanese dishes,neutral,0.87939453,-0.30688477
+"My Chelsea's impressive and creative menu includes modern, Westernized Japanese dishes such as Foie Gras Unagi Napolean, Jap style hamburger steak, spicy cod roe spaghetti, black cod with miso base, and rack of lamb in black truffle sauce, to name a few.",Foie Gras Unagi Napolean,neutral,1.0478516,-0.5776367
+"My Chelsea's impressive and creative menu includes modern, Westernized Japanese dishes such as Foie Gras Unagi Napolean, Jap style hamburger steak, spicy cod roe spaghetti, black cod with miso base, and rack of lamb in black truffle sauce, to name a few.",Jap style hamburger steak,neutral,1.0458984,-0.4934082
+"My Chelsea's impressive and creative menu includes modern, Westernized Japanese dishes such as Foie Gras Unagi Napolean, Jap style hamburger steak, spicy cod roe spaghetti, black cod with miso base, and rack of lamb in black truffle sauce, to name a few.",spicy cod roe spaghetti,neutral,0.15808105,-1.0380859
+"My Chelsea's impressive and creative menu includes modern, Westernized Japanese dishes such as Foie Gras Unagi Napolean, Jap style hamburger steak, spicy cod roe spaghetti, black cod with miso base, and rack of lamb in black truffle sauce, to name a few.",black cod with miso base,neutral,0.02305603,-0.9892578
+"My Chelsea's impressive and creative menu includes modern, Westernized Japanese dishes such as Foie Gras Unagi Napolean, Jap style hamburger steak, spicy cod roe spaghetti, black cod with miso base, and rack of lamb in black truffle sauce, to name a few.",rack of lamb in black truffle sauce,neutral,0.5722656,-1.1826172
+"His food is excellent (and not expensive by NYC standards- no entrees over $30, most appetizers $12 to 14).",food,positive,2.0761719,1.2080078
+"His food is excellent (and not expensive by NYC standards- no entrees over $30, most appetizers $12 to 14).",appetizers,positive,0.2705078,-1.0576172
+"His food is excellent (and not expensive by NYC standards- no entrees over $30, most appetizers $12 to 14).",entrees,positive,-0.09008789,-0.09674072
+The food is consistant and good but how it got name Best Diner In Manhattan is beyond me.,food,positive,1.5361328,0.61328125
+"The pasta primavera was outstanding as well, lots of fresh veggies.",pasta primavera,positive,2.5859375,1.9296875
+"The pasta primavera was outstanding as well, lots of fresh veggies.",fresh veggies,positive,2.5253906,1.7744141
+"don't get me wrong - sushi was good, just not fantastic.",sushi,positive,-0.3232422,-0.49194336
+Being Puerto Rican I know a thing or two about flan and this place serves one of the best (I hope Mom doesn't read this!).,flan,positive,1.5488281,1.1591797
+"Been to the one in Brooklyn for over 25 years, now I dont have to go over the bridge for the best pizza ....Hanx",pizza,positive,2.34375,1.5673828
+Had dinner here on a Friday and the food was great.,dinner,neutral,1.4599609,0.051513672
+Had dinner here on a Friday and the food was great.,food,positive,2.0898438,1.3701172
+"We recently spent New Year's Eve at the restaurant, and had a great experience, from the wine to the dessert menu.",wine,positive,1.4384766,0.22619629
+"We recently spent New Year's Eve at the restaurant, and had a great experience, from the wine to the dessert menu.",dessert menu,positive,1.2265625,-0.24316406
+"Highly recommended...  As stated, I haven't dined *in* the restaurant but stopped by there to pick up takeout and it seems a very relaxing place; also, the bar looks nice.",place,positive,1.7724609,1.0664062
+"Highly recommended...  As stated, I haven't dined *in* the restaurant but stopped by there to pick up takeout and it seems a very relaxing place; also, the bar looks nice.",bar,positive,1.5751953,0.78759766
+"Highly recommended...  As stated, I haven't dined *in* the restaurant but stopped by there to pick up takeout and it seems a very relaxing place; also, the bar looks nice.",takeout,neutral,1.4394531,-0.17944336
+"The ambiance was fine, a little loud but still nice and romantic.",ambiance,positive,-0.07354736,-0.33764648
+"but, the filet mignon was not very good at all cocktail hour includes free appetizers (nice non-sushi selection).",cocktail hour,positive,0.3095703,-0.7939453
+"but, the filet mignon was not very good at all cocktail hour includes free appetizers (nice non-sushi selection).",filet mignon,negative,-1.8769531,0.46704102
+"but, the filet mignon was not very good at all cocktail hour includes free appetizers (nice non-sushi selection).",non-sushi selection,positive,0.8339844,-0.08874512
+"but, the filet mignon was not very good at all cocktail hour includes free appetizers (nice non-sushi selection).",appetizers,positive,0.5864258,-0.57910156
+It took about 2 1/2 hours to be served our 2 courses.,courses,neutral,-0.23352051,-1.2783203
+It took about 2 1/2 hours to be served our 2 courses.,served,negative,-0.33081055,-0.84277344
+Who said go when the place is quiet during the day?,place,neutral,-0.44189453,-0.8652344
+Can be a bit busy around peak times because of the size.,size,negative,-1.5957031,0.47998047
+"I was on jury duty, rode my bike up Centre Street on my lunch break and came across this great little place with awesome chicken tacos and Hibiscus lemonade.",chicken tacos,positive,2.3632812,1.5351562
+"I was on jury duty, rode my bike up Centre Street on my lunch break and came across this great little place with awesome chicken tacos and Hibiscus lemonade.",Hibiscus lemonade,positive,2.1699219,1.1611328
+"I was on jury duty, rode my bike up Centre Street on my lunch break and came across this great little place with awesome chicken tacos and Hibiscus lemonade.",place,positive,1.9013672,1.1113281
+good place to hang out during the day after shopping or to grab a simple soup or classic french dish over a glass of wine.,place,positive,1.1445312,0.51123047
+good place to hang out during the day after shopping or to grab a simple soup or classic french dish over a glass of wine.,soup,neutral,0.859375,0.019470215
+good place to hang out during the day after shopping or to grab a simple soup or classic french dish over a glass of wine.,french dish,neutral,1.0976562,0.03451538
+good place to hang out during the day after shopping or to grab a simple soup or classic french dish over a glass of wine.,glass of wine,neutral,0.68603516,-1.4619141
+Very nice touch that very much fits the place.,place,positive,1.0595703,0.15856934
+"However, there is just something so great about being outdoors, in great landscaping, enjoying a casual drink that makes going to this place worthwhile.",casual drink,positive,1.5566406,0.83203125
+"However, there is just something so great about being outdoors, in great landscaping, enjoying a casual drink that makes going to this place worthwhile.",outdoors,positive,1.8544922,1.2431641
+"However, there is just something so great about being outdoors, in great landscaping, enjoying a casual drink that makes going to this place worthwhile.",place,positive,1.0234375,-0.13098145
+We were seated promptly in close proximity to the dance floor.,dance floor,neutral,1.3154297,-0.19482422
+"If you are here as a pre-show meal, hop in a cab and take the extra 10 minutes to go to the uptown location.",pre-show meal,neutral,0.12780762,-1.0185547
+"The comments about fried foods is correct (below) but the other dishes, including the lamb entree and many of the salads (avocado shrimp) were quite good.",fried foods,negative,-0.36572266,-0.70947266
+"The comments about fried foods is correct (below) but the other dishes, including the lamb entree and many of the salads (avocado shrimp) were quite good.",dishes,positive,1.2060547,0.39282227
+"The comments about fried foods is correct (below) but the other dishes, including the lamb entree and many of the salads (avocado shrimp) were quite good.",lamb entree,positive,1.2880859,0.25024414
+"The comments about fried foods is correct (below) but the other dishes, including the lamb entree and many of the salads (avocado shrimp) were quite good.",salads (avocado shrimp),positive,1.3984375,0.64453125
+"Slow service, but when you're hanging around with groups of 10 or 20, who really notices?",service,negative,-0.9941406,-0.49658203
+The sauce is excellent (very fresh) with dabs of real mozzarella.,dabs of real mozzarella,neutral,2.1757812,1.4736328
+The sauce is excellent (very fresh) with dabs of real mozzarella.,sauce,positive,2.3652344,1.6337891
+"Don't ever bother - the drinks were awful, but it was the people who work there that really made this the worst experience at dining.",drinks,negative,-1.7285156,1.3095703
+"Don't ever bother - the drinks were awful, but it was the people who work there that really made this the worst experience at dining.",people,negative,-1.296875,0.4428711
+"Don't ever bother - the drinks were awful, but it was the people who work there that really made this the worst experience at dining.",dining,negative,-1.4091797,0.28808594
+"The room is a little plain, but it's difficult to make such a small place exciting and I would not suggest that as a reason not to go.",room,negative,-0.29858398,-0.6274414
+"The room is a little plain, but it's difficult to make such a small place exciting and I would not suggest that as a reason not to go.",place,negative,-0.4074707,-0.37353516
+Prices even outside of restaurant week were great.,Prices,positive,1.4863281,1.0
+"A small, outdoor eating area makes for a private, comfortable space to study alone or meet up with friends.",space,positive,0.3239746,-0.016326904
+"A small, outdoor eating area makes for a private, comfortable space to study alone or meet up with friends.",outdoor eating area,positive,-0.24255371,-0.32885742
+"And all the [female] servers are cute too, which is always nice.",[female] servers,positive,1.4541016,0.9316406
+"The best dessert, a chocolate and peanut butter tart, isn't particularly Hawaiian, but it's a small world when it comes to sweets.",dessert,positive,0.5234375,-0.04144287
+"The best dessert, a chocolate and peanut butter tart, isn't particularly Hawaiian, but it's a small world when it comes to sweets.",chocolate and peanut butter tart,positive,0.38110352,-0.60058594
+"The best dessert, a chocolate and peanut butter tart, isn't particularly Hawaiian, but it's a small world when it comes to sweets.",sweets,neutral,0.21191406,-0.91796875
+"for an appetizer, their calamari is a winner.",appetizer,neutral,1.1367188,0.095336914
+"for an appetizer, their calamari is a winner.",calamari,positive,1.5927734,0.84375
+Satay is one of those favorite haunts on Washington where the service and food is always on the money.,service,positive,0.7885742,-0.19482422
+Satay is one of those favorite haunts on Washington where the service and food is always on the money.,food,positive,0.7182617,-0.33032227
+After dinner I heard music playing and discovered that there is a lounge downstairs.,dinner,neutral,0.064086914,-1.890625
+After dinner I heard music playing and discovered that there is a lounge downstairs.,music,neutral,0.8540039,-0.61328125
+After dinner I heard music playing and discovered that there is a lounge downstairs.,lounge,neutral,0.49829102,-0.41748047
+"The room is a gorgeous, bi-level space and the long bar perfect for a drink.",room,positive,2.0683594,1.2880859
+"The room is a gorgeous, bi-level space and the long bar perfect for a drink.",bi-level space,positive,2.1914062,1.3232422
+"The room is a gorgeous, bi-level space and the long bar perfect for a drink.",long bar,positive,1.7568359,0.87890625
+"The room is a gorgeous, bi-level space and the long bar perfect for a drink.",drink,neutral,1.1689453,0.04736328
+"Two complaints- their appetizer selection stinks, it would be nice to get some mozzarella sticks on the menu.",appetizer selection,negative,-2.1386719,0.69433594
+"Two complaints- their appetizer selection stinks, it would be nice to get some mozzarella sticks on the menu.",mozzarella sticks,neutral,0.02861023,-0.7675781
+"Two complaints- their appetizer selection stinks, it would be nice to get some mozzarella sticks on the menu.",menu,negative,0.20605469,-1.2402344
+I was especially impressed during the bday party when the waitstaff went above and beyond in helping me decorate and bring out a bday cake as well as offering prompt and friendly service to a 15 person party.,waitstaff,positive,2.1855469,1.6005859
+I was especially impressed during the bday party when the waitstaff went above and beyond in helping me decorate and bring out a bday cake as well as offering prompt and friendly service to a 15 person party.,service,positive,1.8388672,1.3505859
+The chicken and falafel platters were nondescript combinations with fresh leaf salad.,chicken and falafel platters,neutral,-0.5996094,-0.9433594
+The chicken and falafel platters were nondescript combinations with fresh leaf salad.,fresh leaf salad,neutral,-0.31396484,-0.8676758
+"The atmosphere takes you to that place, the place many dream of.",atmosphere,positive,0.9838867,0.15917969
+"several times and put up with the waiters' bad manners, knowing that their job isn't easy.",waiters,negative,-1.5654297,0.46411133
+"The service is great (maybe even borderline nagging but at least you get attention), the desserts are excellent and the coffee is so very good...",desserts,positive,2.5332031,1.6025391
+"The service is great (maybe even borderline nagging but at least you get attention), the desserts are excellent and the coffee is so very good...",coffee,positive,2.3476562,1.4013672
+They are served on Focacchia bread and are to die for.,served,neutral,1.7910156,1.0517578
+They are served on Focacchia bread and are to die for.,Focacchia bread,neutral,2.2734375,1.2675781
+"While the smoothies are a little big for me, the fresh juices are the best I have ever had!",smoothies,negative,0.57177734,0.26708984
+"While the smoothies are a little big for me, the fresh juices are the best I have ever had!",fresh juices,positive,2.1660156,1.6552734
+"The food is just OKAY, and it's almost not worth going unless you're getting the pialla, which is the only dish that's really good.",pialla,positive,0.30322266,-0.57958984
+"The food is just OKAY, and it's almost not worth going unless you're getting the pialla, which is the only dish that's really good.",dish,positive,0.25439453,-0.45361328
+"The guac is fresh, yet lacking flavor, we like to add our fresh salsa into it.",fresh salsa,neutral,-0.11621094,-0.21386719
+"The guac is fresh, yet lacking flavor, we like to add our fresh salsa into it.",flavor,negative,-1.3369141,0.1496582
+"The new menu has a few creative items,they were smart enough to keep some of the old favorites (but they raised the prices), the staff is friendly most of the time, but I must agree with the person that wrote about their favorite words: No, can't, sorry..., boy, they won't bend the rules for anyone.",prices,negative,-1.5703125,0.6455078
+"The new menu has a few creative items,they were smart enough to keep some of the old favorites (but they raised the prices), the staff is friendly most of the time, but I must agree with the person that wrote about their favorite words: No, can't, sorry..., boy, they won't bend the rules for anyone.",new menu,positive,0.76416016,0.2824707
+It' only open for lunch but the food is so good!,lunch,neutral,-0.2244873,-1.0019531
+It' only open for lunch but the food is so good!,food,positive,1.7832031,1.1855469
+If you like seafood and/or Greek food you will love this place though it is not limited to just these things.,seafood,positive,0.8310547,0.016448975
+If you like seafood and/or Greek food you will love this place though it is not limited to just these things.,Greek food,positive,0.9453125,0.10107422
+""" The menu includes pub fare--burgers, steaks and shepherds pie--and even a portabella lasagna for those black sheep known as ""vegetarians.",menu,neutral,0.6645508,-0.8671875
+""" The menu includes pub fare--burgers, steaks and shepherds pie--and even a portabella lasagna for those black sheep known as ""vegetarians.",burgers,neutral,0.7685547,-0.7993164
+""" The menu includes pub fare--burgers, steaks and shepherds pie--and even a portabella lasagna for those black sheep known as ""vegetarians.",steaks,neutral,0.7294922,-0.8027344
+""" The menu includes pub fare--burgers, steaks and shepherds pie--and even a portabella lasagna for those black sheep known as ""vegetarians.",shepherds pie,neutral,0.99365234,-0.7416992
+""" The menu includes pub fare--burgers, steaks and shepherds pie--and even a portabella lasagna for those black sheep known as ""vegetarians.",portabella lasagna,neutral,0.7553711,-0.77197266
+""" The menu includes pub fare--burgers, steaks and shepherds pie--and even a portabella lasagna for those black sheep known as ""vegetarians.",pub fare,neutral,0.56884766,-1.1210938
+How can they survive serving mediocre food at exorbitant prices?!,food,neutral,-0.9975586,0.15405273
+How can they survive serving mediocre food at exorbitant prices?!,prices,negative,-1.0917969,1.0966797
+The food was mediocre and the service was severely slow.,service,negative,-1.6982422,0.37524414
+The food was mediocre and the service was severely slow.,food,neutral,-0.3515625,-1.1972656
+i have eaten here on a different occasion - the food is mediocre for the prices.,food,neutral,-0.05255127,-1.0419922
+i have eaten here on a different occasion - the food is mediocre for the prices.,prices,negative,-0.08135986,-0.48095703
+I'm looking forward to going back soon and eventually trying most everything on the menu!,menu,positive,1.7832031,0.5058594
+I just had my first visit to this place and can't wait to go back and slowly work my way through the menu.,menu,neutral,0.4658203,-1.2822266
+I asked repeatedly what the status of the meal was and was pretty much grunted at by the unbelievably rude waiter.,waiter,negative,-1.875,1.140625
+I asked repeatedly what the status of the meal was and was pretty much grunted at by the unbelievably rude waiter.,meal,neutral,-0.7763672,-0.5058594
+I stopped by for some brunch today and had the vegan cranberry pancakes and some rice milk.,brunch,neutral,0.38500977,-1.4824219
+I stopped by for some brunch today and had the vegan cranberry pancakes and some rice milk.,vegan cranberry pancakes,neutral,0.63720703,-0.9355469
+I stopped by for some brunch today and had the vegan cranberry pancakes and some rice milk.,rice milk,neutral,0.32617188,-1.3164062
+Sweet Irish bartender is always happy and able to bring a smile to my friends a my face.,bartender,positive,1.8945312,1.2685547
+Its good to go there for drinks if you don't want to get drunk because you'll be lucky if you can get one drink an hour the service is so bad.,service,negative,-2.078125,0.9248047
+Its good to go there for drinks if you don't want to get drunk because you'll be lucky if you can get one drink an hour the service is so bad.,drink,neutral,-0.70410156,-0.69970703
+Its good to go there for drinks if you don't want to get drunk because you'll be lucky if you can get one drink an hour the service is so bad.,drinks,neutral,-0.044921875,-0.84814453
+"Anyway, the owner was fake.",owner,negative,-1.5351562,0.30664062
+Owner is pleasant and entertaining.,Owner,positive,1.4980469,0.8569336
+"I have never in my life sent back food before, but I simply had to, and the waiter argued with me over this.",food,negative,-0.53515625,-0.8276367
+"I have never in my life sent back food before, but I simply had to, and the waiter argued with me over this.",waiter,negative,-1.7236328,0.45947266
+"Although the restaurant itself is nice, I prefer not to go for the food.",food,negative,-0.49560547,-0.4020996
+"Creamy appetizers--taramasalata, eggplant salad, and Greek yogurt (with cuccumber, dill, and garlic) taste excellent when on warm pitas.",Creamy appetizers,positive,2.03125,1.0400391
+"Creamy appetizers--taramasalata, eggplant salad, and Greek yogurt (with cuccumber, dill, and garlic) taste excellent when on warm pitas.",warm pitas,neutral,1.4550781,0.78564453
+"Creamy appetizers--taramasalata, eggplant salad, and Greek yogurt (with cuccumber, dill, and garlic) taste excellent when on warm pitas.",taramasalata,positive,2.1953125,1.4423828
+"Creamy appetizers--taramasalata, eggplant salad, and Greek yogurt (with cuccumber, dill, and garlic) taste excellent when on warm pitas.",eggplant salad,positive,1.9736328,0.97216797
+"Creamy appetizers--taramasalata, eggplant salad, and Greek yogurt (with cuccumber, dill, and garlic) taste excellent when on warm pitas.","Greek yogurt (with cuccumber, dill, and garlic)",positive,1.7080078,0.6245117
+The food was delicious but do not come here on a empty stomach.,food,conflict,1.9169922,1.3300781
+"The service varys from day to day- sometimes they're very nice, and sometimes not.",service,conflict,-0.80615234,-0.7348633
+"Though the Spider Roll may look like a challenge to eat, with soft shell crab hanging out of the roll, it is well worth the price you pay for them.",Spider Roll,conflict,-0.4580078,0.18713379
+"An oasis of refinement:  Food, though somewhat uneven, often reaches the pinnacles of new American fine cuisine - chef's passion (and kitchen's precise execution) is most evident in the fish dishes and soups.",Food,conflict,0.68115234,-0.08459473
+"Food is usually very good, though ocasionally I wondered about freshmess of raw vegatables in side orders.",Food,conflict,1.2929688,0.3708496
+The atmosphere was crowded but it was a great bistro-type vibe.,atmosphere,conflict,-0.9663086,0.07208252
+"Ok, so the servers wander around a little clueless, but there's more than enough servers for the crowd they get -- it's fine, you just have to make a small effort to get their attention.",servers,conflict,-0.10241699,0.07122803
+"The food was pretty good, but a little flavorless and the portions very small, including dessert.",food,conflict,0.17626953,-0.45483398
+"I had the salmon dish and while it was fine, for the price paid, I expected it to have some type of flavor.",salmon dish,conflict,-0.05166626,-0.7246094
+"My wife and I always enjoy the young, not always well trained but nevertheless friendly, staff, all of whom have a story.",staff,conflict,1.8007812,1.3583984
+"While the menu isn't especially groundbreaking, everything I've tried so far has been well-executed and tasty.",menu,conflict,-1.0136719,-0.1583252
+"The rest of the dim sum, though pricey by Chinatown standards, is worth it.",dim sum,conflict,0.050476074,-0.9511719
+"There was a small wait, but shorter than I expected.",wait,conflict,-0.6489258,-0.5595703
+The lobster sandwich is $24 and although it was good it was not nearly enough to warrant that price.,lobster sandwich,conflict,0.73583984,0.42822266
+"Not a large place, but it's cute and cozy.",place,conflict,-0.22717285,-0.18859863
+"The music does get a little loud at times, but it just made me want to lean closer to my beautiful wife, and as I did, I got a whiff of corriander.",music,conflict,-0.49609375,-0.2310791
+"The Italian food has flavor (that can be sort of surprising on the UES), and the service turns from a nightmare to attentive,they sort of remind me of the NY Yankees of the late 90's, no matter how bad it look, you knew that there was a rally just around the corner...",service,conflict,1.0400391,0.6616211
+The atmosphere is noisy and the waiters are literally walking around doing things as fast as they can.,waiters,conflict,-1.2275391,0.08892822
+"The first time the sushi was outstanding, the second time it was a little bland.",sushi,conflict,-0.34375,-0.3293457
+"My husband said he could've eaten several more, the portion was fine for me he even exclaimed that the french fries were the best he has had.",portion,conflict,0.25927734,-0.083984375
+"Yes, the prices are high, but I felt it was worth it.",prices,conflict,-0.28344727,0.5239258
+"Service is not exactly five star, but thats not really a big deal.",Service,conflict,-0.41601562,-1.1914062
+"Still, any quibbles about the bill were off-set by the pour-your-own measures of liquers which were courtesey of the house...",bill,conflict,-0.8833008,0.056427002
+"The table service could have been a little more attentive but as someone who also works in the service industry, I understood they were busy.",table service,conflict,0.9746094,0.32373047
+You can get an excellent meal at most of the many Indian restaurants on nearby Lexington Avenue for the cost of one the dainty dishes here.,cost,conflict,-0.25854492,0.515625
+The website and rating makes this place look wonderful but in reality it was very disappointing.,place,conflict,1.1162109,0.97753906
+"Barbecued codfish was gorgeously moist - as if poached - yet the fabulous texture was let down by curiously bland seasoning - a spice rub might have overwhelmed, however herb mix or other sauce would have done much to enhance.",texture,conflict,-0.9794922,0.48291016
+"my wife and i have been going to nyc for years and wouldn't miss roxy,s food is expensive but it's new york!",food,conflict,1.4482422,0.7080078
+"The fish was adequate, but inexpertly sliced.",fish,conflict,-0.12042236,-0.06744385
+"The service is spotty, sometimes really friendly and sometimes barely there.",service,conflict,-1.8154297,0.17956543
+"The Pad thai, lad nar and various other dishes all look good on paper but, I've had better thai food in less asthetically pleasing places.",Pad thai,conflict,0.46777344,-0.89453125
+"The Pad thai, lad nar and various other dishes all look good on paper but, I've had better thai food in less asthetically pleasing places.",lad nar,conflict,0.45483398,-0.66503906
+"The Pad thai, lad nar and various other dishes all look good on paper but, I've had better thai food in less asthetically pleasing places.",dishes,conflict,0.3322754,-0.7578125
+The food was very expensive (we spent $160 for lunch for two) but extremely tasty.,food,conflict,-0.9321289,0.29125977
+The rest of the menu is limited by everything is good eats.,menu,conflict,-1.5341797,-0.05178833
+"The waitstaff are all very busy, it's not outstanding service, but I've never been dealt with rudely.",service,conflict,-1.3525391,0.6308594
+"Although the place could be a little more eye catching and roomier, at the same time, it doesn't really matter.",place,conflict,-0.2607422,-0.53808594
+There are a few Italian employees who may not speak the best English but for me that adds to the experience.,employees,conflict,-0.5629883,-0.2668457
+sandwiches tho pricey are over stuffed - can serve 2 persons easily thus cost effective!,sandwiches,conflict,0.20751953,-0.10656738
+"Bill a little high, but worth it.",Bill,conflict,-0.44140625,-0.26245117
+"Perhaps this food is considered extreme to an Upper East Side resident, but for the rest of us who've actually eaten ethnic food, this is simply dull.",food,conflict,-1.8017578,1.0058594
+This little place definitely exceeded my expectations and you sure get a lot of food for your money.,place,conflict,1.9570312,1.4697266
+Wine list is not huge but def well selected.,Wine list,conflict,0.4963379,0.16088867
+"Service was decent, but not as smooth as I would expect from a place with these prices and reputation.",Service,conflict,0.16308594,-0.68310547
+The red sliding doors may be unique but they do not block off the cold air from the outside.,doors,conflict,-0.07525635,-0.39697266
+"The food is expensive, but worth every bite.",food,conflict,0.22790527,-0.27783203
+"Maybe I say so because it looked promising for people who like artery-clogging jewish deli food, but turns out to be poorly run and awful.",jewish deli food,conflict,-1.1699219,-0.20666504
+And even with it's Pub atmosphere they were great to my kids too!,Pub atmosphere,conflict,0.9658203,0.53808594
+There is usually a wait but it is well worth it.,wait,conflict,-1.3896484,0.20898438
+"The food is decent at best, and the ambience, well, it's a matter of opinion, some may consider it to be a sweet thing, I thought it was just annoying.",ambience,conflict,-1.6376953,-0.6723633
+Food doesn't appear to be cooked on premisis but there's a high turnover so its pretty fresh.,Food,conflict,-0.59277344,-0.79003906
+My biggest complaint was the un-tasty food although presented well.,food,conflict,-1.8828125,0.84375
+Waiters are slow but sweet.,Waiters,conflict,1.1201172,0.3828125
+Its worth the wait though.,wait,conflict,-0.090148926,0.004005432
+"Even with the prix fixe pricing, this restaurant is not worth it.",prix fixe pricing,conflict,-1.7382812,0.25756836
+"The place wasn't too hard to find, but it was kind of packed, as soon as my boyfriend and I got our food, the line reached the door.",place,conflict,-0.4387207,-0.6982422
+"those rolls were big, but not good and sashimi wasn't fresh.",rolls,conflict,0.9355469,0.6748047
+"try the spicy shrimp appetizer (again, not the greatest value in the world but worth the price) and the lamb vindaloo is great.",price,conflict,-0.08770752,0.14257812
+Food was good not great not worth the wait or another visit,Food,conflict,0.1003418,-0.4675293
+The food can get pricey but the prixe fixe tasting menu is the greatest food for a good price and they cater the food to any food allergies or food you don't like.,food,conflict,-1.5595703,-0.026123047
+"The food was very good, but not very thai.",food,conflict,0.95751953,0.3232422
+"The service is friendly, if not the most prompt in the world, the food is great, and the prices, while not cheap, won't put your wallet out of commission.",prices,conflict,-1.0830078,0.20239258
+"The chicken parm was edible but had canned tomato sauce and boxed pasta and the chicken with portobello mushrooms consisted of dry, inedible chicken with terrible sauce.",chicken parm,conflict,0.5546875,0.43896484
+"Their bagels are fine, but they are a little overcooked, and not really a 'special' bagel experience.",bagels,conflict,-0.13378906,-1.0507812
+"though the service could be better (possibly due to more than one very large group in the house), it is very cordial and warm, as is the general clientele.",service,conflict,-0.16418457,-0.104003906
+The service does sometimes lack focus and it is not ideal if you are in a hurry but I have never been treated rudely.,service,conflict,-2.0273438,0.5986328
+"The service was attentive, yet unimposing, the food was far better than many notorious restaurants in Midtown and the wine list is extensive and well priced.",service,conflict,1.8876953,1.359375
+"The decor is nice, but more casual than fine dining.",decor,conflict,1.2304688,0.14196777
+"The food is good, but very expensive for the casualness of it.",food,conflict,1.0332031,0.1427002
+"Forget the rush and the wait and the noise (which isn't actually that bad), I mean please, who goes to a steakhouse to be coddled and romantic?",wait,conflict,-1.3164062,0.18261719
+"Forget the rush and the wait and the noise (which isn't actually that bad), I mean please, who goes to a steakhouse to be coddled and romantic?",noise,conflict,-1.0576172,0.2097168
+"Forget the rush and the wait and the noise (which isn't actually that bad), I mean please, who goes to a steakhouse to be coddled and romantic?",rush,conflict,-0.9223633,0.17163086
+"- for dessert we split chocolate cake and vanilla gelato (with espresso), which were tasty, but I thought a bit overpriced.",chocolate cake,conflict,0.7680664,-0.4572754
+"- for dessert we split chocolate cake and vanilla gelato (with espresso), which were tasty, but I thought a bit overpriced.",vanilla gelato (with espresso),conflict,0.69433594,-0.3972168
+"- for dessert we split chocolate cake and vanilla gelato (with espresso), which were tasty, but I thought a bit overpriced.",dessert,conflict,0.015075684,-1.3173828
+"great wine list (italian), good food, service was INITIALLY fine.",service,conflict,0.86572266,0.29785156
+"As far as the service goes, the waitresses were not particularly friendly, but they got the job done.",service,conflict,-1.5507812,-0.44702148
+"As far as the service goes, the waitresses were not particularly friendly, but they got the job done.",waitresses,conflict,-1.7666016,0.39453125
+"Their sake list was extensive, but we were looking for Purple Haze, which wasn't listed but made for us upon request!",Purple Haze,conflict,0.61621094,0.039367676
+"You are paying for the atmosphere, which is nice, but can be had in numerous places in Bay Ridge.",atmosphere,conflict,1.3681641,0.828125
+The decor is very simple but comfortable.,decor,conflict,0.81933594,-0.09222412
+"Even with a relatively inexpensive botle of wine, if you can call $70.00 inexpensive, the cost is through the roof for better than average fare.",botle of wine,conflict,0.15478516,-0.043701172
+The food is alright - some stuff is good - some is not (like the steak dish which tends to be dry).,food,conflict,0.16638184,-0.9267578
+"The staff has been nice, but they seemed really stressed and the unisex bathroom needs to be cleaned more often.",staff,conflict,0.32861328,0.18566895
+Service was very prompt but slightly rushed.,Service,conflict,1.2890625,0.60546875
+"The sushi has been from average to below average, the wait service has always been sub-par the atmosphere goes from nice to really irritating (if you sit in the area beyond the kitchen, the acousitcs are horrid, everything echoes is extremely loud).",atmosphere,conflict,-1.8388672,0.55566406
+You can't say its cheap because food is cheaper in Chinatown.,food,conflict,0.28076172,-0.41967773
+"For years, I thought Tuscan cuisine was the best, but Salvatore converted me to the hearty Neapolitan fare on my first visit.",Tuscan cuisine,conflict,1.9414062,1.0126953
+"Sake collection was excellent (Try Nanbu Bijin), but pricy.",Sake collection,conflict,1.7480469,1.2216797
+Service was on par but not wonderful.,Service,conflict,-0.6035156,-0.013465881
+They should have called it mascarpone with chocolate chips-good but a far cry from what the name implies.,mascarpone with chocolate chip,conflict,0.2467041,-0.9189453
+"Certainly not the best sushi in New York, however, it is always fresh, and the place is very clean, sterile.",sushi,conflict,-0.50683594,-0.068359375
+"A nice space, as long as it doesn't get too crowded and a singleminded devotion to its chosen cuisine make Mare a great choice for seafood lovers.",space,conflict,1.5849609,0.82666016
+"The atmosphere is attractive, but a little uncomfortable.",atmosphere,conflict,1.1787109,0.47094727
+"The sauce may not be for everyone, since it is distintive.",sauce,conflict,-1.0292969,-0.29663086
+"The ambiance was pretty cool, but not worth the hassle.",ambiance,conflict,0.5986328,-0.16552734
+"The halibut cheek appetizer came with a generous portion of foie gras, but that's about the only positive thing I can say about the meal.",meal,conflict,-0.46435547,-1.2246094
+"Although somewhat loud, the noise was minimally intrusive.",noise,conflict,-0.97314453,-0.20715332
+The atmosphere was nice but it was a little too dark.,atmosphere,conflict,0.93066406,0.33789062
+"The service is a quite slow, but friendly.",service,conflict,-0.10644531,-0.16748047
+"Good cake BUT: it was not the best cake i've ever had, and definately not worth standing outside on the sidewalk being herded like cattle by indifferent and overworked employees.",cake,conflict,-0.46118164,0.1026001
+"The service is great (maybe even borderline nagging but at least you get attention), the desserts are excellent and the coffee is so very good...",service,conflict,2.2441406,1.4013672
+"The food is just OKAY, and it's almost not worth going unless you're getting the pialla, which is the only dish that's really good.",food,conflict,-0.38476562,-1.0146484
+"The guac is fresh, yet lacking flavor, we like to add our fresh salsa into it.",guac,conflict,1.421875,0.9746094
+"The new menu has a few creative items,they were smart enough to keep some of the old favorites (but they raised the prices), the staff is friendly most of the time, but I must agree with the person that wrote about their favorite words: No, can't, sorry..., boy, they won't bend the rules for anyone.",staff,conflict,1.0214844,0.31420898

@@ -1,0 +1,8 @@
+model,test,recall_negative,recall_neutral,recall_positive
+BERT-CLS,restaurants,80.6,41.7,94.4
+Pointwise,restaurants,80.1,53.4,93.1
+Pointwise,laptops,84.4,53.3,86.8
+RA (final),restaurants,81.1,57.7,92.5
+RA (final),laptops,88.0,50.5,86.5
+"RA (final), RoBERTa",restaurants,84.0,61.6,94.5
+"RA (final), RoBERTa",laptops,89.8,57.0,89.4

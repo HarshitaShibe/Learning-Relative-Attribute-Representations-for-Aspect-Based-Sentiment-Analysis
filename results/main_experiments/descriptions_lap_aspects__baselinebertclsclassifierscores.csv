@@ -1,0 +1,9 @@
+statement,model_gap,gold_agrees
+'speed' is reviewed more positively than 'hp',1.2224855,True
+'speed' is reviewed more positively than 'battery',1.2121215,True
+'weight' is reviewed more positively than 'hp',1.2065263,True
+'weight' is reviewed more positively than 'battery',1.1961623,True
+'speed' is reviewed more positively than 'fan',1.0381489,True
+'weight' is reviewed more positively than 'fan',1.0221897,True
+'speed' is reviewed more positively than 'ssd',1.01738,True
+'weight' is reviewed more positively than 'ssd',1.0014209,True

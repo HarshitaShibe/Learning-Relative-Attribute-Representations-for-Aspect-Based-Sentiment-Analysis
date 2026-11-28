@@ -1,0 +1,5 @@
+trained_on,model,P_rank_restaurants,P_rank_laptops,S_rank_restaurants,S_rank_laptops,macro_f1_restaurants,macro_f1_laptops
+restaurants,RA (with similar-pair loss),86.9 ± 0.2,85.6 ± 0.5,76.9,74.9,76.6 ± 1.2,72.8 ± 1.5
+restaurants,Pointwise,86.1 ± 0.2,85.6 ± 0.5,75.5,73.7,76.2 ± 0.5,73.2 ± 1.9
+laptops,RA (with similar-pair loss),84.7 ± 0.1,86.9 ± 0.3,74.6,76.0,71.9 ± 1.5,75.3 ± 1.5
+laptops,Pointwise,84.1 ± 0.2,86.5 ± 0.1,74.4,75.8,71.9 ± 1.7,74.9 ± 1.3

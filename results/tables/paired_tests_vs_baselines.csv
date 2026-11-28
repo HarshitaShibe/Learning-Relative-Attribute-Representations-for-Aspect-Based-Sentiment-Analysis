@@ -1,0 +1,57 @@
+a,b,test,metric,attribute,diff,ci_lo,ci_hi,seeds_significant,seeds
+RA (with similar-pair loss),Baseline: BERT-CLS (classifier scores),rest_test,macro_f1,,2.22,-0.34,4.95,1,3
+RA (with similar-pair loss),Baseline: BERT-CLS (classifier scores),lap_test,macro_f1,,3.69,0.37,7.14,2,3
+RA (with similar-pair loss),Baseline: BERT-CLS (classifier scores),dim_rest_test,rank_acc,positivity,3.46,2.56,4.46,3,3
+RA (with similar-pair loss),Baseline: BERT-CLS (classifier scores),dim_lap_test,rank_acc,positivity,2.61,1.67,3.54,3,3
+RA (with similar-pair loss),Baseline: BERT-CLS (classifier scores),dim_rest_test,spearman,positivity,6.5,4.85,8.32,3,3
+RA (with similar-pair loss),Baseline: BERT-CLS (classifier scores),dim_lap_test,spearman,positivity,4.54,2.76,6.35,3,3
+RA (with similar-pair loss),Baseline: BERT-CLS (classifier scores),dim_rest_test,rank_acc,opinion_strength,9.05,7.23,10.94,3,3
+RA (with similar-pair loss),Baseline: BERT-CLS (classifier scores),dim_lap_test,rank_acc,opinion_strength,8.75,6.79,10.88,3,3
+RA (with similar-pair loss),"Baseline: aspect pooling, CE only (classifier scores)",rest_test,macro_f1,,0.41,-1.54,2.34,1,3
+RA (with similar-pair loss),"Baseline: aspect pooling, CE only (classifier scores)",lap_test,macro_f1,,0.17,-2.26,2.79,1,3
+RA (with similar-pair loss),"Baseline: aspect pooling, CE only (classifier scores)",dim_rest_test,rank_acc,positivity,3.25,2.5,4.02,3,3
+RA (with similar-pair loss),"Baseline: aspect pooling, CE only (classifier scores)",dim_lap_test,rank_acc,positivity,1.39,0.75,2.05,3,3
+RA (with similar-pair loss),"Baseline: aspect pooling, CE only (classifier scores)",dim_rest_test,spearman,positivity,6.23,4.75,7.72,3,3
+RA (with similar-pair loss),"Baseline: aspect pooling, CE only (classifier scores)",dim_lap_test,spearman,positivity,2.16,1.01,3.33,3,3
+RA (with similar-pair loss),"Baseline: aspect pooling, CE only (classifier scores)",dim_rest_test,rank_acc,opinion_strength,7.29,5.84,8.64,3,3
+RA (with similar-pair loss),"Baseline: aspect pooling, CE only (classifier scores)",dim_lap_test,rank_acc,opinion_strength,6.1,4.61,7.62,3,3
+RA (with similar-pair loss),"Baseline: pointwise (P+S, absolute regression, DimABSA)",rest_test,macro_f1,,0.32,-1.2,1.87,0,3
+RA (with similar-pair loss),"Baseline: pointwise (P+S, absolute regression, DimABSA)",lap_test,macro_f1,,-0.38,-2.06,1.33,0,3
+RA (with similar-pair loss),"Baseline: pointwise (P+S, absolute regression, DimABSA)",dim_rest_test,rank_acc,positivity,0.8,0.45,1.16,3,3
+RA (with similar-pair loss),"Baseline: pointwise (P+S, absolute regression, DimABSA)",dim_lap_test,rank_acc,positivity,-0.07,-0.37,0.22,1,3
+RA (with similar-pair loss),"Baseline: pointwise (P+S, absolute regression, DimABSA)",dim_rest_test,spearman,positivity,1.83,1.14,2.53,3,3
+RA (with similar-pair loss),"Baseline: pointwise (P+S, absolute regression, DimABSA)",dim_lap_test,spearman,positivity,-0.06,-0.59,0.47,0,3
+RA (with similar-pair loss),"Baseline: pointwise (P+S, absolute regression, DimABSA)",dim_rest_test,rank_acc,opinion_strength,1.39,0.85,1.9,3,3
+RA (with similar-pair loss),"Baseline: pointwise (P+S, absolute regression, DimABSA)",dim_lap_test,rank_acc,opinion_strength,1.11,0.51,1.74,2,3
+RA (with similar-pair loss),Ablation: no similar pairs,rest_test,macro_f1,,-0.81,-1.95,0.27,1,3
+RA (with similar-pair loss),Ablation: no similar pairs,lap_test,macro_f1,,-0.11,-1.56,1.35,0,3
+RA (with similar-pair loss),Ablation: no similar pairs,dim_rest_test,rank_acc,positivity,-0.29,-0.46,-0.13,3,3
+RA (with similar-pair loss),Ablation: no similar pairs,dim_lap_test,rank_acc,positivity,-0.29,-0.45,-0.12,3,3
+RA (with similar-pair loss),Ablation: no similar pairs,dim_rest_test,spearman,positivity,-0.52,-0.83,-0.22,3,3
+RA (with similar-pair loss),Ablation: no similar pairs,dim_lap_test,spearman,positivity,-0.43,-0.73,-0.14,3,3
+RA (with similar-pair loss),Ablation: no similar pairs,dim_rest_test,rank_acc,opinion_strength,-0.44,-0.7,-0.17,3,3
+RA (with similar-pair loss),Ablation: no similar pairs,dim_lap_test,rank_acc,opinion_strength,-0.79,-1.17,-0.41,2,3
+RA (with similar-pair loss),Ablation: labels only (no DimABSA pairs),rest_test,macro_f1,,0.37,-1.55,2.31,0,3
+RA (with similar-pair loss),Ablation: labels only (no DimABSA pairs),lap_test,macro_f1,,1.44,-0.9,3.82,0,3
+RA (with similar-pair loss),Ablation: labels only (no DimABSA pairs),dim_rest_test,rank_acc,positivity,4.1,3.32,4.92,3,3
+RA (with similar-pair loss),Ablation: labels only (no DimABSA pairs),dim_lap_test,rank_acc,positivity,2.05,1.46,2.63,3,3
+RA (with similar-pair loss),Ablation: labels only (no DimABSA pairs),dim_rest_test,spearman,positivity,7.8,6.24,9.45,3,3
+RA (with similar-pair loss),Ablation: labels only (no DimABSA pairs),dim_lap_test,spearman,positivity,3.21,2.12,4.27,3,3
+RA (with similar-pair loss),Ablation: labels only (no DimABSA pairs),dim_rest_test,rank_acc,opinion_strength,9.4,7.91,10.85,3,3
+RA (with similar-pair loss),Ablation: labels only (no DimABSA pairs),dim_lap_test,rank_acc,opinion_strength,8.22,6.76,9.74,3,3
+RA (with similar-pair loss),Ablation: + arousal (P+S+A),rest_test,macro_f1,,0.07,-1.66,1.75,0,3
+RA (with similar-pair loss),Ablation: + arousal (P+S+A),lap_test,macro_f1,,-0.3,-2.9,2.18,2,3
+RA (with similar-pair loss),Ablation: + arousal (P+S+A),dim_rest_test,rank_acc,positivity,0.2,-0.1,0.51,1,3
+RA (with similar-pair loss),Ablation: + arousal (P+S+A),dim_lap_test,rank_acc,positivity,0.46,0.19,0.76,3,3
+RA (with similar-pair loss),Ablation: + arousal (P+S+A),dim_rest_test,spearman,positivity,0.42,-0.13,0.97,1,3
+RA (with similar-pair loss),Ablation: + arousal (P+S+A),dim_lap_test,spearman,positivity,0.8,0.32,1.33,3,3
+RA (with similar-pair loss),Ablation: + arousal (P+S+A),dim_rest_test,rank_acc,opinion_strength,0.44,-0.07,0.93,1,3
+RA (with similar-pair loss),Ablation: + arousal (P+S+A),dim_lap_test,rank_acc,opinion_strength,1.03,0.42,1.65,3,3
+RA (with similar-pair loss),Ablation: bottleneck (classifier sees only r),rest_test,macro_f1,,14.03,10.97,17.08,3,3
+RA (with similar-pair loss),Ablation: bottleneck (classifier sees only r),lap_test,macro_f1,,13.91,10.0,17.56,2,3
+RA (with similar-pair loss),Ablation: bottleneck (classifier sees only r),dim_rest_test,rank_acc,positivity,-0.03,-0.38,0.31,0,3
+RA (with similar-pair loss),Ablation: bottleneck (classifier sees only r),dim_lap_test,rank_acc,positivity,0.12,-0.19,0.42,0,3
+RA (with similar-pair loss),Ablation: bottleneck (classifier sees only r),dim_rest_test,spearman,positivity,-0.09,-0.71,0.54,0,3
+RA (with similar-pair loss),Ablation: bottleneck (classifier sees only r),dim_lap_test,spearman,positivity,0.13,-0.4,0.65,0,3
+RA (with similar-pair loss),Ablation: bottleneck (classifier sees only r),dim_rest_test,rank_acc,opinion_strength,0.23,-0.34,0.81,1,3
+RA (with similar-pair loss),Ablation: bottleneck (classifier sees only r),dim_lap_test,rank_acc,opinion_strength,0.39,-0.35,1.15,2,3

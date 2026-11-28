@@ -1,0 +1,5 @@
+,all training pairs,one batch of 16,batch of 16 + bank of 512
+pairs,2722611.0,120.0,8312.0
+% ordered (|dV| > 0.5),72.3,72.4,72.3
+% similar (|dV| <= 0.25),14.9,14.7,14.9
+% ignored (in between),12.8,12.8,12.8
